@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2125533070954746103",
+    "created_at": "2026-11-25T10:12:29.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T11:12:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125533070954746103"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/netxfer/status…",
+          "end": 40,
+          "expanded_url": "https://twitter.com/netxfer/status/2125093222326411715",
+          "start": 17,
+          "url": "https://t.co/ebzysm9Fbz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125533070954746103",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125093222326411715",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我酸死了你们怎么都那么pass😭 https://t.co/ebzysm9Fbz"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2125533070954746103",
+        "created_at": "2026-11-25T10:12:29.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T11:12:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125533070954746103"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/netxfer/status…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/netxfer/status/2125093222326411715",
+              "start": 17,
+              "url": "https://t.co/ebzysm9Fbz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125533070954746103",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125093222326411715",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我酸死了你们怎么都那么pass😭 https://t.co/ebzysm9Fbz"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2086258214631591936",
+        "conversation_id": "2125092324841832659",
+        "created_at": "2026-11-24T05:04:41.000Z",
+        "display_text_range": [
+          11,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T06:04:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125093222326411715"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2075187156268773376",
+              "start": 0,
+              "username": "seaskyfor"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125093222326411715",
+        "in_reply_to_user_id": "2075187156268773376",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 95,
+          "like_count": 3,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125092324841832659",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@seaskyfor 我酸死了你们怎么都那么pass😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2125533070954746103",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2255,
+          "following_count": 667,
+          "like_count": 22435,
+          "listed_count": 6,
+          "media_count": 479,
+          "tweet_count": 8033
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T01:09:40.000Z",
+        "description": "过气C++程序员/1986.11生于西安鄠邑/2013.10起常驻上海张江/172cm/70kg/性别认同女/无性恋/2026.8.26起含糖/精神状态正常/MtF也可能是MtX",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/netxfer",
+                "end": 23,
+                "expanded_url": "https://github.com/netxfer",
+                "start": 0,
+                "url": "https://t.co/IoGIfLwr4k"
+              }
+            ]
+          }
+        },
+        "id": "2086258214631591936",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2125529570770391333",
+        "name": "天涯過客",
+        "pinned_tweet_id": "2115866264732336162",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106467896113446912/NIE1K9k4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 380,
+          "following_count": 343,
+          "like_count": 12727,
+          "listed_count": 2,
+          "media_count": 104,
+          "tweet_count": 1692
+        },
+        "url": "https://t.co/IoGIfLwr4k",
+        "username": "netxfer",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-09T11:57:07.000Z",
+        "description": "永远的南京城 / 游荡在黄泉路上的女生 / 08 / crypto / tg逃生仓  https://t.co/qP2RTqn4g8",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/illusion5201314",
+                "end": 66,
+                "expanded_url": "http://t.me/illusion5201314",
+                "start": 43,
+                "url": "https://t.co/qP2RTqn4g8"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/lanyuan",
+                "end": 23,
+                "expanded_url": "https://t.me/lanyuan",
+                "start": 0,
+                "url": "https://t.co/gXd2q9b752"
+              }
+            ]
+          }
+        },
+        "id": "2075187156268773376",
+        "is_identity_verified": false,
+        "location": "南京医科大学江宁校区",
+        "most_recent_tweet_id": "2125519223074197923",
+        "name": "ill",
+        "pinned_tweet_id": "2121139095707762798",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075187156268773376/1791549971",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089971410626347008/CBvV8wvE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1831,
+          "following_count": 414,
+          "like_count": 1335,
+          "listed_count": 3,
+          "media_count": 346,
+          "tweet_count": 979
+        },
+        "url": "https://t.co/gXd2q9b752",
+        "username": "seaskyfor",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

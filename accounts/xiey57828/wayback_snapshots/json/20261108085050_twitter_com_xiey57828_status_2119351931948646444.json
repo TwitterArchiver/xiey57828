@@ -1,0 +1,354 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2119286781774585966",
+    "created_at": "2026-11-08T08:50:50.000Z",
+    "display_text_range": [
+      10,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T09:50:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119351931948646444"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1754494415152766976",
+          "start": 0,
+          "username": "naginagi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119351931948646444",
+    "in_reply_to_user_id": "1754494415152766976",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119286781774585966",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@naginagi 怎么不睡我，我太丑了😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2119286769472675840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWk4Fp-aoAAAnjS.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2119286769489457152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWk4FqCasAACyPK.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119286769506267136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWk4FqGbMAAo0Yk.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119286769510486016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWk4FqHbkAAIklB.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2119286781774585966",
+        "created_at": "2026-11-08T08:50:50.000Z",
+        "display_text_range": [
+          10,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T09:50:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119351931948646444"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1754494415152766976",
+              "start": 0,
+              "username": "naginagi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119351931948646444",
+        "in_reply_to_user_id": "1754494415152766976",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119286781774585966",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@naginagi 怎么不睡我，我太丑了😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119286769472675840",
+            "3_2119286769489457152",
+            "3_2119286769506267136",
+            "3_2119286769510486016"
+          ]
+        },
+        "author_id": "1754494415152766976",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2119286781774585966",
+        "created_at": "2026-11-08T04:31:57.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T05:31:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119286781774585966"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1wDt8U4Brq",
+              "end": 101,
+              "expanded_url": "https://x.com/naginagi/status/2119286781774585966/photo/1",
+              "media_key": "3_2119286769472675840",
+              "start": 78,
+              "url": "https://t.co/1wDt8U4Brq"
+            },
+            {
+              "display_url": "pic.x.com/1wDt8U4Brq",
+              "end": 101,
+              "expanded_url": "https://x.com/naginagi/status/2119286781774585966/photo/1",
+              "media_key": "3_2119286769489457152",
+              "start": 78,
+              "url": "https://t.co/1wDt8U4Brq"
+            },
+            {
+              "display_url": "pic.x.com/1wDt8U4Brq",
+              "end": 101,
+              "expanded_url": "https://x.com/naginagi/status/2119286781774585966/photo/1",
+              "media_key": "3_2119286769506267136",
+              "start": 78,
+              "url": "https://t.co/1wDt8U4Brq"
+            },
+            {
+              "display_url": "pic.x.com/1wDt8U4Brq",
+              "end": 101,
+              "expanded_url": "https://x.com/naginagi/status/2119286781774585966/photo/1",
+              "media_key": "3_2119286769510486016",
+              "start": 78,
+              "url": "https://t.co/1wDt8U4Brq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119286781774585966",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119286769472675840"
+          },
+          {
+            "media_key": "3_2119286769489457152"
+          },
+          {
+            "media_key": "3_2119286769506267136"
+          },
+          {
+            "media_key": "3_2119286769510486016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1271,
+          "like_count": 39,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "请xnh住万豪系\n今晚终于能吃到浴缸xnh了\n\n哎可惜我太穷，没办法住太好的酒店🥲\n以后有钱了一定要包养xnh，请他们住顶奢\n\n想吃xnh原味白袜了🥵🥵🥵 https://t.co/1wDt8U4Brq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Oberwart, Burgenland, Austria",
+              "geo": {
+                "coordinates": [
+                  16.20595,
+                  47.28971
+                ],
+                "type": "Point"
+              },
+              "locality": "Oberwart",
+              "region": "Burgenland",
+              "sub_region": "Politischer Bezirk Oberwart"
+            }
+          ]
+        },
+        "description": "🍑MtF，母狗，抖m\n😺156cm 51kg\n❤️无不良嗜好\n🎂18岁 大一\n😱性格古怪\n🏥无精神病不吃除hrt外的药\n😇持证残疾人\n\n我会像个正常女孩生活…是吧？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2119351931948646444",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2181,
+          "following_count": 654,
+          "like_count": 21308,
+          "listed_count": 4,
+          "media_count": 450,
+          "tweet_count": 7634
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-05T13:17:29.000Z",
+        "description": "“只剩最后一次？”\n“是。”\n“你刚才说过，理论上可以无限重复。”\n“理论上。”\n“实际呢？”\n“锚已经开始失效。每一次回退，都会在因果结构里留下微小的误差。”\n“误差会累积？”\n“是。”\n“超过极限会怎样？”",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tfl.gov.uk/tube/route/jub…",
+                "end": 23,
+                "expanded_url": "https://tfl.gov.uk/tube/route/jubilee/",
+                "start": 0,
+                "url": "https://t.co/nRq8LhT3S6"
+              }
+            ]
+          }
+        },
+        "id": "1754494415152766976",
+        "is_identity_verified": true,
+        "location": "青岛➡️（淮安）➡️南京➡️上海",
+        "most_recent_tweet_id": "2119342482127556921",
+        "name": "Nagi想玩你下巴",
+        "pinned_tweet_id": "2116896686756773943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1754494415152766976/1782808002",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106056396168957953/83QyVMpx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6337,
+          "following_count": 2269,
+          "like_count": 35237,
+          "listed_count": 9,
+          "media_count": 3330,
+          "tweet_count": 30720
+        },
+        "url": "https://t.co/nRq8LhT3S6",
+        "username": "naginagi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

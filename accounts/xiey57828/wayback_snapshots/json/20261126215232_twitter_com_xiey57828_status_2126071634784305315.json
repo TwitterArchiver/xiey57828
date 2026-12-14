@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2125974060228395186",
+    "created_at": "2026-11-26T21:52:32.000Z",
+    "display_text_range": [
+      14,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T22:52:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126071634784305315"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1597605170502062080",
+          "start": 0,
+          "username": "Ayanami_rin0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126071634784305315",
+    "in_reply_to_user_id": "1597605170502062080",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125974060228395186",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ayanami_rin0 当暖手宝😋"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2125974060228395186",
+        "created_at": "2026-11-26T21:52:32.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T22:52:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126071634784305315"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1597605170502062080",
+              "start": 0,
+              "username": "Ayanami_rin0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126071634784305315",
+        "in_reply_to_user_id": "1597605170502062080",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125974060228395186",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ayanami_rin0 当暖手宝😋"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1597605170502062080",
+        "conversation_id": "2125974060228395186",
+        "created_at": "2026-11-26T15:24:49.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T16:24:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125974060228395186"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125974060228395186",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 558,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "冬天对穷人来说不多的好处就是手机散热更方便了，😎"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人\n\n做我认为对的事，挨我该挨的骂",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2126071634784305315",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2258,
+          "following_count": 668,
+          "like_count": 22506,
+          "listed_count": 6,
+          "media_count": 480,
+          "tweet_count": 8076
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-29T14:55:41.000Z",
+        "description": "超绝可爱牢绫🌸某996研发社畜(♯｀∧´)\n只管开心,无需正常\n 断桥是否下过雪🫖糊满腻子的垃圾场于美丽的新世界🍨喜欢吃杨梅冰粉雪绵豆沙和马桶盖子 \n世界上最幸福的人----逃生🍸月隐避难所：@Ripplynn_0721",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 96,
+                "username": "Ripplynn_0721"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/ayanami_rin0",
+                "end": 23,
+                "expanded_url": "https://t.me/ayanami_rin0",
+                "start": 0,
+                "url": "https://t.co/86reuhECxL"
+              }
+            ]
+          }
+        },
+        "id": "1597605170502062080",
+        "is_identity_verified": false,
+        "location": "美丽而纯洁无瑕的少女总有一些小秘密，不是吗？",
+        "most_recent_tweet_id": "2126012369629557233",
+        "name": "涟漪aynm🌊",
+        "pinned_tweet_id": "2061116133726716255",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1597605170502062080/1743792315",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1978177217856487424/_yDj4ynS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5969,
+          "following_count": 1202,
+          "like_count": 23660,
+          "listed_count": 20,
+          "media_count": 2051,
+          "tweet_count": 15621
+        },
+        "url": "https://t.co/86reuhECxL",
+        "username": "Ayanami_rin0",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

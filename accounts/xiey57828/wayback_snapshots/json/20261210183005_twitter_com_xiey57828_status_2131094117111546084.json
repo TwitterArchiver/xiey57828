@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2131057334566916492",
+    "created_at": "2026-12-10T18:30:05.000Z",
+    "display_text_range": [
+      13,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T19:30:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131094117111546084"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2104613534231621632",
+          "start": 0,
+          "username": "negi_mk39xx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131094117111546084",
+    "in_reply_to_user_id": "2104613534231621632",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131057334566916492",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@negi_mk39xx 谁也不知道明天和意外哪个先来，就好比你的病情如果没有到现在这个程度，你可以非常愉快从容的度过大学生活。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2131057334566916492",
+        "created_at": "2026-12-10T18:30:05.000Z",
+        "display_text_range": [
+          13,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T19:30:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131094117111546084"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2104613534231621632",
+              "start": 0,
+              "username": "negi_mk39xx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131094117111546084",
+        "in_reply_to_user_id": "2104613534231621632",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131057334566916492",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@negi_mk39xx 谁也不知道明天和意外哪个先来，就好比你的病情如果没有到现在这个程度，你可以非常愉快从容的度过大学生活。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2104613534231621632",
+        "conversation_id": "2131057334566916492",
+        "created_at": "2026-12-10T16:03:56.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T17:03:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131057334566916492"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131057334566916492",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1019,
+          "like_count": 23,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天在跟AI聊天的时候，我说了一句连我自己都有点被震惊到的话\n\n我没有输给计算机，但我输给了整个体系\n\n家人有时候会觉得我去学计算机是我现在一直痛苦的原罪，如果当时生涯规划做好，去学习特教或者针推，可能就没有那么大的阻力和痛苦\n\n但问题不在这个专业，问题在于整个大学僵化的体系...（1/n）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2131094117111546084",
+        "name": "沐桃",
+        "pinned_tweet_id": "2126699571833389535",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1796368004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128747268199399424/2mbgCvzX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2284,
+          "following_count": 677,
+          "like_count": 23232,
+          "listed_count": 5,
+          "media_count": 498,
+          "tweet_count": 8402
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-28T16:50:16.000Z",
+        "description": "一只笨葱🌱，会倒栽和猫猫叫🐱，会涩涩和发电⚡咕噜咕噜咕噜咕\nMtF HRT 24.1.31 | SRS 26.2.14 | 抑郁焦虑双相 | 视力残障 | 在校女大 | 独立开发者 | 抚蒂魔 | 拉拉 最好的姐姐 @RrkWM10400",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 119,
+                "start": 108,
+                "username": "RrkWM10400"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "snowmiku-home.top/ask",
+                "end": 23,
+                "expanded_url": "https://snowmiku-home.top/ask",
+                "start": 0,
+                "url": "https://t.co/sdlYqlFhdJ"
+              }
+            ]
+          }
+        },
+        "id": "2104613534231621632",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2131062148935872625",
+        "name": "酱葱🌈",
+        "pinned_tweet_id": "2116218277764771922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2104613534231621632/1791751036",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109382848407097344/IpB3HrcS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1466,
+          "following_count": 91,
+          "like_count": 493,
+          "listed_count": 7,
+          "media_count": 49,
+          "tweet_count": 414
+        },
+        "url": "https://t.co/sdlYqlFhdJ",
+        "username": "negi_mk39xx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

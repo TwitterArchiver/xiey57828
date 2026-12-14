@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2113262494974161350",
+    "created_at": "2026-10-22T23:49:34.000Z",
+    "display_text_range": [
+      14,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T00:49:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113417508455940117"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1893598468490625024",
+          "start": 0,
+          "username": "zhngzh252134"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113417508455940117",
+    "in_reply_to_user_id": "1893598468490625024",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113262494974161350",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zhngzh252134 为什么别的小药娘都比我好看😭😭😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2113262477958086657",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVPRBvPagAEguFN.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2113262494974161350",
+        "created_at": "2026-10-22T23:49:34.000Z",
+        "display_text_range": [
+          14,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T00:49:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113417508455940117"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1893598468490625024",
+              "start": 0,
+              "username": "zhngzh252134"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113417508455940117",
+        "in_reply_to_user_id": "1893598468490625024",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113262494974161350",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zhngzh252134 为什么别的小药娘都比我好看😭😭😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113262477958086657"
+          ]
+        },
+        "author_id": "1893598468490625024",
+        "conversation_id": "2113262494974161350",
+        "created_at": "2026-10-22T13:33:35.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T14:33:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113262494974161350"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PDkUp864xf",
+              "end": 36,
+              "expanded_url": "https://x.com/zhngzh252134/status/2113262494974161350/photo/1",
+              "media_key": "3_2113262477958086657",
+              "start": 13,
+              "url": "https://t.co/PDkUp864xf"
+            },
+            {
+              "display_url": "x.com/Aliestria/stat…",
+              "end": 60,
+              "expanded_url": "https://twitter.com/Aliestria/status/2113257677824659921",
+              "start": 37,
+              "url": "https://t.co/95QMkL3Bet"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113262494974161350",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2113262477958086657"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 522,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113257677824659921",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我同意你拷打我✋🏻😭🤚🏻 https://t.co/PDkUp864xf https://t.co/95QMkL3Bet"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "description": "🍑MtF，母狗，抖m\n😺156cm 51kg\n❤️无不良嗜好\n🎂18岁 大一\n😱性格古怪\n🏥无精神病不吃除hrt外的药\n😇持证残疾人\n\n我会像个正常女孩生活…是吧？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/520xiey57828/s…",
+                "end": 23,
+                "expanded_url": "https://x.com/520xiey57828/status/2098032382125449357",
+                "start": 0,
+                "url": "https://t.co/Nt7VzMPJKW"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 另一个沐桃↓",
+        "most_recent_tweet_id": "2113417508455940117",
+        "name": "沐桃",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2078,
+          "following_count": 647,
+          "like_count": 20296,
+          "listed_count": 3,
+          "media_count": 432,
+          "tweet_count": 7358
+        },
+        "url": "https://t.co/Nt7VzMPJKW",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-23T09:47:24.000Z",
+        "description": "08/hrt:25.8.28（可能更早？\n这是简介\n大连\n欢迎大家互fo喵",
+        "id": "1893598468490625024",
+        "is_identity_verified": false,
+        "location": "爱我的人心里",
+        "most_recent_tweet_id": "2113288002684510290",
+        "name": "Caroline🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2098197472049017280",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1893598468490625024/1788866414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097283819271499776/BZzs8rWs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 716,
+          "following_count": 971,
+          "like_count": 552,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 433
+        },
+        "url": "",
+        "username": "zhngzh252134",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2126582753449906456",
+    "created_at": "2026-11-29T01:04:05.000Z",
+    "display_text_range": [
+      15,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T02:04:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126844612597936381"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2110026710116950016",
+          "start": 0,
+          "username": "Emovooooo9178"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126844612597936381",
+    "in_reply_to_user_id": "2110026710116950016",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126582753449906456",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Emovooooo9178 穿。。。jk吧（调侃）。。。但是。。。带着家长的话。。。会更好吧。。。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2126582753449906456",
+        "created_at": "2026-11-29T01:04:05.000Z",
+        "display_text_range": [
+          15,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T02:04:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126844612597936381"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2110026710116950016",
+              "start": 0,
+              "username": "Emovooooo9178"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126844612597936381",
+        "in_reply_to_user_id": "2110026710116950016",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126582753449906456",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Emovooooo9178 穿。。。jk吧（调侃）。。。但是。。。带着家长的话。。。会更好吧。。。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2110026710116950016",
+        "conversation_id": "2126582753449906456",
+        "created_at": "2026-11-28T07:43:33.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T08:43:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126582753449906456"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126582753449906456",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1181,
+          "like_count": 31,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我要去挑战陆铮了。我在想要不要穿裙子还是说穿裤子。。。有没有人来。。给点建议。。。。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人\n\n做我认为对的事，挨我该挨的骂",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2126844612597936381",
+        "name": "沐桃",
+        "pinned_tweet_id": "2126699571833389535",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2268,
+          "following_count": 673,
+          "like_count": 22661,
+          "listed_count": 6,
+          "media_count": 483,
+          "tweet_count": 8153
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-13T15:18:07.000Z",
+        "description": "前江苏省c语言青少年组第二｜全球机器人编程赛一等奖｜168.65kg｜现养老退休ing｜hrt：2022 09.02",
+        "id": "2110026710116950016",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126838099884093727",
+        "name": "Emo🍥喵_（五星评论家",
+        "pinned_tweet_id": "2126836600298717300",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2110026710116950016/1791904795",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111394840575619072/aWMhdyOK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 975,
+          "following_count": 610,
+          "like_count": 22,
+          "listed_count": 3,
+          "media_count": 78,
+          "tweet_count": 703
+        },
+        "url": "",
+        "username": "Emovooooo9178",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

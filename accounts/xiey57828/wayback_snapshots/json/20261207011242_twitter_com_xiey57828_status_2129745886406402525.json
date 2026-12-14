@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2129559924950835448",
+    "created_at": "2026-12-07T01:12:42.000Z",
+    "display_text_range": [
+      12,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T02:12:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129745886406402525"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1679858508467159041",
+          "start": 0,
+          "username": "Amiartisan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129745886406402525",
+    "in_reply_to_user_id": "1679858508467159041",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129559924950835448",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Amiartisan 羡慕"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1526,
+        "media_key": "3_2129559917644431361",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY23dlMbQAEa1kv.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2129559924950835448",
+        "created_at": "2026-12-07T01:12:42.000Z",
+        "display_text_range": [
+          12,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T02:12:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129745886406402525"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1679858508467159041",
+              "start": 0,
+              "username": "Amiartisan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129745886406402525",
+        "in_reply_to_user_id": "1679858508467159041",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129559924950835448",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Amiartisan 羡慕"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129559917644431361"
+          ]
+        },
+        "author_id": "1679858508467159041",
+        "conversation_id": "2129559924950835448",
+        "created_at": "2026-12-06T12:53:46.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T13:53:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129559924950835448"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jW3vDDu59H",
+              "end": 57,
+              "expanded_url": "https://x.com/Amiartisan/status/2129559924950835448/photo/1",
+              "media_key": "3_2129559917644431361",
+              "start": 34,
+              "url": "https://t.co/jW3vDDu59H"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129559924950835448",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129559917644431361"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1479,
+          "like_count": 41,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "啊啊啊啊啊这几天好幸福 好幸福好幸福 一直被路人认作女生 好幸福😭 https://t.co/jW3vDDu59H"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2129745886406402525",
+        "name": "沐桃",
+        "pinned_tweet_id": "2126699571833389535",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1796368004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128747268199399424/2mbgCvzX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2270,
+          "following_count": 670,
+          "like_count": 23082,
+          "listed_count": 5,
+          "media_count": 494,
+          "tweet_count": 8338
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-14T14:20:59.000Z",
+        "description": "🏳️‍⚧️｜She/Her｜烤｜mai｜mzk推｜计算机｜Mac｜Linux｜Smartisan大好き｜最好最好的宝宝@WuYueMeow｜试着去成为这个世界美好的那部分吧",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 59,
+                "username": "WuYueMeow"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "amiartisan.com",
+                "end": 23,
+                "expanded_url": "http://amiartisan.com",
+                "start": 0,
+                "url": "https://t.co/oEON9XI9zz"
+              }
+            ]
+          }
+        },
+        "id": "1679858508467159041",
+        "is_identity_verified": false,
+        "location": "宝宝心里❤️",
+        "most_recent_tweet_id": "2129705004089098387",
+        "name": "夕子",
+        "pinned_tweet_id": "1980666621510451487",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1679858508467159041/1769603323",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116117442078580736/QgmV8ymb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 664,
+          "following_count": 184,
+          "like_count": 4833,
+          "listed_count": 0,
+          "media_count": 227,
+          "tweet_count": 1332
+        },
+        "url": "https://t.co/oEON9XI9zz",
+        "username": "Amiartisan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

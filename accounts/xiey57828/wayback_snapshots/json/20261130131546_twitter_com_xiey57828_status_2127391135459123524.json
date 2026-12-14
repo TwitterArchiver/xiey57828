@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2127387620921798668",
+    "created_at": "2026-11-30T13:15:46.000Z",
+    "display_text_range": [
+      11,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T14:15:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127391135459123524"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1490563338324963329",
+          "start": 0,
+          "username": "lita_0x01"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127391135459123524",
+    "in_reply_to_user_id": "1490563338324963329",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127387620921798668",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lita_0x01 好厉害"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3525,
+        "media_key": "3_2127387586390069248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYX_vQpbEAAwffr.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3526,
+        "media_key": "3_2127387604819865600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYX_wVTbcAACQJh.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2127387620921798668",
+        "created_at": "2026-11-30T13:15:46.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T14:15:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127391135459123524"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1490563338324963329",
+              "start": 0,
+              "username": "lita_0x01"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127391135459123524",
+        "in_reply_to_user_id": "1490563338324963329",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127387620921798668",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lita_0x01 好厉害"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127387586390069248",
+            "3_2127387604819865600"
+          ]
+        },
+        "author_id": "1490563338324963329",
+        "conversation_id": "2127387620921798668",
+        "created_at": "2026-11-30T13:01:48.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T14:01:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127387620921798668"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8RYiRviJtZ",
+              "end": 63,
+              "expanded_url": "https://x.com/lita_0x01/status/2127387620921798668/photo/1",
+              "media_key": "3_2127387586390069248",
+              "start": 40,
+              "url": "https://t.co/8RYiRviJtZ"
+            },
+            {
+              "display_url": "pic.x.com/8RYiRviJtZ",
+              "end": 63,
+              "expanded_url": "https://x.com/lita_0x01/status/2127387620921798668/photo/2",
+              "media_key": "3_2127387604819865600",
+              "start": 40,
+              "url": "https://t.co/8RYiRviJtZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127387620921798668",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127387586390069248"
+          },
+          {
+            "media_key": "3_2127387604819865600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "头一次进棚进行一个音的配\n\n虽然是学校的作业\n\n希望以后也能有很多这种机会吧（ https://t.co/8RYiRviJtZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人\n\n做我认为对的事，挨我该挨的骂",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2127391135459123524",
+        "name": "沐桃",
+        "pinned_tweet_id": "2126699571833389535",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2272,
+          "following_count": 674,
+          "like_count": 22781,
+          "listed_count": 6,
+          "media_count": 485,
+          "tweet_count": 8221
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-07T05:49:47.000Z",
+        "description": "",
+        "id": "1490563338324963329",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127387620921798668",
+        "name": "·丽塔",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1490563420508155905/huLj6EvD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 150,
+          "following_count": 91,
+          "like_count": 537,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 237
+        },
+        "url": "",
+        "username": "lita_0x01",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

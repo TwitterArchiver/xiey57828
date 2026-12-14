@@ -1,0 +1,353 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2116701995298173234",
+    "created_at": "2026-11-01T06:02:43.000Z",
+    "display_text_range": [
+      36,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T07:02:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116772908618166445"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1863319222765428736",
+          "start": 0,
+          "username": "Re_ZaoTon"
+        },
+        {
+          "end": 25,
+          "id": "1399766153053061121",
+          "start": 11,
+          "username": "Subscriptions"
+        },
+        {
+          "end": 35,
+          "id": "1811265295849598976",
+          "start": 26,
+          "username": "KiraMyao"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116772908618166445",
+    "in_reply_to_user_id": "1863319222765428736",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116701995298173234",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Re_ZaoTon @Subscriptions @KiraMyao 发涩图的姐姐😞"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [KiraMyao].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "KiraMyao",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "KiraMyao"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2116701995298173234",
+        "created_at": "2026-11-01T06:02:43.000Z",
+        "display_text_range": [
+          36,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T07:02:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116772908618166445"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1863319222765428736",
+              "start": 0,
+              "username": "Re_ZaoTon"
+            },
+            {
+              "end": 25,
+              "id": "1399766153053061121",
+              "start": 11,
+              "username": "Subscriptions"
+            },
+            {
+              "end": 35,
+              "id": "1811265295849598976",
+              "start": 26,
+              "username": "KiraMyao"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116772908618166445",
+        "in_reply_to_user_id": "1863319222765428736",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116701995298173234",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Re_ZaoTon @Subscriptions @KiraMyao 发涩图的姐姐😞"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1863319222765428736",
+        "conversation_id": "2116701995298173234",
+        "created_at": "2026-11-01T01:20:56.000Z",
+        "display_text_range": [
+          0,
+          186
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T02:20:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116701995298173234"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1399766153053061121",
+              "start": 0,
+              "username": "Subscriptions"
+            },
+            {
+              "end": 158,
+              "id": "1811265295849598976",
+              "start": 149,
+              "username": "KiraMyao"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116701995298173234",
+        "in_reply_to_user_id": "1399766153053061121",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 102,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "@Subscriptions I have a friend's X account that was banned. She didn't violate X's rules. Can you tell me why her account was banned? Her account is @KiraMyao. I think this is a mistake."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "🍑MtF，母狗，抖m\n😺156cm 51kg\n❤️无不良嗜好\n🎂18岁 大一\n😱性格古怪\n🏥无精神病不吃除hrt外的药\n😇持证残疾人\n\n我会像个正常女孩生活…是吧？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2116772908618166445",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2130,
+          "following_count": 647,
+          "like_count": 20796,
+          "listed_count": 3,
+          "media_count": 441,
+          "tweet_count": 7480
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-01T20:28:37.000Z",
+        "description": "谁又在风中飘荡？落叶...还是我？\n世另我@ZaoTon618",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 21,
+                "username": "ZaoTon618"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/XnF12",
+                "end": 23,
+                "expanded_url": "http://t.me/XnF12",
+                "start": 0,
+                "url": "https://t.co/5ILn9coThT"
+              }
+            ]
+          }
+        },
+        "id": "1863319222765428736",
+        "is_identity_verified": false,
+        "location": "埃迪卡拉纪",
+        "most_recent_tweet_id": "2116706425221288034",
+        "name": "枣桐",
+        "pinned_tweet_id": "2116120173103190431",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1863319222765428736/1787493431",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091519816440176640/lzogbhRH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1545,
+          "following_count": 437,
+          "like_count": 21473,
+          "listed_count": 4,
+          "media_count": 182,
+          "tweet_count": 2419
+        },
+        "url": "https://t.co/5ILn9coThT",
+        "username": "Re_ZaoTon",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1955359038532653056/OSHY3ewP_bigger.jpg",
+          "description": "X",
+          "url": "https://twitter.com/X",
+          "user_id": [
+            "783214"
+          ]
+        },
+        "created_at": "2021-06-01T16:34:27.000Z",
+        "description": "Get all the benefits of X Premium, Grok and Cursor in one plan.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/subscription",
+                "end": 23,
+                "expanded_url": "https://x.com/subscription",
+                "start": 0,
+                "url": "https://t.co/IiVN0z23AV"
+              }
+            ]
+          }
+        },
+        "id": "1399766153053061121",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109783614879650158",
+        "name": "The X Subscription",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1399766153053061121/1690180776",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1683366300054069248/67v23AEj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1296479,
+          "following_count": 3,
+          "like_count": 662,
+          "listed_count": 1877,
+          "media_count": 66,
+          "tweet_count": 1309
+        },
+        "url": "https://t.co/IiVN0z23AV",
+        "username": "Subscriptions",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

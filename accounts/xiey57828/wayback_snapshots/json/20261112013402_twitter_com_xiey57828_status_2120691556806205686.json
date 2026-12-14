@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2120521708625166742",
+    "created_at": "2026-11-12T01:34:02.000Z",
+    "display_text_range": [
+      30,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T02:34:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120691556806205686"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2021569499993112576",
+          "start": 0,
+          "username": "Hachimi_UmizuKi"
+        },
+        {
+          "end": 29,
+          "id": "2086703565448564736",
+          "start": 17,
+          "username": "You_Takashi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120691556806205686",
+    "in_reply_to_user_id": "2021569499993112576",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120537177927123268",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Hachimi_UmizuKi @You_Takashi 对，向所有人出柜"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2120521708625166742",
+        "created_at": "2026-11-12T01:34:02.000Z",
+        "display_text_range": [
+          30,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T02:34:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120691556806205686"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2021569499993112576",
+              "start": 0,
+              "username": "Hachimi_UmizuKi"
+            },
+            {
+              "end": 29,
+              "id": "2086703565448564736",
+              "start": 17,
+              "username": "You_Takashi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120691556806205686",
+        "in_reply_to_user_id": "2021569499993112576",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120537177927123268",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Hachimi_UmizuKi @You_Takashi 对，向所有人出柜"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2021569499993112576",
+        "conversation_id": "2120521708625166742",
+        "created_at": "2026-11-11T15:20:35.000Z",
+        "display_text_range": [
+          13,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T16:20:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120537177927123268"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2086703565448564736",
+              "start": 0,
+              "username": "You_Takashi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120537177927123268",
+        "in_reply_to_user_id": "2086703565448564736",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 373,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120533366605066262",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@You_Takashi 竟然有幸被大皇帝阁下刷到了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2120691556806205686",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2225,
+          "following_count": 662,
+          "like_count": 21569,
+          "listed_count": 6,
+          "media_count": 455,
+          "tweet_count": 7731
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-11T12:58:31.000Z",
+        "description": "MTF(X?)/Les/INTP 5w4/168 60/asd(?疑似 懒得确诊 已经不影响生活)\n已出柜家长党 推上随便发发 同类互fo 没及时fo可以持续和我互动\n顺直男味很冲致歉",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ys.mihoyo.com",
+                "end": 23,
+                "expanded_url": "http://ys.mihoyo.com",
+                "start": 0,
+                "url": "https://t.co/k6WvUpTvBk"
+              }
+            ]
+          }
+        },
+        "id": "2021569499993112576",
+        "is_identity_verified": false,
+        "location": "提瓦特大陆",
+        "most_recent_tweet_id": "2120684903713079723",
+        "name": "UmizuKi🏳️‍⚧️",
+        "pinned_tweet_id": "2119115193779413178",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021569499993112576/1790941880",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051047353478737920/Zq9C2tjB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 520,
+          "following_count": 197,
+          "like_count": 5042,
+          "listed_count": 0,
+          "media_count": 30,
+          "tweet_count": 1056
+        },
+        "url": "https://t.co/k6WvUpTvBk",
+        "username": "Hachimi_UmizuKi",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-10T06:39:06.000Z",
+        "description": "MtF🍥🏳️‍⚧️｜19岁 190cm 85kg｜she/they｜泛性恋｜就读于云南民族大学｜Re HRT 26.10.13｜小证6张大证1张｜被晶4次｜双相已上报｜逃出过精神病院｜想切蛋｜想去北海道｜护照被晶哥扣押中😡\nTEL:+86 16608775256\nEMALL:3107410449@qq.com",
+        "id": "2086703565448564736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120689727045263407",
+        "name": "杨崇志 You Takashi🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2111833511862939705",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086703565448564736/1790478315",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086704024263471104/N-YZsC4T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3152,
+          "following_count": 47,
+          "like_count": 2120,
+          "listed_count": 3,
+          "media_count": 130,
+          "tweet_count": 1702
+        },
+        "url": "",
+        "username": "You_Takashi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

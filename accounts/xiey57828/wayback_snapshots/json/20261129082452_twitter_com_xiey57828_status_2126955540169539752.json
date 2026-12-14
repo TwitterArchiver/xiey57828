@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2126556799545532919",
+    "created_at": "2026-11-29T08:24:52.000Z",
+    "display_text_range": [
+      12,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T09:24:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126955540169539752"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2093702123016040448",
+          "start": 0,
+          "username": "7akiraMeow"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126955540169539752",
+    "in_reply_to_user_id": "2093702123016040448",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126556799545532919",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@7akiraMeow it's wrong"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2126556799545532919",
+        "created_at": "2026-11-29T08:24:52.000Z",
+        "display_text_range": [
+          12,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T09:24:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126955540169539752"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2093702123016040448",
+              "start": 0,
+              "username": "7akiraMeow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126955540169539752",
+        "in_reply_to_user_id": "2093702123016040448",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126556799545532919",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@7akiraMeow it's wrong"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2093702123016040448",
+        "conversation_id": "2126556799545532919",
+        "created_at": "2026-11-28T06:00:25.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T07:00:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126556799545532919"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126556799545532919",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 49,
+          "impression_count": 48045,
+          "like_count": 981,
+          "quote_count": 6,
+          "reply_count": 22,
+          "retweet_count": 86
+        },
+        "reply_settings": "everyone",
+        "text": "Gender dysphoria is a disability btw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Oberwart, Burgenland, Austria",
+              "geo": {
+                "coordinates": [
+                  16.20595,
+                  47.28971
+                ],
+                "type": "Point"
+              },
+              "locality": "Oberwart",
+              "region": "Burgenland",
+              "sub_region": "Politischer Bezirk Oberwart"
+            }
+          ]
+        },
+        "description": "正常人\n\n做我认为对的事，挨我该挨的骂",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2126955540169539752",
+        "name": "沐桃",
+        "pinned_tweet_id": "2126699571833389535",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2271,
+          "following_count": 674,
+          "like_count": 22680,
+          "listed_count": 6,
+          "media_count": 483,
+          "tweet_count": 8160
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-29T14:08:03.000Z",
+        "description": "osu! banned player (#6000 and #5MN before restriction)\n🏳️‍⚧️\nDM's open to anyone!\ni post random shit that comes to my mind\n#venttwt sometimes ig",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 34,
+                "start": 30,
+                "tag": "5MN"
+              },
+              {
+                "end": 131,
+                "start": 123,
+                "tag": "venttwt"
+              }
+            ]
+          }
+        },
+        "id": "2093702123016040448",
+        "is_identity_verified": false,
+        "location": "Mongolia",
+        "most_recent_tweet_id": "2126894168404541698",
+        "name": "akira",
+        "pinned_tweet_id": "2120376126006772028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2093702123016040448/1788356732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095146074776436736/NmOhmoJ2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 149,
+          "following_count": 259,
+          "like_count": 1569,
+          "listed_count": 3,
+          "media_count": 36,
+          "tweet_count": 1171
+        },
+        "url": "",
+        "username": "7akiraMeow",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

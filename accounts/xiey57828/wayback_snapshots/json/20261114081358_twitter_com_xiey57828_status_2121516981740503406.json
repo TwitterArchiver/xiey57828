@@ -1,0 +1,440 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121516790593548288",
+        "3_2121516790585098240",
+        "3_2121516790635540480",
+        "3_2121516790589407232",
+        "3_2121516948014190592"
+      ]
+    },
+    "author_id": "1887391023976038400",
+    "conversation_id": "2121391266059735196",
+    "created_at": "2026-11-14T08:13:58.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T09:13:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121516981740503406"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2120509008029310976",
+          "start": 0,
+          "username": "bghtmqwq"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/aHBl2eYfiL",
+          "end": 36,
+          "expanded_url": "https://x.com/xiey57828/status/2121516981740503406/photo/1",
+          "media_key": "3_2121516790593548288",
+          "start": 13,
+          "url": "https://t.co/aHBl2eYfiL"
+        },
+        {
+          "display_url": "pic.x.com/aHBl2eYfiL",
+          "end": 36,
+          "expanded_url": "https://x.com/xiey57828/status/2121516981740503406/photo/2",
+          "media_key": "3_2121516790585098240",
+          "start": 13,
+          "url": "https://t.co/aHBl2eYfiL"
+        },
+        {
+          "display_url": "pic.x.com/aHBl2eYfiL",
+          "end": 36,
+          "expanded_url": "https://x.com/xiey57828/status/2121516981740503406/photo/3",
+          "media_key": "3_2121516790635540480",
+          "start": 13,
+          "url": "https://t.co/aHBl2eYfiL"
+        },
+        {
+          "display_url": "pic.x.com/aHBl2eYfiL",
+          "end": 36,
+          "expanded_url": "https://x.com/xiey57828/status/2121516981740503406/photo/4",
+          "media_key": "3_2121516790589407232",
+          "start": 13,
+          "url": "https://t.co/aHBl2eYfiL"
+        },
+        {
+          "display_url": "pic.x.com/aHBl2eYfiL",
+          "end": 36,
+          "expanded_url": "https://x.com/xiey57828/status/2121516981740503406/photo/5",
+          "media_key": "3_2121516948014190592",
+          "start": 13,
+          "url": "https://t.co/aHBl2eYfiL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121516981740503406",
+    "in_reply_to_user_id": "2120509008029310976",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2121516790593548288"
+      },
+      {
+        "media_key": "3_2121516790585098240"
+      },
+      {
+        "media_key": "3_2121516790635540480"
+      },
+      {
+        "media_key": "3_2121516790589407232"
+      },
+      {
+        "media_key": "3_2121516948014190592"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121508832123744296",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bghtmqwq 可以 https://t.co/aHBl2eYfiL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 941,
+        "media_key": "3_2121516790593548288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXEkR-Ba8AA-WoR.jpg",
+        "width": 1672
+      },
+      {
+        "height": 576,
+        "media_key": "3_2121516790585098240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXEkR9_aAAA_xFV.jpg",
+        "width": 960
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121516790635540480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXEkR-LbsAAAe-G.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2121516790589407232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXEkR-AbwAAxR4d.jpg",
+        "width": 1024
+      },
+      {
+        "height": 576,
+        "media_key": "3_2121516948014190592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXEkbIdbUAAwEGH.jpg",
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121516790593548288",
+            "3_2121516790585098240",
+            "3_2121516790635540480",
+            "3_2121516790589407232",
+            "3_2121516948014190592"
+          ]
+        },
+        "author_id": "1887391023976038400",
+        "conversation_id": "2121391266059735196",
+        "created_at": "2026-11-14T08:13:58.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:13:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121516981740503406"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2120509008029310976",
+              "start": 0,
+              "username": "bghtmqwq"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/aHBl2eYfiL",
+              "end": 36,
+              "expanded_url": "https://x.com/xiey57828/status/2121516981740503406/photo/1",
+              "media_key": "3_2121516790593548288",
+              "start": 13,
+              "url": "https://t.co/aHBl2eYfiL"
+            },
+            {
+              "display_url": "pic.x.com/aHBl2eYfiL",
+              "end": 36,
+              "expanded_url": "https://x.com/xiey57828/status/2121516981740503406/photo/2",
+              "media_key": "3_2121516790585098240",
+              "start": 13,
+              "url": "https://t.co/aHBl2eYfiL"
+            },
+            {
+              "display_url": "pic.x.com/aHBl2eYfiL",
+              "end": 36,
+              "expanded_url": "https://x.com/xiey57828/status/2121516981740503406/photo/3",
+              "media_key": "3_2121516790635540480",
+              "start": 13,
+              "url": "https://t.co/aHBl2eYfiL"
+            },
+            {
+              "display_url": "pic.x.com/aHBl2eYfiL",
+              "end": 36,
+              "expanded_url": "https://x.com/xiey57828/status/2121516981740503406/photo/4",
+              "media_key": "3_2121516790589407232",
+              "start": 13,
+              "url": "https://t.co/aHBl2eYfiL"
+            },
+            {
+              "display_url": "pic.x.com/aHBl2eYfiL",
+              "end": 36,
+              "expanded_url": "https://x.com/xiey57828/status/2121516981740503406/photo/5",
+              "media_key": "3_2121516948014190592",
+              "start": 13,
+              "url": "https://t.co/aHBl2eYfiL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121516981740503406",
+        "in_reply_to_user_id": "2120509008029310976",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121516790593548288"
+          },
+          {
+            "media_key": "3_2121516790585098240"
+          },
+          {
+            "media_key": "3_2121516790635540480"
+          },
+          {
+            "media_key": "3_2121516790589407232"
+          },
+          {
+            "media_key": "3_2121516948014190592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121508832123744296",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bghtmqwq 可以 https://t.co/aHBl2eYfiL"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2120509008029310976",
+        "conversation_id": "2121391266059735196",
+        "created_at": "2026-11-14T07:41:35.000Z",
+        "display_text_range": [
+          11,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T08:41:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121508832123744296"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1887391023976038400",
+              "start": 0,
+              "username": "xiey57828"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121508832123744296",
+        "in_reply_to_user_id": "1887391023976038400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121508291268297039",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiey57828 网页端行吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2121516981740503406",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2220,
+          "following_count": 659,
+          "like_count": 21733,
+          "listed_count": 6,
+          "media_count": 457,
+          "tweet_count": 7785
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-11T13:30:52.000Z",
+        "description": "📖🖥 大一计算机 /  🍰1989.06.04 /  🧊🔥 冰棍必须是烫的！/  🍥 断续含糖  / 🏳‍⚧🏳️‍🌈  无性别or跨女同 / 🦋 INFP-A  /   Ⓐ☭ 无政府共产主义   /   🪨登越无人见闻顶，重置五岳三山名",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "space.bilibili.com/37475756938387…",
+                "end": 23,
+                "expanded_url": "https://space.bilibili.com/3747575693838729",
+                "start": 0,
+                "url": "https://t.co/ZQsVAGHFkG"
+              }
+            ]
+          }
+        },
+        "id": "2120509008029310976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121515939565080888",
+        "name": "冰棍好烫喵qwq🍥",
+        "pinned_tweet_id": "2120821136028238335",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120509702765461504/KwmllmSk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 369,
+          "following_count": 59,
+          "like_count": 570,
+          "listed_count": 1,
+          "media_count": 28,
+          "tweet_count": 167
+        },
+        "url": "https://t.co/ZQsVAGHFkG",
+        "username": "bghtmqwq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

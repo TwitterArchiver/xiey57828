@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2129832410888233439",
+    "created_at": "2026-12-07T06:56:31.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T07:56:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129832410888233439"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2104613534231621632",
+          "start": 3,
+          "username": "negi_mk39xx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129832410888233439",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129800195961761826",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @negi_mk39xx: 很多时候遇到的让我比较困惑的言论是\n\n“天呐，一个女孩子居然会配电脑，会玩电，会修山地车”\n\n“你居然是女生？感觉你的爱好都有点像男生，你居然还会接这种机械组装的单子”\n\n就...作为木桶饭感触颇深，为什么要惊讶呢，我一直认为我们女生没什么不能…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2129832410888233439",
+        "created_at": "2026-12-07T06:56:31.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T07:56:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129832410888233439"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2104613534231621632",
+              "start": 3,
+              "username": "negi_mk39xx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129832410888233439",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129800195961761826",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @negi_mk39xx: 很多时候遇到的让我比较困惑的言论是\n\n“天呐，一个女孩子居然会配电脑，会玩电，会修山地车”\n\n“你居然是女生？感觉你的爱好都有点像男生，你居然还会接这种机械组装的单子”\n\n就...作为木桶饭感触颇深，为什么要惊讶呢，我一直认为我们女生没什么不能…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2104613534231621632",
+        "conversation_id": "2129800195961761826",
+        "created_at": "2026-12-07T04:48:31.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T05:48:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129800195961761826"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129800195961761826",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 881,
+          "like_count": 44,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "很多时候遇到的让我比较困惑的言论是\n\n“天呐，一个女孩子居然会配电脑，会玩电，会修山地车”\n\n“你居然是女生？感觉你的爱好都有点像男生，你居然还会接这种机械组装的单子”\n\n就...作为木桶饭感触颇深，为什么要惊讶呢，我一直认为我们女生没什么不能做的，也没有什么必须属于男人，这本就是霸权。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2129832410888233439",
+        "name": "沐桃",
+        "pinned_tweet_id": "2126699571833389535",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1796368004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128747268199399424/2mbgCvzX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2272,
+          "following_count": 672,
+          "like_count": 23115,
+          "listed_count": 5,
+          "media_count": 495,
+          "tweet_count": 8352
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-28T16:50:16.000Z",
+        "description": "一只笨葱🌱，会倒栽和猫猫叫🐱，会涩涩和发电⚡咕噜咕噜咕噜咕\nMtF HRT 24.1.31 | SRS 26.2.14 | 抑郁焦虑双相 | 视力残障 | 在校女大 | 独立开发者 | 抚蒂魔 | 拉拉 最好的姐姐 @RrkWM10400",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 119,
+                "start": 108,
+                "username": "RrkWM10400"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "snowmiku-home.top/ask",
+                "end": 23,
+                "expanded_url": "https://snowmiku-home.top/ask",
+                "start": 0,
+                "url": "https://t.co/sdlYqlFhdJ"
+              }
+            ]
+          }
+        },
+        "id": "2104613534231621632",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2129821582319292449",
+        "name": "酱葱🌈",
+        "pinned_tweet_id": "2116218277764771922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2104613534231621632/1791751036",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109382848407097344/IpB3HrcS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1377,
+          "following_count": 89,
+          "like_count": 454,
+          "listed_count": 6,
+          "media_count": 45,
+          "tweet_count": 376
+        },
+        "url": "https://t.co/sdlYqlFhdJ",
+        "username": "negi_mk39xx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

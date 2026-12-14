@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2094620069636735301",
+    "created_at": "2026-11-21T08:21:25.000Z",
+    "display_text_range": [
+      24,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T09:21:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124055571041272305"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1549875407922401281",
+          "start": 0,
+          "username": "Xiao_357"
+        },
+        {
+          "end": 23,
+          "id": "2041449281677045760",
+          "start": 10,
+          "username": "Sorcerer1311"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124055571041272305",
+    "in_reply_to_user_id": "1549875407922401281",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124049203441914132",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Xiao_357 @Sorcerer1311 买"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 525,
+        "media_key": "3_2124049191496228864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXojfGiWoAAy11c.jpg",
+        "width": 615
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2094620069636735301",
+        "created_at": "2026-11-21T08:21:25.000Z",
+        "display_text_range": [
+          24,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T09:21:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124055571041272305"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1549875407922401281",
+              "start": 0,
+              "username": "Xiao_357"
+            },
+            {
+              "end": 23,
+              "id": "2041449281677045760",
+              "start": 10,
+              "username": "Sorcerer1311"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124055571041272305",
+        "in_reply_to_user_id": "1549875407922401281",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124049203441914132",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Xiao_357 @Sorcerer1311 买"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124049191496228864"
+          ]
+        },
+        "author_id": "1549875407922401281",
+        "conversation_id": "2094620069636735301",
+        "created_at": "2026-11-21T07:56:07.000Z",
+        "display_text_range": [
+          25,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T08:56:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124049203441914132"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1887391023976038400",
+              "start": 0,
+              "username": "xiey57828"
+            },
+            {
+              "end": 24,
+              "id": "2041449281677045760",
+              "start": 11,
+              "username": "Sorcerer1311"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0dv2QGZK6a",
+              "end": 72,
+              "expanded_url": "https://x.com/Xiao_357/status/2124049203441914132/photo/1",
+              "media_key": "3_2124049191496228864",
+              "start": 49,
+              "url": "https://t.co/0dv2QGZK6a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124049203441914132",
+        "in_reply_to_user_id": "1887391023976038400",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124049191496228864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2094942242586951994",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiey57828 @Sorcerer1311 请问你用的是这一款吗？听这么说都想买了试一试了 https://t.co/0dv2QGZK6a"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2124055571041272305",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2248,
+          "following_count": 665,
+          "like_count": 22229,
+          "listed_count": 6,
+          "media_count": 472,
+          "tweet_count": 7964
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-20T21:56:11.000Z",
+        "description": "ISFP｜ ｜🪴🌸 | CN",
+        "id": "1549875407922401281",
+        "is_identity_verified": false,
+        "location": "Happyland",
+        "most_recent_tweet_id": "2124055034103267481",
+        "name": "小青鳉",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120547952523444224/akE8Xijq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2360,
+          "following_count": 556,
+          "like_count": 22663,
+          "listed_count": 8,
+          "media_count": 452,
+          "tweet_count": 3326
+        },
+        "url": "",
+        "username": "Xiao_357",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-07T09:33:46.000Z",
+        "description": "06｜性别Queer｜大证含糖｜ENTP｜ 985本科在读 ｜ 公路车｜精英社会自由主义｜AI/美股/电信/药理/哲学/政经｜Cantonese｜美股交易员｜ 胡闹厨房｜随缘发生活和观点，照片无p ｜ 🚪28.8｜互fo可面",
+        "id": "2041449281677045760",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2124050713835897246",
+        "name": "索瑟尔 𝓢𝓸𝓻𝓬𝓮𝓻𝓮𝓻🍥",
+        "pinned_tweet_id": "2123126023667814792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041449281677045760/1787357405",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072703506100977664/gMi_fG2-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2275,
+          "following_count": 1234,
+          "like_count": 4095,
+          "listed_count": 1,
+          "media_count": 819,
+          "tweet_count": 6001
+        },
+        "url": "",
+        "username": "Sorcerer1311",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

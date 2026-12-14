@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2126978083211366442",
+    "created_at": "2026-12-07T10:33:10.000Z",
+    "display_text_range": [
+      16,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T11:33:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129886931441811673"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1385919167971282946",
+          "start": 0,
+          "username": "whyyoutangping"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129886931441811673",
+    "in_reply_to_user_id": "1385919167971282946",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126978083211366442",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@whyyoutangping 日贴咋样啊。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1312,
+        "media_key": "3_2126977651718193152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSK56_bgAAasxL.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1111,
+        "media_key": "3_2126977985471479808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSLNWUagAAWkmV.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2126978083211366442",
+        "created_at": "2026-12-07T10:33:10.000Z",
+        "display_text_range": [
+          16,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T11:33:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129886931441811673"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1385919167971282946",
+              "start": 0,
+              "username": "whyyoutangping"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129886931441811673",
+        "in_reply_to_user_id": "1385919167971282946",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126978083211366442",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@whyyoutangping 日贴咋样啊。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126977651718193152",
+            "3_2126977985471479808"
+          ]
+        },
+        "author_id": "1385919167971282946",
+        "conversation_id": "2126978083211366442",
+        "created_at": "2026-11-29T09:54:27.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T10:54:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126978083211366442"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NFc05uPUaC",
+              "end": 85,
+              "expanded_url": "https://x.com/whyyoutangping/status/2126978083211366442/photo/1",
+              "media_key": "3_2126977651718193152",
+              "start": 62,
+              "url": "https://t.co/NFc05uPUaC"
+            },
+            {
+              "display_url": "pic.x.com/NFc05uPUaC",
+              "end": 85,
+              "expanded_url": "https://x.com/whyyoutangping/status/2126978083211366442/photo/2",
+              "media_key": "3_2126977985471479808",
+              "start": 62,
+              "url": "https://t.co/NFc05uPUaC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126978083211366442",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126977651718193152"
+          },
+          {
+            "media_key": "3_2126977985471479808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 690,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "唉，经过了很久的考虑以及和好多xyn谈心后。依然是走上了没那么彻底的HRT？还未打算服用抗雄⁄(⁄ ⁄ ⁄ω⁄ ⁄ ⁄)⁄ https://t.co/NFc05uPUaC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2129886931441811673",
+        "name": "沐桃",
+        "pinned_tweet_id": "2126699571833389535",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1796368004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128747268199399424/2mbgCvzX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2274,
+          "following_count": 672,
+          "like_count": 23135,
+          "listed_count": 5,
+          "media_count": 495,
+          "tweet_count": 8358
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-24T11:31:04.000Z",
+        "description": "曾经的豆娘变成无证含糖（雌贴）？？？｜贴雌日2026.11.29｜04｜心情超棒欢｜迎来亲亲抱抱贴贴喵！（翻车友跨喵！）｜喜欢我就啃一口豆娘喵｜沪国牛马不是沪✌｜也许是MTX🏳️‍🌈｜互fo喵！！！\n欢迎骚扰我喵：https://t.co/fmhkL0PNyb\nhttps://t.co/BBTMD4eD93",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/tangpingDN",
+                "end": 130,
+                "expanded_url": "http://t.me/tangpingDN",
+                "start": 107,
+                "url": "https://t.co/fmhkL0PNyb"
+              },
+              {
+                "display_url": "ngl.link/soyiso72622",
+                "end": 154,
+                "expanded_url": "https://ngl.link/soyiso72622",
+                "start": 131,
+                "url": "https://t.co/BBTMD4eD93"
+              }
+            ]
+          }
+        },
+        "id": "1385919167971282946",
+        "is_identity_verified": false,
+        "location": "大豆星球",
+        "most_recent_tweet_id": "2129857262319702351",
+        "name": "豆娘𝑆𝑜𝑦𝑖𝑠𝑜～🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1385919167971282946/1780987997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124898150112731136/tUPpIJTT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 343,
+          "following_count": 176,
+          "like_count": 3364,
+          "listed_count": 0,
+          "media_count": 51,
+          "tweet_count": 1638
+        },
+        "url": "",
+        "username": "whyyoutangping",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

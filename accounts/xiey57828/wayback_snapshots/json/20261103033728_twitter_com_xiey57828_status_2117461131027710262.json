@@ -1,0 +1,398 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2117461131027710262",
+    "created_at": "2026-11-03T03:37:28.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T04:37:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117461131027710262"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/YLDLZN/status/…",
+          "end": 35,
+          "expanded_url": "https://twitter.com/YLDLZN/status/2117228834462535708",
+          "start": 12,
+          "url": "https://t.co/8NMeWdB8iS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117461131027710262",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117228834462535708",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "造谣一张嘴，辟谣跑断腿 https://t.co/8NMeWdB8iS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1706,
+        "media_key": "3_2117228645827964928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHoPF7bcAAZ67_.jpg",
+        "width": 1279
+      },
+      {
+        "duration_ms": 5466,
+        "height": 720,
+        "media_key": "13_2117228656116502528",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117228656116502528/img/eyso_Zo9wV31auqO.jpg",
+        "public_metrics": {
+          "view_count": 503296
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117228656116502528/vid/avc1/480x270/y3Nrf0mCG1W_jC6U.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117228656116502528/vid/avc1/640x360/-PtYrohLylp-pj8U.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117228656116502528/vid/avc1/1280x720/pCqknyBoyvp75t9_.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117228656116502528/pl/ZWq2XQ9M09_w2cBC.m3u8"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "duration_ms": 20666,
+        "height": 1280,
+        "media_key": "13_2117228676207267840",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117228676207267840/img/QL0ngNdvlsqxzLie.jpg",
+        "public_metrics": {
+          "view_count": 60667
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117228676207267840/vid/avc1/320x568/ss65VIFmZQw3Hq6Z.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117228676207267840/vid/avc1/480x852/t8AHkcEZqeTQXQPl.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117228676207267840/vid/avc1/720x1280/miGCmn4QteNfGwmZ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117228676207267840/pl/ySVzFQhr0k5okyCf.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 28066,
+        "height": 1280,
+        "media_key": "13_2117228726253735936",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117228726253735936/img/M9um7RLqFFr_pc4f.jpg",
+        "public_metrics": {
+          "view_count": 34947
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117228726253735936/vid/avc1/320x568/RSf8sVMUUcO3pHJ3.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117228726253735936/vid/avc1/480x852/JZYGB4-qlWgaN1Av.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117228726253735936/vid/avc1/720x1280/c2VOHISa_9DTAOzi.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117228726253735936/pl/39P8U6PfYBs_oV_H.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2117461131027710262",
+        "created_at": "2026-11-03T03:37:28.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T04:37:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117461131027710262"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/YLDLZN/status/…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/YLDLZN/status/2117228834462535708",
+              "start": 12,
+              "url": "https://t.co/8NMeWdB8iS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117461131027710262",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117228834462535708",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "造谣一张嘴，辟谣跑断腿 https://t.co/8NMeWdB8iS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117228645827964928",
+            "13_2117228656116502528",
+            "13_2117228676207267840",
+            "13_2117228726253735936"
+          ]
+        },
+        "author_id": "1594934407432847360",
+        "conversation_id": "2117228834462535708",
+        "created_at": "2026-11-02T12:14:25.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T13:14:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117228834462535708"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/G9F9N1qpcJ",
+              "end": 60,
+              "expanded_url": "https://x.com/YLDLZN/status/2117228834462535708/video/1",
+              "media_key": "3_2117228645827964928",
+              "start": 37,
+              "url": "https://t.co/G9F9N1qpcJ"
+            },
+            {
+              "display_url": "pic.x.com/G9F9N1qpcJ",
+              "end": 60,
+              "expanded_url": "https://x.com/YLDLZN/status/2117228834462535708/video/1",
+              "media_key": "13_2117228656116502528",
+              "start": 37,
+              "url": "https://t.co/G9F9N1qpcJ"
+            },
+            {
+              "display_url": "pic.x.com/G9F9N1qpcJ",
+              "end": 60,
+              "expanded_url": "https://x.com/YLDLZN/status/2117228834462535708/video/1",
+              "media_key": "13_2117228676207267840",
+              "start": 37,
+              "url": "https://t.co/G9F9N1qpcJ"
+            },
+            {
+              "display_url": "pic.x.com/G9F9N1qpcJ",
+              "end": 60,
+              "expanded_url": "https://x.com/YLDLZN/status/2117228834462535708/video/1",
+              "media_key": "13_2117228726253735936",
+              "start": 37,
+              "url": "https://t.co/G9F9N1qpcJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117228834462535708",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117228645827964928"
+          },
+          {
+            "media_key": "13_2117228656116502528"
+          },
+          {
+            "media_key": "13_2117228676207267840"
+          },
+          {
+            "media_key": "13_2117228726253735936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 688,
+          "impression_count": 997212,
+          "like_count": 2231,
+          "quote_count": 28,
+          "reply_count": 521,
+          "retweet_count": 112
+        },
+        "reply_settings": "everyone",
+        "text": "秀啊，武汉工商学院，一个大一男生，女扮男装住进女生宿舍，三个月了才暴露。 https://t.co/G9F9N1qpcJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "🍑MtF，母狗，抖m\n😺156cm 51kg\n❤️无不良嗜好\n🎂18岁 大一\n😱性格古怪\n🏥无精神病不吃除hrt外的药\n😇持证残疾人\n\n我会像个正常女孩生活…是吧？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2117461131027710262",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2129,
+          "following_count": 649,
+          "like_count": 20891,
+          "listed_count": 3,
+          "media_count": 442,
+          "tweet_count": 7513
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-22T06:02:57.000Z",
+        "description": "皇汉｜反女权｜gender equality｜반페미｜アンチフェミ｜антифем｜日月之行，若出其中；星汉灿烂，若出其里",
+        "id": "1594934407432847360",
+        "is_identity_verified": false,
+        "location": "暴风城",
+        "most_recent_tweet_id": "2117433832404144633",
+        "name": "伊利丹",
+        "pinned_tweet_id": "2061349950571827654",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1594934407432847360/1778818000",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112791824637325312/jOQFYYve_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11307,
+          "following_count": 606,
+          "like_count": 32,
+          "listed_count": 17,
+          "media_count": 2333,
+          "tweet_count": 3120
+        },
+        "url": "",
+        "username": "YLDLZN",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

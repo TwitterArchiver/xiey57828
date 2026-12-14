@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129562411678269442"
+      ],
+      "media_source_tweet_id": [
+        "2129564011033444574"
+      ]
+    },
+    "author_id": "1887391023976038400",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2129566964742033752",
+    "created_at": "2026-12-06T13:21:44.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T14:21:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129566964742033752"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2086258214631591936",
+          "start": 3,
+          "username": "netxfer"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UecI8dIB3v",
+          "end": 54,
+          "expanded_url": "https://x.com/netxfer/status/2129564011033444574/photo/1",
+          "media_key": "3_2129562411678269442",
+          "start": 31,
+          "url": "https://t.co/UecI8dIB3v"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129566964742033752",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129562411678269442"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129564011033444574",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @netxfer: 很难想象我们这顿晚饭聚集了多少大仙 https://t.co/UecI8dIB3v"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 768,
+        "media_key": "3_2129562411678269442",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY25uwMbgAIZhh9.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129562411678269442"
+          ],
+          "media_source_tweet_id": [
+            "2129564011033444574"
+          ]
+        },
+        "author_id": "1887391023976038400",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2129566964742033752",
+        "created_at": "2026-12-06T13:21:44.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T14:21:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129566964742033752"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2086258214631591936",
+              "start": 3,
+              "username": "netxfer"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UecI8dIB3v",
+              "end": 54,
+              "expanded_url": "https://x.com/netxfer/status/2129564011033444574/photo/1",
+              "media_key": "3_2129562411678269442",
+              "start": 31,
+              "url": "https://t.co/UecI8dIB3v"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129566964742033752",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129562411678269442"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129564011033444574",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @netxfer: 很难想象我们这顿晚饭聚集了多少大仙 https://t.co/UecI8dIB3v"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129562411678269442"
+          ]
+        },
+        "author_id": "2086258214631591936",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2129564011033444574",
+        "created_at": "2026-12-06T13:10:00.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T14:10:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129564011033444574"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UecI8dIB3v",
+              "end": 41,
+              "expanded_url": "https://x.com/netxfer/status/2129564011033444574/photo/1",
+              "media_key": "3_2129562411678269442",
+              "start": 18,
+              "url": "https://t.co/UecI8dIB3v"
+            },
+            {
+              "display_url": "x.com/n552aa8/status…",
+              "end": 65,
+              "expanded_url": "https://twitter.com/n552aa8/status/2129554777512231194",
+              "start": 42,
+              "url": "https://t.co/rnF5bePJux"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129564011033444574",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129562411678269442"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129554777512231194",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "很难想象我们这顿晚饭聚集了多少大仙 https://t.co/UecI8dIB3v https://t.co/rnF5bePJux"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2129566964742033752",
+        "name": "沐桃",
+        "pinned_tweet_id": "2126699571833389535",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1796368004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128747268199399424/2mbgCvzX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2268,
+          "following_count": 673,
+          "like_count": 23053,
+          "listed_count": 5,
+          "media_count": 492,
+          "tweet_count": 8326
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T01:09:40.000Z",
+        "description": "过气C++程序员/1986.11生于西安鄠邑/2013.10起常驻上海张江/172cm/70kg/性别认同女/无性恋/2026.8.26起含糖/精神状态正常/MtF也可能是MtX/心理年龄可能定格在2009年大学毕业的22岁",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/netxfer",
+                "end": 23,
+                "expanded_url": "https://github.com/netxfer",
+                "start": 0,
+                "url": "https://t.co/IoGIfLvTeM"
+              }
+            ]
+          }
+        },
+        "id": "2086258214631591936",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2129566916088123673",
+        "name": "天涯過客",
+        "pinned_tweet_id": "2115866264732336162",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086258214631591936/1796505946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127454041215303680/NdEdt1f-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 446,
+          "following_count": 365,
+          "like_count": 15449,
+          "listed_count": 1,
+          "media_count": 124,
+          "tweet_count": 2013
+        },
+        "url": "https://t.co/IoGIfLvTeM",
+        "username": "netxfer",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

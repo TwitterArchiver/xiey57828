@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2121738380967055753",
+    "created_at": "2026-11-14T23:21:54.000Z",
+    "display_text_range": [
+      27,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T00:21:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121745466610344237"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1714835082807234560",
+          "start": 0,
+          "username": "SumikyouHideru"
+        },
+        {
+          "end": 26,
+          "id": "1798691696001355776",
+          "start": 16,
+          "username": "ZaoTon618"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121745466610344237",
+    "in_reply_to_user_id": "1714835082807234560",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121739694484697476",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SumikyouHideru @ZaoTon618 不会说话当你的哑巴不行吗，你自己看看自己发的都是什么内容，炒作狗就别到处咬人了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2121738380967055753",
+        "created_at": "2026-11-14T23:21:54.000Z",
+        "display_text_range": [
+          27,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T00:21:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121745466610344237"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1714835082807234560",
+              "start": 0,
+              "username": "SumikyouHideru"
+            },
+            {
+              "end": 26,
+              "id": "1798691696001355776",
+              "start": 16,
+              "username": "ZaoTon618"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121745466610344237",
+        "in_reply_to_user_id": "1714835082807234560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121739694484697476",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SumikyouHideru @ZaoTon618 不会说话当你的哑巴不行吗，你自己看看自己发的都是什么内容，炒作狗就别到处咬人了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1714835082807234560",
+        "conversation_id": "2121738380967055753",
+        "created_at": "2026-11-14T22:58:57.000Z",
+        "display_text_range": [
+          22,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T23:58:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121739694484697476"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1887391023976038400",
+              "start": 0,
+              "username": "xiey57828"
+            },
+            {
+              "end": 21,
+              "id": "1798691696001355776",
+              "start": 11,
+              "username": "ZaoTon618"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121739694484697476",
+        "in_reply_to_user_id": "1887391023976038400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121738380967055753",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiey57828 @ZaoTon618 活全家炒作狗群😅"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2121745466610344237",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2224,
+          "following_count": 660,
+          "like_count": 21815,
+          "listed_count": 6,
+          "media_count": 459,
+          "tweet_count": 7806
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-19T02:45:37.000Z",
+        "description": "顺直男，讨厌男性刻板印象，厌恶雄性第二性征，或许是MTX\n🍥 since Jun. 2026\nborn Oct. 2002\nany pronouns are ok\n失业中…",
+        "id": "1714835082807234560",
+        "is_identity_verified": false,
+        "location": "上海",
+        "most_recent_tweet_id": "2121739694484697476",
+        "name": "澄恭",
+        "pinned_tweet_id": "2119114721391755366",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1714835082807234560/1782129960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106227500364005376/w-Vpoh6m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 297,
+          "following_count": 103,
+          "like_count": 154,
+          "listed_count": 1,
+          "media_count": 30,
+          "tweet_count": 568
+        },
+        "url": "",
+        "username": "SumikyouHideru",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-06T12:21:58.000Z",
+        "description": "HRT2023.11.21🍥｜小证含糖🍬｜家长不管党🍃｜性格良好✨｜农村小跨妹🌾｜生产日期2009🥳｜账号用于分享日常，给自己留下珍贵的回忆📝｜🉑互fo会查主页｜不发负面内容｜查询跨性别相关资料请前往https://t.co/ybeWXNWPKu",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "2345.lgbt",
+                "end": 123,
+                "expanded_url": "http://2345.lgbt",
+                "start": 100,
+                "url": "https://t.co/ybeWXNWPKu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/Re_ZaoTon",
+                "end": 23,
+                "expanded_url": "https://x.com/Re_ZaoTon",
+                "start": 0,
+                "url": "https://t.co/oxrZvRwCc1"
+              }
+            ]
+          }
+        },
+        "id": "1798691696001355776",
+        "is_identity_verified": false,
+        "location": "梦",
+        "most_recent_tweet_id": "2121656770070548974",
+        "name": "枣桐酱🍥",
+        "pinned_tweet_id": "2121425206036365624",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1798691696001355776/1770716250",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121524123407155200/dbV6Hj-5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1911,
+          "following_count": 939,
+          "like_count": 33414,
+          "listed_count": 2,
+          "media_count": 179,
+          "tweet_count": 1917
+        },
+        "url": "https://t.co/oxrZvRwCc1",
+        "username": "ZaoTon618",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

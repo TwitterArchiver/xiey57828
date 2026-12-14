@@ -1,0 +1,303 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2120143418185949421",
+    "created_at": "2026-11-11T05:44:28.000Z",
+    "display_text_range": [
+      12,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T06:44:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120392192179204408"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "623965569",
+          "start": 0,
+          "username": "nothousand"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120392192179204408",
+    "in_reply_to_user_id": "623965569",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120143418185949421",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nothousand 羡慕"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 4533,
+        "height": 1280,
+        "media_key": "13_2120143327676997632",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120143327676997632/img/kv6nGxNr-YVNvPol.jpg",
+        "public_metrics": {
+          "view_count": 813
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120143327676997632/vid/avc1/320x568/mEZAGDJE93ELocyQ.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120143327676997632/vid/avc1/480x852/eyvebHIOm_wrZrX4.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120143327676997632/vid/avc1/720x1280/2vbTdCiCJJeKdhHh.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120143327676997632/pl/tFkRFK6r6oTp8oi4.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2120143418185949421",
+        "created_at": "2026-11-11T05:44:28.000Z",
+        "display_text_range": [
+          12,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T06:44:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120392192179204408"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "623965569",
+              "start": 0,
+              "username": "nothousand"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120392192179204408",
+        "in_reply_to_user_id": "623965569",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120143418185949421",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nothousand 羡慕"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120143327676997632"
+          ]
+        },
+        "author_id": "623965569",
+        "conversation_id": "2120143418185949421",
+        "created_at": "2026-11-10T13:15:55.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T14:15:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120143418185949421"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JAuVvDfjjI",
+              "end": 98,
+              "expanded_url": "https://x.com/nothousand/status/2120143418185949421/video/1",
+              "media_key": "13_2120143327676997632",
+              "start": 75,
+              "url": "https://t.co/JAuVvDfjjI"
+            },
+            {
+              "display_url": "x.com/nothousand/sta…",
+              "end": 122,
+              "expanded_url": "https://twitter.com/nothousand/status/1985661761522147762",
+              "start": 99,
+              "url": "https://t.co/tx0fR1YtbX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120143418185949421",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2120143327676997632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1943,
+          "like_count": 31,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1985661761522147762",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "从小揪揪长到这么长用了一年。手感依然很好，最近好喜欢这样玩头发。\n其实头发生长的速度还是比我预期的稍微快一点！明年再来对比看看！我的目标是散发过臀！ https://t.co/JAuVvDfjjI https://t.co/tx0fR1YtbX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2120392192179204408",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2219,
+          "following_count": 661,
+          "like_count": 21524,
+          "listed_count": 6,
+          "media_count": 455,
+          "tweet_count": 7713
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-07-01T16:27:02.000Z",
+        "description": "并非这个世界的生命体\n生理女 心理女\n谢谢喜欢 有缘再见",
+        "id": "623965569",
+        "is_identity_verified": false,
+        "location": "earth",
+        "most_recent_tweet_id": "2120389723005087979",
+        "name": "菁芊镜華",
+        "pinned_tweet_id": "2067307566095556947",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/623965569/1748187103",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108231784572055552/k8FBvSzK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5239,
+          "following_count": 125,
+          "like_count": 11260,
+          "listed_count": 19,
+          "media_count": 681,
+          "tweet_count": 6641
+        },
+        "url": "",
+        "username": "nothousand",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

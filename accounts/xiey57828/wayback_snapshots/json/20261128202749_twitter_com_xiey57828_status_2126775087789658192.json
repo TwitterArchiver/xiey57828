@@ -1,0 +1,363 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2126725714322104437",
+    "created_at": "2026-11-28T20:27:49.000Z",
+    "display_text_range": [
+      29,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T21:27:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126775087789658192"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2104374000998547456",
+          "start": 0,
+          "username": "HabaraRei2333"
+        },
+        {
+          "end": 28,
+          "id": "2067535566535815168",
+          "start": 15,
+          "username": "yumumu_msknb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126775087789658192",
+    "in_reply_to_user_id": "2104374000998547456",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126725714322104437",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HabaraRei2333 @yumumu_msknb 生日快乐\n我第一次看到主页真有气球"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 50589,
+        "height": 960,
+        "media_key": "13_2126725656427855872",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126725656427855872/img/WTt7MX4RVcsCaHmC.jpg",
+        "public_metrics": {
+          "view_count": 297
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126725656427855872/vid/avc1/480x360/RCoUeKsZlSQFHZbk.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126725656427855872/vid/avc1/1280x960/n6aTMedYbjeCmLbS.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126725656427855872/pl/7G71v-37AX458FXf.m3u8"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126725656427855872/vid/avc1/360x270/O5SD7fvDCqmO0xd9.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126725656427855872/vid/avc1/960x720/zURP5EhbGJMcj5EA.mp4"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2126725714322104437",
+        "created_at": "2026-11-28T20:27:49.000Z",
+        "display_text_range": [
+          29,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T21:27:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126775087789658192"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2104374000998547456",
+              "start": 0,
+              "username": "HabaraRei2333"
+            },
+            {
+              "end": 28,
+              "id": "2067535566535815168",
+              "start": 15,
+              "username": "yumumu_msknb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126775087789658192",
+        "in_reply_to_user_id": "2104374000998547456",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126725714322104437",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HabaraRei2333 @yumumu_msknb 生日快乐\n我第一次看到主页真有气球"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126725656427855872"
+          ]
+        },
+        "author_id": "2104374000998547456",
+        "conversation_id": "2126725714322104437",
+        "created_at": "2026-11-28T17:11:37.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T18:11:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126725714322104437"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 59,
+              "id": "2067535566535815168",
+              "start": 46,
+              "username": "yumumu_msknb"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zE0ec2jXVu",
+              "end": 100,
+              "expanded_url": "https://x.com/HabaraRei2333/status/2126725714322104437/video/1",
+              "media_key": "13_2126725656427855872",
+              "start": 77,
+              "url": "https://t.co/zE0ec2jXVu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126725714322104437",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2126725656427855872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 568,
+          "like_count": 27,
+          "quote_count": 0,
+          "reply_count": 16,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "生日辣！！！谢谢小霖妹妹的祝福！！！天呐，零酱好开心🥰，久违的把阿零逗笑了，脸颊都酸酸的了！@yumumu_msknb\n阿零会做更好大姐姐！还要美美的。 https://t.co/zE0ec2jXVu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人\n\n做我认为对的事，挨我该挨的骂",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2126775087789658192",
+        "name": "沐桃",
+        "pinned_tweet_id": "2126699571833389535",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2265,
+          "following_count": 673,
+          "like_count": 22648,
+          "listed_count": 6,
+          "media_count": 483,
+          "tweet_count": 8146
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-28T00:55:10.000Z",
+        "description": "账号重生×6 😵 1400fo @2020520Rei重生|淡推中|\n不纪念过去的账号，而是纪念逝去的人和事\n努力转变正常人ing～🥰\n 163cm  45kg（超可爱小小只小女孩）🤤\n已删除跨籍（即便本质跨🏳️‍⚧️）        \n😼聊天群：921102646\n阿零的小信箱↓↓↓📬（有什么都可以说哦）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 27,
+                "start": 16,
+                "username": "2020520Rei"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/habararei2333",
+                "end": 23,
+                "expanded_url": "https://ngl.link/habararei2333",
+                "start": 0,
+                "url": "https://t.co/f8Fmed7h3a"
+              }
+            ]
+          }
+        },
+        "id": "2104374000998547456",
+        "is_identity_verified": false,
+        "location": "0km",
+        "most_recent_tweet_id": "2126760531541533169",
+        "name": "ReiOᴗoಣ零酱🍥",
+        "pinned_tweet_id": "2126725714322104437",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2104374000998547456/1790579661",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122889773157134336/qXEfRaqS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 652,
+          "following_count": 303,
+          "like_count": 3048,
+          "listed_count": 2,
+          "media_count": 25,
+          "tweet_count": 1174
+        },
+        "url": "https://t.co/f8Fmed7h3a",
+        "username": "HabaraRei2333",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-18T09:11:58.000Z",
+        "description": "被摧毁的避难所\n关于我是谁不重要",
+        "id": "2067535566535815168",
+        "is_identity_verified": false,
+        "location": "躺在你身边",
+        "most_recent_tweet_id": "2113586316176961676",
+        "name": "负负得正",
+        "pinned_tweet_id": "2075658366651613615",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2067535566535815168/1783709527",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083296124949938176/KIY_WS6A_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 178,
+          "following_count": 177,
+          "like_count": 315,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 324
+        },
+        "url": "",
+        "username": "yumumu_msknb",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

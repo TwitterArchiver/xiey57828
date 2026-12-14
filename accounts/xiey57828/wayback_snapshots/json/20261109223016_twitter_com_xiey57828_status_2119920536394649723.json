@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "This entity tracks all conversations about going out.",
+          "id": "1045046778876153856",
+          "name": "Going Out"
+        }
+      }
+    ],
+    "conversation_id": "2119818752850305168",
+    "created_at": "2026-11-09T22:30:16.000Z",
+    "display_text_range": [
+      13,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T23:30:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119920536394649723"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2104613534231621632",
+          "start": 0,
+          "username": "negi_mk39xx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119920536394649723",
+    "in_reply_to_user_id": "2104613534231621632",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119818752850305168",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@negi_mk39xx 抱抱抱抱…还是尽量推掉晚上的吧，我晚上都不咋上下楼梯，外出的话可以随身带一个大范围手电筒"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "This entity tracks all conversations about going out.",
+              "id": "1045046778876153856",
+              "name": "Going Out"
+            }
+          }
+        ],
+        "conversation_id": "2119818752850305168",
+        "created_at": "2026-11-09T22:30:16.000Z",
+        "display_text_range": [
+          13,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T23:30:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119920536394649723"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2104613534231621632",
+              "start": 0,
+              "username": "negi_mk39xx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119920536394649723",
+        "in_reply_to_user_id": "2104613534231621632",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119818752850305168",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@negi_mk39xx 抱抱抱抱…还是尽量推掉晚上的吧，我晚上都不咋上下楼梯，外出的话可以随身带一个大范围手电筒"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2104613534231621632",
+        "conversation_id": "2119818752850305168",
+        "created_at": "2026-11-09T15:45:49.000Z",
+        "display_text_range": [
+          0,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T16:45:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119818752850305168"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/negi_mk39xx/st…",
+              "end": 171,
+              "expanded_url": "https://twitter.com/negi_mk39xx/status/2119817671701336260",
+              "start": 148,
+              "url": "https://t.co/L65VZ62NJk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119818752850305168",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 452,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119817671701336260",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "然后，我中途去了教学楼交一份资料。\n下台阶的时候，因为看不清颜色深度，一脚踩空摔下去了，鞋子飞了\n旁边没有一个人，我用仅剩的一点视野在漆黑的台阶上摸索着找我的鞋子..\n我简直感觉自己像废人一样，我的脑子里全都是“劣等物种，清除基因...”之类的文字...\n而且因为药效我根本不想哭，我平静的想死 https://t.co/L65VZ62NJk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2119920536394649723",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2198,
+          "following_count": 657,
+          "like_count": 21423,
+          "listed_count": 6,
+          "media_count": 452,
+          "tweet_count": 7672
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-28T16:50:16.000Z",
+        "description": "一只笨葱🌱，会倒栽和猫猫叫🐱，会涩涩和发电⚡咕噜咕噜咕噜咕\nMtF HRT 24.1.31 | SRS 26.2.14 | 抑郁焦虑双相 | 视力残障 | 在校女大 | 独立开发者 | 抚蒂魔 | 拉拉 最好的姐姐 @RrkWM10400",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 119,
+                "start": 108,
+                "username": "RrkWM10400"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "snowmiku-home.top/ask",
+                "end": 23,
+                "expanded_url": "https://snowmiku-home.top/ask",
+                "start": 0,
+                "url": "https://t.co/sdlYqlFhdJ"
+              }
+            ]
+          }
+        },
+        "id": "2104613534231621632",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2119903917794562296",
+        "name": "酱葱🌈",
+        "pinned_tweet_id": "2116218277764771922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2104613534231621632/1791751036",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109382848407097344/IpB3HrcS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 720,
+          "following_count": 65,
+          "like_count": 164,
+          "listed_count": 4,
+          "media_count": 18,
+          "tweet_count": 115
+        },
+        "url": "https://t.co/sdlYqlFhdJ",
+        "username": "negi_mk39xx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

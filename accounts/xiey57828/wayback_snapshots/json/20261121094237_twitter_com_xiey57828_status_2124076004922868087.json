@@ -1,0 +1,728 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2123990926465122697",
+    "created_at": "2026-11-21T09:42:37.000Z",
+    "display_text_range": [
+      112,
+      115
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T10:42:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124076004922868087"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2086258214631591936",
+          "start": 0,
+          "username": "netxfer"
+        },
+        {
+          "end": 16,
+          "id": "1690570637499154432",
+          "start": 9,
+          "username": "zhweaa"
+        },
+        {
+          "end": 27,
+          "id": "1893109107034574848",
+          "start": 17,
+          "username": "E1ysium__"
+        },
+        {
+          "end": 39,
+          "id": "2089649353724153856",
+          "start": 28,
+          "username": "yu_kirins2"
+        },
+        {
+          "end": 55,
+          "id": "1714835082807234560",
+          "start": 40,
+          "username": "SumikyouHideru"
+        },
+        {
+          "end": 63,
+          "id": "1032921581809541120",
+          "start": 56,
+          "username": "skoqaq"
+        },
+        {
+          "end": 78,
+          "id": "1584177240274706434",
+          "start": 64,
+          "username": "sinkingMisery"
+        },
+        {
+          "end": 95,
+          "id": "1444716723978981380",
+          "start": 79,
+          "username": "EleanorAnatidae"
+        },
+        {
+          "end": 111,
+          "id": "1894461745277931524",
+          "start": 96,
+          "username": "Rain_Antar1121"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124076004922868087",
+    "in_reply_to_user_id": "2086258214631591936",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123990926465122697",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@netxfer @zhweaa @E1ysium__ @yu_kirins2 @SumikyouHideru @skoqaq @sinkingMisery @EleanorAnatidae @Rain_Antar1121 好厉害"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1537,
+        "media_key": "3_2123990917996810240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXnufI1bEAAiJil.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2123990926465122697",
+        "created_at": "2026-11-21T09:42:37.000Z",
+        "display_text_range": [
+          112,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T10:42:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124076004922868087"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2086258214631591936",
+              "start": 0,
+              "username": "netxfer"
+            },
+            {
+              "end": 16,
+              "id": "1690570637499154432",
+              "start": 9,
+              "username": "zhweaa"
+            },
+            {
+              "end": 27,
+              "id": "1893109107034574848",
+              "start": 17,
+              "username": "E1ysium__"
+            },
+            {
+              "end": 39,
+              "id": "2089649353724153856",
+              "start": 28,
+              "username": "yu_kirins2"
+            },
+            {
+              "end": 55,
+              "id": "1714835082807234560",
+              "start": 40,
+              "username": "SumikyouHideru"
+            },
+            {
+              "end": 63,
+              "id": "1032921581809541120",
+              "start": 56,
+              "username": "skoqaq"
+            },
+            {
+              "end": 78,
+              "id": "1584177240274706434",
+              "start": 64,
+              "username": "sinkingMisery"
+            },
+            {
+              "end": 95,
+              "id": "1444716723978981380",
+              "start": 79,
+              "username": "EleanorAnatidae"
+            },
+            {
+              "end": 111,
+              "id": "1894461745277931524",
+              "start": 96,
+              "username": "Rain_Antar1121"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124076004922868087",
+        "in_reply_to_user_id": "2086258214631591936",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123990926465122697",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@netxfer @zhweaa @E1ysium__ @yu_kirins2 @SumikyouHideru @skoqaq @sinkingMisery @EleanorAnatidae @Rain_Antar1121 好厉害"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123990917996810240"
+          ]
+        },
+        "author_id": "2086258214631591936",
+        "conversation_id": "2123990926465122697",
+        "created_at": "2026-11-21T04:04:33.000Z",
+        "display_text_range": [
+          0,
+          163
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T05:04:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123990926465122697"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 48,
+              "id": "1690570637499154432",
+              "start": 41,
+              "username": "zhweaa"
+            },
+            {
+              "end": 59,
+              "id": "1893109107034574848",
+              "start": 49,
+              "username": "E1ysium__"
+            },
+            {
+              "end": 71,
+              "id": "2089649353724153856",
+              "start": 60,
+              "username": "yu_kirins2"
+            },
+            {
+              "end": 87,
+              "id": "1714835082807234560",
+              "start": 72,
+              "username": "SumikyouHideru"
+            },
+            {
+              "end": 95,
+              "id": "1032921581809541120",
+              "start": 88,
+              "username": "skoqaq"
+            },
+            {
+              "end": 110,
+              "id": "1584177240274706434",
+              "start": 96,
+              "username": "sinkingMisery"
+            },
+            {
+              "end": 127,
+              "id": "1444716723978981380",
+              "start": 111,
+              "username": "EleanorAnatidae"
+            },
+            {
+              "end": 143,
+              "id": "1894461745277931524",
+              "start": 128,
+              "username": "Rain_Antar1121"
+            },
+            {
+              "end": 152,
+              "id": "2086258214631591936",
+              "start": 144,
+              "username": "netxfer"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rre6f3FJ70",
+              "end": 187,
+              "expanded_url": "https://x.com/netxfer/status/2123990926465122697/photo/1",
+              "media_key": "3_2123990917996810240",
+              "start": 164,
+              "url": "https://t.co/rre6f3FJ70"
+            },
+            {
+              "display_url": "x.com/zhweaa/status/…",
+              "end": 211,
+              "expanded_url": "https://twitter.com/zhweaa/status/2123979714432032786",
+              "start": 188,
+              "url": "https://t.co/quz4rheK3S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123990926465122697",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123990917996810240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 890,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123979714432032786",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "恭喜 OneLauncher 开发者与用户交流大会在欢乐轻松的氛围中取得圆满成功\n@zhweaa\n@E1ysium__\n@yu_kirins2\n@SumikyouHideru\n@skoqaq\n@sinkingMisery\n@EleanorAnatidae\n@Rain_Antar1121\n@netxfer\n还有另外二位不愿露面 https://t.co/rre6f3FJ70 https://t.co/quz4rheK3S"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2124076004922868087",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2250,
+          "following_count": 665,
+          "like_count": 22234,
+          "listed_count": 6,
+          "media_count": 472,
+          "tweet_count": 7967
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T01:09:40.000Z",
+        "description": "过气C++程序员/1986.11生于西安鄠邑/2013.10起常驻上海张江/172cm/70kg/性别认同女/无性恋/2026.8.26起含糖/精神状态正常/MtF也可能是MtX",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/netxfer",
+                "end": 23,
+                "expanded_url": "https://github.com/netxfer",
+                "start": 0,
+                "url": "https://t.co/IoGIfLwr4k"
+              }
+            ]
+          }
+        },
+        "id": "2086258214631591936",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2124067504196907433",
+        "name": "天涯過客",
+        "pinned_tweet_id": "2115866264732336162",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106467896113446912/NIE1K9k4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 298,
+          "following_count": 300,
+          "like_count": 12048,
+          "listed_count": 1,
+          "media_count": 95,
+          "tweet_count": 1566
+        },
+        "url": "https://t.co/IoGIfLwr4k",
+        "username": "netxfer",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-13T03:47:17.000Z",
+        "description": "Zhi Wei 🤗｜ As Moments｜💻 Desktop Developer 🏗️ ｜ 🗺️ 力成大旅行家 ✈️｜欢迎来找我 👏",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/lnetface",
+                "end": 23,
+                "expanded_url": "http://github.com/lnetface",
+                "start": 0,
+                "url": "https://t.co/5Yonq3irZi"
+              }
+            ]
+          }
+        },
+        "id": "1690570637499154432",
+        "is_identity_verified": false,
+        "location": "🌐 → Yangtze Delta Region 🌏",
+        "most_recent_tweet_id": "2124070135107580199",
+        "name": "Zhi Wei 🥥🧊",
+        "pinned_tweet_id": "2045171291104403596",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1690570637499154432/1790169870",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118263559952224256/HmWr5h1-_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8857,
+          "following_count": 456,
+          "like_count": 33878,
+          "listed_count": 22,
+          "media_count": 3127,
+          "tweet_count": 23409
+        },
+        "url": "https://t.co/5Yonq3irZi",
+        "username": "zhweaa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-22T01:22:49.000Z",
+        "description": "高中生/萌新kiger/mc/sensei\n简/繁/En \n不抽烟/不喝酒/不od/不自残\n有什么烦心事欢迎找我倾诉\n欢迎互fo聊天",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "kewen.moe",
+                "end": 23,
+                "expanded_url": "http://kewen.moe",
+                "start": 0,
+                "url": "https://t.co/kkQMQI6voL"
+              }
+            ]
+          }
+        },
+        "id": "1893109107034574848",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124054187667603490",
+        "name": "🧊🥥Wei Zhi",
+        "pinned_tweet_id": "2122236069404098742",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1893109107034574848/1788456272",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118607095578963968/ClSuVYRf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 293,
+          "following_count": 323,
+          "like_count": 1661,
+          "listed_count": 0,
+          "media_count": 291,
+          "tweet_count": 1992
+        },
+        "url": "https://t.co/kkQMQI6voL",
+        "username": "E1ysium__",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-18T09:44:46.000Z",
+        "description": "叫我小雨或者雨麟｜MTF｜HRT：2025.9.16｜去势：2026.7.27｜BOD：2001.4.29｜同类互fo喵\nVRChat似乎基本大概是退坑了吧\n大号:@yu_kirins，大概是似了，重新开始吧喵\ntransgender women are real women!!!",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 92,
+                "start": 82,
+                "username": "yu_kirins"
+              }
+            ]
+          }
+        },
+        "id": "2089649353724153856",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2124051789356097638",
+        "name": "𝒴𝓊_ℒ𝒾𝓃",
+        "pinned_tweet_id": "2096084062889034164",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089649353724153856/1792072532",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095919829471645696/_ZjyUbqo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 692,
+          "following_count": 174,
+          "like_count": 119,
+          "listed_count": 0,
+          "media_count": 124,
+          "tweet_count": 532
+        },
+        "url": "",
+        "username": "yu_kirins2",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-19T02:45:37.000Z",
+        "description": "丑逼长发顺直男，讨厌男性刻板印象，厌恶雄性第二性征，酷儿（queer），大约90%顺70%直\n🍥 since Jun. 2026\nborn Oct. 2002\nany pronouns are ok\n失业中…",
+        "id": "1714835082807234560",
+        "is_identity_verified": false,
+        "location": "上海",
+        "most_recent_tweet_id": "2124075998455197849",
+        "name": "澄恭",
+        "pinned_tweet_id": "2119114721391755366",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1714835082807234560/1782129960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106227500364005376/w-Vpoh6m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 306,
+          "following_count": 108,
+          "like_count": 161,
+          "listed_count": 1,
+          "media_count": 36,
+          "tweet_count": 639
+        },
+        "url": "",
+        "username": "SumikyouHideru",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-08-24T09:24:30.000Z",
+        "description": "just a cat on the internet.\nLinux / Cloud / Open Source\n理性地思考，感性地生活。 ♡",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "theunsentproject.com",
+                "end": 23,
+                "expanded_url": "http://theunsentproject.com",
+                "start": 0,
+                "url": "https://t.co/t4sfpVHGuD"
+              }
+            ]
+          }
+        },
+        "id": "1032921581809541120",
+        "is_identity_verified": true,
+        "location": "你心里，偶尔在人间",
+        "most_recent_tweet_id": "2123717369503912303",
+        "name": "sako cat",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1032921581809541120/1696514429",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778009466971283456/2ig97Mmt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 211,
+          "following_count": 578,
+          "like_count": 371,
+          "listed_count": 1,
+          "media_count": 151,
+          "tweet_count": 762
+        },
+        "url": "https://t.co/t4sfpVHGuD",
+        "username": "skoqaq",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-23T13:37:55.000Z",
+        "description": "realtime beatmap generation · 4K VSRG/MIR\nundergrad 🏳️‍⚧️, transferring to Unimelb\nsea squids do fly(///▽///)！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "kb.sed-i.org",
+                "end": 23,
+                "expanded_url": "http://kb.sed-i.org",
+                "start": 0,
+                "url": "https://t.co/RFtPzIi6BM"
+              }
+            ]
+          }
+        },
+        "id": "1584177240274706434",
+        "is_identity_verified": false,
+        "location": "Smooth Space",
+        "most_recent_tweet_id": "2122059314999500979",
+        "name": "可燃冰🍥",
+        "pinned_tweet_id": "2109288524172480679",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102661078664822784/skdWjiiH_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 905,
+          "following_count": 1235,
+          "like_count": 31311,
+          "listed_count": 3,
+          "media_count": 187,
+          "tweet_count": 1587
+        },
+        "url": "https://t.co/RFtPzIi6BM",
+        "username": "sinkingMisery",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-03T17:31:37.000Z",
+        "description": "恋人👩‍❤️‍👩🦌@aliciathesika/姐姐🐇@Shirlene_girl /写代码的/一起来给贫困孩子捐赠物资吧❤️",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 9,
+                "username": "aliciathesika"
+              },
+              {
+                "end": 41,
+                "start": 27,
+                "username": "Shirlene_girl"
+              }
+            ]
+          }
+        },
+        "id": "1444716723978981380",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123955743540035608",
+        "name": "雪雁",
+        "pinned_tweet_id": "2041053609320964326",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1444716723978981380/1672378905",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044799701971832832/750oUfl1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4283,
+          "following_count": 1924,
+          "like_count": 36780,
+          "listed_count": 10,
+          "media_count": 101,
+          "tweet_count": 7587
+        },
+        "url": "",
+        "username": "EleanorAnatidae",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-25T18:57:47.000Z",
+        "description": "MtF🏳️‍⚧️🎀 | 07年女孩纸🍬 | 杭州/南京 | 同类互fo喵🍥 | 可以叫咱瑞/ra | 温顺软软小动物 | 社恐小透明 | 阵发中二病 | 可爱就想抱紧紧 | 天文🔭/航天🛰️/航空✈️/科幻🌌/业余无线电📡BA4VUF/一切好玩的事情 | 认真观察有趣的世界 | 贴贴愿意看到这里的你🥰",
+        "id": "1894461745277931524",
+        "is_identity_verified": false,
+        "location": "Triton, Neptune",
+        "most_recent_tweet_id": "2124050179242467548",
+        "name": "Rain Antares🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2052346517000986852",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1894461745277931524/1780660701",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056704069759356928/L2l-00kV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5848,
+          "following_count": 7486,
+          "like_count": 26918,
+          "listed_count": 12,
+          "media_count": 584,
+          "tweet_count": 8884
+        },
+        "url": "",
+        "username": "Rain_Antar1121",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

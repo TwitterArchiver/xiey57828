@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2116408655465546109",
+    "created_at": "2026-11-01T11:56:07.000Z",
+    "display_text_range": [
+      11,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T12:56:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116861842513600804"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1982449259774656512",
+          "start": 0,
+          "username": "smiroyama"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116861842513600804",
+    "in_reply_to_user_id": "1982449259774656512",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116408655465546109",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@smiroyama 药娘墓地😱"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2116408655465546109",
+        "created_at": "2026-11-01T11:56:07.000Z",
+        "display_text_range": [
+          11,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T12:56:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116861842513600804"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1982449259774656512",
+              "start": 0,
+              "username": "smiroyama"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116861842513600804",
+        "in_reply_to_user_id": "1982449259774656512",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116408655465546109",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@smiroyama 药娘墓地😱"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1982449259774656512",
+        "conversation_id": "2116408655465546109",
+        "created_at": "2026-10-31T05:55:19.000Z",
+        "display_text_range": [
+          0,
+          151
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T06:55:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116408655465546109"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "> [!Caution]警示 > > 目前 One Among Us 的运营处于非常时期。部分维护人员受到特殊情况影响，暂时无法提供支持。 > > 逝者条目中含有包括性暴力、家庭暴力、物质滥用、自...",
+              "display_url": "one-among.us",
+              "end": 28,
+              "expanded_url": "https://one-among.us",
+              "images": [
+                {
+                  "height": 628,
+                  "url": "https://pbs.twimg.com/news_img/2116408657256570880/BV7-fbUC?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2116408657256570880/BV7-fbUC?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 5,
+              "status": 200,
+              "title": "那些秋叶 - One Among Us",
+              "unwound_url": "https://one-among.us",
+              "url": "https://t.co/k6kkbN0MZJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116408655465546109",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "one-among.us",
+                "end": 28,
+                "expanded_url": "http://one-among.us",
+                "start": 5,
+                "url": "https://t.co/7PnZeX2OVS"
+              }
+            ]
+          },
+          "text": "那些秋叶（https://t.co/7PnZeX2OVS）是一个由中文社群自发维护的纪念网站，主要为已经离世的跨性别者以及其他性少数群体成员建立条目。条目通常由逝者的朋友撰写，记录她们的名字、生平片段、喜欢的东西和曾经留下的文字。它最初的意义很朴素：在主流社会常常用错误的名字、错误的性别来记录一个人的死亡时，给她们留一处可以按照自己认同被记住的地方。最近社交平台上出现了一场讨论，有人困惑于为什么不少人会说“想进那些秋叶”，认为这是把一个悼念逝者的空间变成了某种向往的对象；也有人回应说，人们向往的其实并不是死后出现在某个网站上，而是即使离开也会有人真心在意自己这件事本身，而对于许多没有朋友、在社群里几乎无人知晓的跨性别女性来说，这已经是一种奢望。这两种看法表面上针锋相对，实际上指向的是同一个问题，值得放慢一点来看。\n\n先从网站的运作方式说起。一个条目的出现，需要有人知道逝者已经离开，需要有人愿意整理她的生平、联系她的其他朋友、收集照片和文字，还需要有人愿意承受反复回忆带来的痛苦。这意味着，能被收录的人，几乎必然在生前拥有某种社会联系，哪怕只是网络上的几个朋友。网站从来没有设定过“人缘好”这样的门槛，但在实践中，一个条目的存在本身就是一段关系的证明。反过来，那些与世界几乎断了联系的人，离开时可能连消息都不会被任何人知道，更谈不上被书写。这并不是网站的过错，而是任何依赖亲友叙述的纪念形式都会有的结构性特征，传统的讣告、墓志铭乃至家谱都是如此。只是在跨性别群体中，这个特征被明显放大了，因为相当一部分人与原生家庭疏离，在现实生活中隐藏着自己的身份，网络上的那几个朋友可能是她们仅有的、知道真实的她们是谁的人。\n\n理解了这一点，那句“想进那些秋叶”就不难读懂了。说出这句话的人，多数并不是在表达对死亡本身的向往，而是在用一种迂回的、带点自嘲的方式承认：我不确定这个世界上有没有人真的在意我。一个条目意味着有人记得你喜欢什么颜色，记得你随口说过的某句玩笑，愿意为你写下几千字，并且这样做不是出于礼节，也不是为了维护什么人际关系，而是纯粹因为在乎。对于长期孤独、在家庭和学校里得不到认可的人来说，这种被完整看见的经验极其稀缺，于是它被投射到了一个最显眼、最具体的载体上。所以与其说人们羡慕的是逝者，不如说是羡慕逝者生前拥有过的那些关系。这种情绪是可以理解的，它反映的是真实存在的孤立处境，值得被认真对待，而不是被轻率地嘲笑或者斥责。\n\n但提出质疑的一方同样有她的道理。网站的初衷是悼念，而悼念的前提是失去，每一个条目背后都是一个本可以继续活下去的人，和一群为此心碎的朋友。当“想进去”变成一种流行的说法，哪怕只是玩笑，它也可能在不知不觉中改变这个空间在人们心中的意义：死亡被想象成获得关注的途径，离开被想象成终于被看见的方式。公共卫生领域很早就注意到，对自杀的浪漫化叙述会提高脆弱人群的风险，因为它暗示了一种错误的交换关系，仿佛只有离开才能换来爱。而现实恰恰相反，逝者再也看不到那些写给她的文字，朋友们在撰写条目时最常流露的情绪往往是后悔，后悔没有早一点察觉，后悔没有多说几句话，没有多见一面。被记住和被爱，对于已经不在的人来说再也无法感受，真正能感受到它们的，只有活着的人。\n\n把两种观点放在一起，可以得到一个更完整的判断：“想进那些秋叶”这句话真实地反映了一种需求，但它把这种需求的满足放错了位置。人们真正想要的，是在活着的时候被一个具体的人在乎，而这件事并不需要以生命为代价，也不应该只在死后才发生。如果说这场讨论有什么值得整个社群反思的地方，那并不在于网站本身，而在于它让人看到了一个落差：为逝者认真书写的热情和能力，社群显然是具备的，可同样的关注有多少流向了那些还活着、正在沉默的人。一个更健康的方向，或许是把这种写条目式的在意往前挪，去回复一条没有人点赞的动态，去记住某个小透明的名字和她喜欢的东西，去主动发出第一条私信，去在别人消失几天之后问一句最近还好吗。这些行为都很小，却正是那些条目里反复出现的、曾经让逝者在生前感到过温暖的东西。\n\n对于个人而言，也许可以换一个角度看待自己的孤独。现在还没有人会为你写下那样的文字，并不代表你不值得被写，只说明你还没有遇到那些人，或者那些人还没有来得及把在意说出口。关系是可以在活着的时候慢慢建立的，它需要时间，也需要一点运气，有时还需要自己先迈出一步，但它确实存在，而且只对活着的人有效。那些秋叶之所以让人动容，是因为它记录了许多本该更长的生命里，确实存在过的温柔。如果说这个网站能给活着的人留下什么启示，大概不是我也想被这样记住，而是这样的温柔，现在就可以去寻找，也可以去给予。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 47,
+          "impression_count": 5539,
+          "like_count": 188,
+          "quote_count": 1,
+          "reply_count": 22,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "那些秋叶（https://t.co/k6kkbN0MZJ）是一个由中文社群自发维护的纪念网站，主要为已经离世的跨性别者以及其他性少数群体成员建立条目。条目通常由逝者的朋友撰写，记录她们的名字、生平片段、喜欢的东西和曾经留下的文字。它最初的意义很朴素：在主流社会常常用错误的名字、错误的性别来记录一个人的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "🍑MtF，母狗，抖m\n😺156cm 51kg\n❤️无不良嗜好\n🎂18岁 大一\n😱性格古怪\n🏥无精神病不吃除hrt外的药\n😇持证残疾人\n\n我会像个正常女孩生活…是吧？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2116861842513600804",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2130,
+          "following_count": 647,
+          "like_count": 20817,
+          "listed_count": 3,
+          "media_count": 442,
+          "tweet_count": 7487
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-26T14:08:58.000Z",
+        "description": "developer of https://t.co/pJ9VtduSxe \n❤️: @NanoCatfish \nbestie: @qianxunchan \nsisters: @StarryNocts @fukui_p26 @tangeorange",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 42,
+                "username": "NanoCatfish"
+              },
+              {
+                "end": 76,
+                "start": 64,
+                "username": "qianxunchan"
+              },
+              {
+                "end": 99,
+                "start": 87,
+                "username": "StarryNocts"
+              },
+              {
+                "end": 110,
+                "start": 100,
+                "username": "fukui_p26"
+              },
+              {
+                "end": 123,
+                "start": 111,
+                "username": "tangeorange"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "hrt.mahiro.uk",
+                "end": 36,
+                "expanded_url": "http://hrt.mahiro.uk",
+                "start": 13,
+                "url": "https://t.co/pJ9VtduSxe"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mahiro.uk",
+                "end": 23,
+                "expanded_url": "https://mahiro.uk",
+                "start": 0,
+                "url": "https://t.co/6pkIaCq5gf"
+              }
+            ]
+          }
+        },
+        "id": "1982449259774656512",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116859332935794779",
+        "name": "寻寻",
+        "pinned_tweet_id": "2115155206350778674",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1982449259774656512/1784339298",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115841498382282752/cvSxaprm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8615,
+          "following_count": 2959,
+          "like_count": 17037,
+          "listed_count": 17,
+          "media_count": 2955,
+          "tweet_count": 11263
+        },
+        "url": "https://t.co/6pkIaCq5gf",
+        "username": "smiroyama",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

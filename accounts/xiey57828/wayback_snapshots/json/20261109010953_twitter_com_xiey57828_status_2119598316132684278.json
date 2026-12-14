@@ -1,0 +1,427 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2119430361797320830",
+    "created_at": "2026-11-09T01:09:53.000Z",
+    "display_text_range": [
+      10,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T02:09:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119598316132684278"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1754494415152766976",
+          "start": 0,
+          "username": "naginagi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119598316132684278",
+    "in_reply_to_user_id": "1754494415152766976",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119430361797320830",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@naginagi 为啥水猫是xnh我不是😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119430344730652672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWm6q1fasAAxwVg.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2119430344718090241",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWm6q1cbAAE0_RH.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119430344726532096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWm6q1eb0AAiytz.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119430344772567040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWm6q1paQAAA2Us.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2119430361797320830",
+        "created_at": "2026-11-09T01:09:53.000Z",
+        "display_text_range": [
+          10,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T02:09:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119598316132684278"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1754494415152766976",
+              "start": 0,
+              "username": "naginagi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119598316132684278",
+        "in_reply_to_user_id": "1754494415152766976",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119430361797320830",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@naginagi 为啥水猫是xnh我不是😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119430344730652672",
+            "3_2119430344718090241",
+            "3_2119430344726532096",
+            "3_2119430344772567040"
+          ]
+        },
+        "author_id": "1754494415152766976",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to makeup, perfumes and skin care",
+              "id": "1557696505548394496",
+              "name": "Beauty, Cosmetic & Personal Care Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Beauty",
+              "id": "850395585941086209",
+              "name": "Beauty"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Spa and Medical Spa",
+              "id": "855066047157649408",
+              "name": "Spas"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Spa Bathing",
+              "id": "855073024814469120",
+              "name": "Spa Bathing"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Spa Bathing",
+              "id": "855073024814469120",
+              "name": "Spa Bathing"
+            }
+          }
+        ],
+        "conversation_id": "2119430361797320830",
+        "created_at": "2026-11-08T14:02:30.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T15:02:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119430361797320830"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jdTFKvyfAP",
+              "end": 168,
+              "expanded_url": "https://x.com/naginagi/status/2119430361797320830/photo/1",
+              "media_key": "3_2119430344730652672",
+              "start": 145,
+              "url": "https://t.co/jdTFKvyfAP"
+            },
+            {
+              "display_url": "pic.x.com/jdTFKvyfAP",
+              "end": 168,
+              "expanded_url": "https://x.com/naginagi/status/2119430361797320830/photo/1",
+              "media_key": "3_2119430344718090241",
+              "start": 145,
+              "url": "https://t.co/jdTFKvyfAP"
+            },
+            {
+              "display_url": "pic.x.com/jdTFKvyfAP",
+              "end": 168,
+              "expanded_url": "https://x.com/naginagi/status/2119430361797320830/photo/1",
+              "media_key": "3_2119430344726532096",
+              "start": 145,
+              "url": "https://t.co/jdTFKvyfAP"
+            },
+            {
+              "display_url": "pic.x.com/jdTFKvyfAP",
+              "end": 168,
+              "expanded_url": "https://x.com/naginagi/status/2119430361797320830/photo/1",
+              "media_key": "3_2119430344772567040",
+              "start": 145,
+              "url": "https://t.co/jdTFKvyfAP"
+            },
+            {
+              "display_url": "x.com/naginagi/statu…",
+              "end": 192,
+              "expanded_url": "https://twitter.com/naginagi/status/2119286781774585966",
+              "start": 169,
+              "url": "https://t.co/H49wXwnqot"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119430361797320830",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119430344730652672"
+          },
+          {
+            "media_key": "3_2119430344718090241"
+          },
+          {
+            "media_key": "3_2119430344726532096"
+          },
+          {
+            "media_key": "3_2119430344772567040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "跟xnh出来泡温泉\n哎这温泉度假村真的好舒服\n可以泡澡可以按摩搓澡可以休息可以拿电脑出来写作业可以几个人一起在榻榻米上玩桌游\n真的是超棒的度假基地啊\n地段也不错 离虹桥挺近\n而且价格也很实惠\n玩一整天才90块\n里面的饮料都是自助的 甚至还有星巴克/喜茶\n\n哎可惜我不是上海人\n不然哪天休息 约几个人一起来泡澡聊天玩uno打三国杀，来尽情喝饮料，顺便把作业写了\n这样的生活是真的享受啊"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 700,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119286781774585966",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "跟xnh出来泡温泉\n哎这温泉度假村真的好舒服\n可以泡澡可以按摩搓澡可以休息可以拿电脑出来写作业可以几个人一起在榻榻米上玩桌游\n真的是超棒的度假基地啊\n地段也不错 离虹桥挺近\n而且价格也很实惠\n玩一整天才90块\n里面的饮料都是自助的 甚至还有星巴克/喜茶\n\n哎可惜我不是上海人\n不然哪天休息 https://t.co/jdTFKvyfAP https://t.co/H49wXwnqot"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "🍑MtF，母狗，抖m\n😺156cm 51kg\n❤️无不良嗜好\n🎂18岁 大一\n😱性格古怪\n🏥无精神病不吃除hrt外的药\n😇持证残疾人\n\n我会像个正常女孩生活…是吧？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2119598316132684278",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2185,
+          "following_count": 654,
+          "like_count": 21333,
+          "listed_count": 6,
+          "media_count": 450,
+          "tweet_count": 7640
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-05T13:17:29.000Z",
+        "description": "“只剩最后一次？”\n“是。”\n“你刚才说过，理论上可以无限重复。”\n“理论上。”\n“实际呢？”\n“锚已经开始失效。每一次回退，都会在因果结构里留下微小的误差。”\n“误差会累积？”\n“是。”\n“超过极限会怎样？”",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tfl.gov.uk/tube/route/jub…",
+                "end": 23,
+                "expanded_url": "https://tfl.gov.uk/tube/route/jubilee/",
+                "start": 0,
+                "url": "https://t.co/nRq8LhT3S6"
+              }
+            ]
+          }
+        },
+        "id": "1754494415152766976",
+        "is_identity_verified": true,
+        "location": "青岛➡️（淮安）➡️南京➡️上海",
+        "most_recent_tweet_id": "2119596635412185454",
+        "name": "Nagi想玩你下巴",
+        "pinned_tweet_id": "2116896686756773943",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1754494415152766976/1782808002",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106056396168957953/83QyVMpx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6349,
+          "following_count": 2269,
+          "like_count": 35295,
+          "listed_count": 9,
+          "media_count": 3334,
+          "tweet_count": 30757
+        },
+        "url": "https://t.co/nRq8LhT3S6",
+        "username": "naginagi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

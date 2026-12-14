@@ -1,0 +1,636 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2127005710462689769",
+    "created_at": "2026-11-29T12:10:45.000Z",
+    "display_text_range": [
+      94,
+      100
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T13:10:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127012384325992560"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2086258214631591936",
+          "start": 0,
+          "username": "netxfer"
+        },
+        {
+          "end": 16,
+          "id": "2032037309219315712",
+          "start": 9,
+          "username": "fcjdfb"
+        },
+        {
+          "end": 32,
+          "id": "1714835082807234560",
+          "start": 17,
+          "username": "SumikyouHideru"
+        },
+        {
+          "end": 43,
+          "id": "1893109107034574848",
+          "start": 33,
+          "username": "E1ysium__"
+        },
+        {
+          "end": 59,
+          "id": "1691631493368709120",
+          "start": 44,
+          "username": "martincuber404"
+        },
+        {
+          "end": 69,
+          "id": "1543753719451242496",
+          "start": 60,
+          "username": "4x_n2ym3"
+        },
+        {
+          "end": 79,
+          "id": "2070767316229554176",
+          "start": 70,
+          "username": "Cafwwwww"
+        },
+        {
+          "end": 93,
+          "id": "1700512333100126208",
+          "start": 80,
+          "username": "5pr1ng6rIdge"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127012384325992560",
+    "in_reply_to_user_id": "2086258214631591936",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127005710462689769",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@netxfer @fcjdfb @SumikyouHideru @E1ysium__ @martincuber404 @4x_n2ym3 @Cafwwwww @5pr1ng6rIdge 给大佬们跪了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 900,
+        "media_key": "3_2127005687570219008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSkZ0rbwAAm3xu.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1843,
+        "media_key": "3_2127005699016413184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSkafUa0AAKIkj.jpg",
+        "width": 2458
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2127005710462689769",
+        "created_at": "2026-11-29T12:10:45.000Z",
+        "display_text_range": [
+          94,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T13:10:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127012384325992560"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2086258214631591936",
+              "start": 0,
+              "username": "netxfer"
+            },
+            {
+              "end": 16,
+              "id": "2032037309219315712",
+              "start": 9,
+              "username": "fcjdfb"
+            },
+            {
+              "end": 32,
+              "id": "1714835082807234560",
+              "start": 17,
+              "username": "SumikyouHideru"
+            },
+            {
+              "end": 43,
+              "id": "1893109107034574848",
+              "start": 33,
+              "username": "E1ysium__"
+            },
+            {
+              "end": 59,
+              "id": "1691631493368709120",
+              "start": 44,
+              "username": "martincuber404"
+            },
+            {
+              "end": 69,
+              "id": "1543753719451242496",
+              "start": 60,
+              "username": "4x_n2ym3"
+            },
+            {
+              "end": 79,
+              "id": "2070767316229554176",
+              "start": 70,
+              "username": "Cafwwwww"
+            },
+            {
+              "end": 93,
+              "id": "1700512333100126208",
+              "start": 80,
+              "username": "5pr1ng6rIdge"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127012384325992560",
+        "in_reply_to_user_id": "2086258214631591936",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127005710462689769",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@netxfer @fcjdfb @SumikyouHideru @E1ysium__ @martincuber404 @4x_n2ym3 @Cafwwwww @5pr1ng6rIdge 给大佬们跪了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127005687570219008",
+            "3_2127005699016413184"
+          ]
+        },
+        "author_id": "2086258214631591936",
+        "conversation_id": "2127005710462689769",
+        "created_at": "2026-11-29T11:44:13.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T12:44:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127005710462689769"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 26,
+              "id": "2032037309219315712",
+              "start": 19,
+              "username": "fcjdfb"
+            },
+            {
+              "end": 42,
+              "id": "1714835082807234560",
+              "start": 27,
+              "username": "SumikyouHideru"
+            },
+            {
+              "end": 53,
+              "id": "1893109107034574848",
+              "start": 43,
+              "username": "E1ysium__"
+            },
+            {
+              "end": 69,
+              "id": "1691631493368709120",
+              "start": 54,
+              "username": "martincuber404"
+            },
+            {
+              "end": 79,
+              "id": "1543753719451242496",
+              "start": 70,
+              "username": "4x_n2ym3"
+            },
+            {
+              "end": 89,
+              "id": "2070767316229554176",
+              "start": 80,
+              "username": "Cafwwwww"
+            },
+            {
+              "end": 103,
+              "id": "1700512333100126208",
+              "start": 90,
+              "username": "5pr1ng6rIdge"
+            },
+            {
+              "end": 112,
+              "id": "2086258214631591936",
+              "start": 104,
+              "username": "netxfer"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/23mUY6nicH",
+              "end": 136,
+              "expanded_url": "https://x.com/netxfer/status/2127005710462689769/photo/1",
+              "media_key": "3_2127005687570219008",
+              "start": 113,
+              "url": "https://t.co/23mUY6nicH"
+            },
+            {
+              "display_url": "pic.x.com/23mUY6nicH",
+              "end": 136,
+              "expanded_url": "https://x.com/netxfer/status/2127005710462689769/photo/2",
+              "media_key": "3_2127005699016413184",
+              "start": 113,
+              "url": "https://t.co/23mUY6nicH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127005710462689769",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127005687570219008"
+          },
+          {
+            "media_key": "3_2127005699016413184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 151,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "世纪汇酷玩空间竟偶遇徐汇区舞萌大神！\n@fcjdfb\n@SumikyouHideru\n@E1ysium__\n@martincuber404\n@4x_n2ym3\n@Cafwwwww\n@5pr1ng6rIdge\n@netxfer https://t.co/23mUY6nicH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人\n\n做我认为对的事，挨我该挨的骂",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2127012384325992560",
+        "name": "沐桃",
+        "pinned_tweet_id": "2126699571833389535",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2272,
+          "following_count": 674,
+          "like_count": 22698,
+          "listed_count": 6,
+          "media_count": 484,
+          "tweet_count": 8171
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T01:09:40.000Z",
+        "description": "过气C++程序员/1986.11生于西安鄠邑/2013.10起常驻上海张江/172cm/70kg/性别认同女/无性恋/2026.8.26起含糖/精神状态正常/MtF也可能是MtX",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/netxfer",
+                "end": 23,
+                "expanded_url": "https://github.com/netxfer",
+                "start": 0,
+                "url": "https://t.co/IoGIfLwr4k"
+              }
+            ]
+          }
+        },
+        "id": "2086258214631591936",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2127011493187313667",
+        "name": "天涯過客",
+        "pinned_tweet_id": "2115866264732336162",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106467896113446912/NIE1K9k4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 397,
+          "following_count": 355,
+          "like_count": 13773,
+          "listed_count": 1,
+          "media_count": 114,
+          "tweet_count": 1816
+        },
+        "url": "https://t.co/IoGIfLwr4k",
+        "username": "netxfer",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-12T10:13:51.000Z",
+        "description": "转生新帐号 \n什么都发，电影游戏精神病学心理学性别烦躁音乐器材摄影（简介施工中）嗯对我懒得写等写的时候吧） aud..     io（对的对的哦不对不对）   比较恶俗蛆    non-binary",
+        "id": "2032037309219315712",
+        "is_identity_verified": false,
+        "location": "家里，万达广场附近，不定期刷新在中国电影资料馆",
+        "most_recent_tweet_id": "2127003770420879735",
+        "name": "cjy",
+        "pinned_tweet_id": "2113254915846062193",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115954201457213441/RyesDgeO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 862,
+          "following_count": 53,
+          "like_count": 2172,
+          "listed_count": 0,
+          "media_count": 416,
+          "tweet_count": 3659
+        },
+        "url": "",
+        "username": "fcjdfb",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-19T02:45:37.000Z",
+        "description": "丑逼长发顺直男，讨厌男性刻板印象，厌恶雄性第二性征，酷儿（queer），大约90%顺70%直\n🍥 since Jun. 2026\nborn Oct. 2002\nany pronouns are ok\n失业中…来找我玩……",
+        "id": "1714835082807234560",
+        "is_identity_verified": false,
+        "location": "上海",
+        "most_recent_tweet_id": "2126995677033148695",
+        "name": "澄恭",
+        "pinned_tweet_id": "2119114721391755366",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1714835082807234560/1782129960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106227500364005376/w-Vpoh6m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 344,
+          "following_count": 118,
+          "like_count": 174,
+          "listed_count": 1,
+          "media_count": 42,
+          "tweet_count": 705
+        },
+        "url": "",
+        "username": "SumikyouHideru",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-22T01:22:49.000Z",
+        "description": "高中生/萌新kiger/mc/sensei\n简/繁/Eng\n有什么烦心事欢迎找我倾诉\n欢迎互fo聊天",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "kewen.moe",
+                "end": 23,
+                "expanded_url": "http://kewen.moe",
+                "start": 0,
+                "url": "https://t.co/kkQMQI6voL"
+              }
+            ]
+          }
+        },
+        "id": "1893109107034574848",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127009821715275814",
+        "name": "🧊🥥Wei Zhi",
+        "pinned_tweet_id": "2122236069404098742",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1893109107034574848/1788456272",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118607095578963968/ClSuVYRf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 330,
+          "following_count": 330,
+          "like_count": 2135,
+          "listed_count": 0,
+          "media_count": 322,
+          "tweet_count": 2259
+        },
+        "url": "https://t.co/kkQMQI6voL",
+        "username": "E1ysium__",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-16T02:02:58.000Z",
+        "description": "Hi! 这里是Martin👋\n\n高中生｜📌上海｜🏳️‍🌈\n✈️ 模飞爱好者 | MSFS 2024｜A350\n🚴 骑行爱好者｜Strava : Martin Cuber\n⚡ 音游爱好者｜舞萌w39｜移动端苦手\n🛠 硬件开发｜高速数字电路\nQQ219251930欢迎交流\n最近项目:RK3588开发板",
+        "id": "1691631493368709120",
+        "is_identity_verified": false,
+        "location": "China Shanghai",
+        "most_recent_tweet_id": "2127012123754840064",
+        "name": "Martin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1691631493368709120/1706879888",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107309222828634112/dIAvl8DR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24,
+          "following_count": 151,
+          "like_count": 710,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 41
+        },
+        "url": "",
+        "username": "martincuber404",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-04T00:29:15.000Z",
+        "description": "赛博社恐/08 沪/性别不明/含糖25.08/目前使用gnrha/明日方舟×arcaea联动享受者 对立厨/maimai新手/chunithm瓶颈/间歇性潜水/99.99%回fo/备用号@�����",
+        "id": "1543753719451242496",
+        "is_identity_verified": false,
+        "location": "上海",
+        "most_recent_tweet_id": "2126731621890166885",
+        "name": "4x.n2ym3_酵素",
+        "pinned_tweet_id": "2100072181577257039",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1543753719451242496/1765199277",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122661037631832064/xZvlfICz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1239,
+          "following_count": 4016,
+          "like_count": 4598,
+          "listed_count": 0,
+          "media_count": 69,
+          "tweet_count": 1161
+        },
+        "url": "",
+        "username": "4x_n2ym3",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-27T07:14:17.000Z",
+        "description": "17 / 高三 / 上海 / mtf🏳️‍⚧️ / 全栈开发 / 中抑 / 音游 / 摄影 / 互fo私信喵\n老婆：@Xiaoyi_0324\n有凝胶卖",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 58,
+                "username": "Xiaoyi_0324"
+              }
+            ]
+          }
+        },
+        "id": "2070767316229554176",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127007413081649205",
+        "name": "Cafwww🍥",
+        "pinned_tweet_id": "2101135428581728310",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070767316229554176/1782556132",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070769559909629952/Wx-dX3JX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 973,
+          "following_count": 115,
+          "like_count": 3721,
+          "listed_count": 0,
+          "media_count": 166,
+          "tweet_count": 620
+        },
+        "url": "",
+        "username": "Cafwwwww",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-09T14:12:46.000Z",
+        "description": "啊，你好，你是来看我的吗，谢谢你。",
+        "id": "1700512333100126208",
+        "is_identity_verified": false,
+        "location": "fwarinben",
+        "most_recent_tweet_id": "2127011320566608305",
+        "name": "_idge🐱❔☂️🏴",
+        "pinned_tweet_id": "2124199150048960612",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1700512333100126208/1754720861",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096734016565350400/kSxaNqm-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 414,
+          "following_count": 993,
+          "like_count": 29975,
+          "listed_count": 1,
+          "media_count": 250,
+          "tweet_count": 2363
+        },
+        "url": "",
+        "username": "5pr1ng6rIdge",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

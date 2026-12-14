@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2121971456305410100",
+    "created_at": "2026-11-16T02:10:41.000Z",
+    "display_text_range": [
+      22,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T03:10:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122150330314183062"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2072276249913991168",
+          "start": 0,
+          "username": "CVIIBD36"
+        },
+        {
+          "end": 21,
+          "id": "2037575598730584064",
+          "start": 10,
+          "username": "RenChanT_T"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122150330314183062",
+    "in_reply_to_user_id": "2072276249913991168",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122003098180993122",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CVIIBD36 @RenChanT_T 这样那岂不是很成功很pass"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2121971456305410100",
+        "created_at": "2026-11-16T02:10:41.000Z",
+        "display_text_range": [
+          22,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T03:10:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122150330314183062"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2072276249913991168",
+              "start": 0,
+              "username": "CVIIBD36"
+            },
+            {
+              "end": 21,
+              "id": "2037575598730584064",
+              "start": 10,
+              "username": "RenChanT_T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122150330314183062",
+        "in_reply_to_user_id": "2072276249913991168",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122003098180993122",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CVIIBD36 @RenChanT_T 这样那岂不是很成功很pass"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2072276249913991168",
+        "conversation_id": "2121971456305410100",
+        "created_at": "2026-11-15T16:25:38.000Z",
+        "display_text_range": [
+          12,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T17:25:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122003098180993122"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2037575598730584064",
+              "start": 0,
+              "username": "RenChanT_T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122003098180993122",
+        "in_reply_to_user_id": "2037575598730584064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 60,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121971456305410100",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RenChanT_T 很不幸，不少跨如今真的是在扮演传统顺直男刻板印象的女性并为此沾沾自喜来混圈子😮‍💨"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2122150330314183062",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2231,
+          "following_count": 664,
+          "like_count": 21912,
+          "listed_count": 6,
+          "media_count": 460,
+          "tweet_count": 7837
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-01T11:09:41.000Z",
+        "description": "我是金枪鱼大腩寿司",
+        "id": "2072276249913991168",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122019339746656604",
+        "name": "神秘CVI🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2072276249913991168/1792112303",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108476433484206081/i2NgSCQa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27,
+          "following_count": 54,
+          "like_count": 3605,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 494
+        },
+        "url": "",
+        "username": "CVIIBD36",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-27T17:01:04.000Z",
+        "description": "\"Liberté, égalité, fraternité\"\n\nSocDem🌹⬅️/🏳️‍🌈🏳️‍⚧️ 撑平权✊/地球无国界🇺🇳🌍☮️❤️🤝🕊️/Anti-Fascist👊🚫⚡️\n\n想要变得更可爱💛🤍💜🖤🥺",
+        "id": "2037575598730584064",
+        "is_identity_verified": false,
+        "location": "人人友爱的天国🌈🕊️",
+        "most_recent_tweet_id": "2122149472281223534",
+        "name": "東洋蓮花酥🏳️‍🌈🏳️‍⚧️🌹⚙️",
+        "pinned_tweet_id": "2122132779953725749",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037575598730584064/1787783909",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079425858989912064/VLFzMkJH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1557,
+          "following_count": 656,
+          "like_count": 31929,
+          "listed_count": 2,
+          "media_count": 269,
+          "tweet_count": 3261
+        },
+        "url": "",
+        "username": "RenChanT_T",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

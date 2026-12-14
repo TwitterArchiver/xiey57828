@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2106326459589832868",
+    "created_at": "2026-10-03T10:46:35.000Z",
+    "display_text_range": [
+      36,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T11:46:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106335097851146690"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1591959828573757440",
+          "start": 0,
+          "username": "a2517337359"
+        },
+        {
+          "end": 24,
+          "id": "1171043978201878528",
+          "start": 13,
+          "username": "Claris7070"
+        },
+        {
+          "end": 35,
+          "id": "1295507211599278081",
+          "start": 25,
+          "username": "AZURE_UwU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106335097851146690",
+    "in_reply_to_user_id": "1591959828573757440",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106326459589832868",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@a2517337359 @Claris7070 @AZURE_UwU 他俩是情侣吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2106326447342428160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTssvnrbIAA2_3A.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2106326459589832868",
+        "created_at": "2026-10-03T10:46:35.000Z",
+        "display_text_range": [
+          36,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T11:46:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106335097851146690"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1591959828573757440",
+              "start": 0,
+              "username": "a2517337359"
+            },
+            {
+              "end": 24,
+              "id": "1171043978201878528",
+              "start": 13,
+              "username": "Claris7070"
+            },
+            {
+              "end": 35,
+              "id": "1295507211599278081",
+              "start": 25,
+              "username": "AZURE_UwU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106335097851146690",
+        "in_reply_to_user_id": "1591959828573757440",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106326459589832868",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@a2517337359 @Claris7070 @AZURE_UwU 他俩是情侣吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106326447342428160"
+          ]
+        },
+        "author_id": "1591959828573757440",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2106326459589832868",
+        "created_at": "2026-10-03T10:12:16.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T11:12:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106326459589832868"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TkLqSruaLU",
+              "end": 32,
+              "expanded_url": "https://x.com/a2517337359/status/2106326459589832868/photo/1",
+              "media_key": "3_2106326447342428160",
+              "start": 9,
+              "url": "https://t.co/TkLqSruaLU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106326459589832868",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106326447342428160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 192,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "印度咖喱好次😋🤤 https://t.co/TkLqSruaLU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "description": "受够了眼睛与性别，不解决一个就解决我吧",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/520xiey57828/s…",
+                "end": 23,
+                "expanded_url": "https://x.com/520xiey57828/status/2098032382125449357",
+                "start": 0,
+                "url": "https://t.co/Nt7VzMQhAu"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 另一个沐桃↓",
+        "most_recent_tweet_id": "2106335097851146690",
+        "name": "沐桃",
+        "pinned_tweet_id": "2092991194926284953",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1772,
+          "following_count": 585,
+          "like_count": 18852,
+          "listed_count": 3,
+          "media_count": 406,
+          "tweet_count": 6807
+        },
+        "url": "https://t.co/Nt7VzMQhAu",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-14T01:03:22.000Z",
+        "description": "04年小朋友😚？｜🏳️‍⚧️HRT：2026.3.17|INFP | 不知道开发什么｜喜欢可爱的东西｜精神状态超好｜想交更多的朋友！\n最好的姐妹 大姐大@Yunmengyue",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 87,
+                "start": 76,
+                "username": "Yunmengyue"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/mizuki30870",
+                "end": 23,
+                "expanded_url": "https://ngl.link/mizuki30870",
+                "start": 0,
+                "url": "https://t.co/dKXzgYeQRH"
+              }
+            ]
+          }
+        },
+        "id": "1591959828573757440",
+        "is_identity_verified": false,
+        "location": "1.2km",
+        "most_recent_tweet_id": "2106326683452334321",
+        "name": "水希ちゃん🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1591959828573757440/1768892982",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081195740932825088/jl5H_BPX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 876,
+          "following_count": 341,
+          "like_count": 2365,
+          "listed_count": 2,
+          "media_count": 37,
+          "tweet_count": 1108
+        },
+        "url": "https://t.co/dKXzgYeQRH",
+        "username": "a2517337359",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-09-09T12:53:49.000Z",
+        "description": "mtf（？）\n可以叫我 绮绫/70  欢迎来戳☺️同类互fo喵",
+        "id": "1171043978201878528",
+        "is_identity_verified": false,
+        "location": "unknown",
+        "most_recent_tweet_id": "2106192519872807305",
+        "name": "Claris🍥",
+        "pinned_tweet_id": "2079267056227438963",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1171043978201878528/1786718213",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1920783097185923072/bUJzL9vB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1035,
+          "following_count": 528,
+          "like_count": 1802,
+          "listed_count": 3,
+          "media_count": 243,
+          "tweet_count": 3390
+        },
+        "url": "",
+        "username": "Claris7070",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-17T23:46:16.000Z",
+        "description": "电子信息工程系｜生产日期06😋",
+        "id": "1295507211599278081",
+        "is_identity_verified": false,
+        "location": "你心里🩵",
+        "most_recent_tweet_id": "2106290790565900499",
+        "name": "AZURE 🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1295507211599278081/1775725470",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104239628719108096/uuLMLGKS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 509,
+          "following_count": 889,
+          "like_count": 26053,
+          "listed_count": 1,
+          "media_count": 234,
+          "tweet_count": 1788
+        },
+        "url": "",
+        "username": "AZURE_UwU",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

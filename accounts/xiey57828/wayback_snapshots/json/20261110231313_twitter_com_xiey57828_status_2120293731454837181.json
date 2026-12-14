@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120138627208585216"
+      ],
+      "media_source_tweet_id": [
+        "2120138681394823347"
+      ]
+    },
+    "author_id": "1887391023976038400",
+    "conversation_id": "2120293731454837181",
+    "created_at": "2026-11-10T23:13:13.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T00:13:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120293731454837181"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1887391023976038400",
+          "start": 3,
+          "username": "xiey57828"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/4NpdPyRt2R",
+          "end": 57,
+          "expanded_url": "https://x.com/xiey57828/status/2120138681394823347/photo/1",
+          "media_key": "3_2120138627208585216",
+          "start": 34,
+          "url": "https://t.co/4NpdPyRt2R"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120293731454837181",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120138627208585216"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120138681394823347",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xiey57828: 好吧，我就是那个不穿女装不留头发的跨 https://t.co/4NpdPyRt2R"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3076,
+        "media_key": "3_2120138627208585216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWw-2TVaIAAWgnb.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120138627208585216"
+          ],
+          "media_source_tweet_id": [
+            "2120138681394823347"
+          ]
+        },
+        "author_id": "1887391023976038400",
+        "conversation_id": "2120293731454837181",
+        "created_at": "2026-11-10T23:13:13.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T00:13:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120293731454837181"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1887391023976038400",
+              "start": 3,
+              "username": "xiey57828"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4NpdPyRt2R",
+              "end": 57,
+              "expanded_url": "https://x.com/xiey57828/status/2120138681394823347/photo/1",
+              "media_key": "3_2120138627208585216",
+              "start": 34,
+              "url": "https://t.co/4NpdPyRt2R"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120293731454837181",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120138627208585216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120138681394823347",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xiey57828: 好吧，我就是那个不穿女装不留头发的跨 https://t.co/4NpdPyRt2R"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120138627208585216"
+          ]
+        },
+        "author_id": "1887391023976038400",
+        "conversation_id": "2120138681394823347",
+        "created_at": "2026-11-10T12:57:06.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T13:57:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120138681394823347"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4NpdPyRt2R",
+              "end": 42,
+              "expanded_url": "https://x.com/xiey57828/status/2120138681394823347/photo/1",
+              "media_key": "3_2120138627208585216",
+              "start": 19,
+              "url": "https://t.co/4NpdPyRt2R"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120138681394823347",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120138627208585216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1103,
+          "like_count": 53,
+          "quote_count": 0,
+          "reply_count": 14,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "好吧，我就是那个不穿女装不留头发的跨 https://t.co/4NpdPyRt2R"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2120293731454837181",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2218,
+          "following_count": 660,
+          "like_count": 21500,
+          "listed_count": 6,
+          "media_count": 454,
+          "tweet_count": 7706
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

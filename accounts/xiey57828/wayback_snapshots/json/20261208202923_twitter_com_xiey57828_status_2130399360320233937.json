@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2130308420142293080",
+    "created_at": "2026-12-08T20:29:23.000Z",
+    "display_text_range": [
+      13,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T21:29:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130399360320233937"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1782080401575702528",
+          "start": 0,
+          "username": "__shilapi__"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130399360320233937",
+    "in_reply_to_user_id": "1782080401575702528",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130356556848107677",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@__shilapi__ 毕竟离毕业还早，说不定会有其他办法，当时就是看到这个一下直接难受死了……睡了一觉清醒了不少"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2130308420142293080",
+        "created_at": "2026-12-08T20:29:23.000Z",
+        "display_text_range": [
+          13,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T21:29:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130399360320233937"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1782080401575702528",
+              "start": 0,
+              "username": "__shilapi__"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130399360320233937",
+        "in_reply_to_user_id": "1782080401575702528",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130356556848107677",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@__shilapi__ 毕竟离毕业还早，说不定会有其他办法，当时就是看到这个一下直接难受死了……睡了一觉清醒了不少"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1782080401575702528",
+        "card_uri": "https://t.co/2hdvHV14DD",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2130308420142293080",
+        "created_at": "2026-12-08T17:39:17.000Z",
+        "display_text_range": [
+          11,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T18:39:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130356556848107677"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1887391023976038400",
+              "start": 0,
+              "username": "xiey57828"
+            }
+          ],
+          "urls": [
+            {
+              "description": "新增 content/zh-cn/docs/srs/thailand/pratunam-polyclinic/ 水门综合诊所词条，参照 411 篇结构整理。 内容包含： 索引页：费用概览（SRS 72,000 泰铢 ≈ 14,000 元人民币，隆胸约 10,000 元人民币）、优缺点、四个章节入口 术前：翻译、Praram 9 诊断证明、满/未满 20 岁流程、中介与入住诊所距离要求 术中...",
+              "display_url": "github.com/project-trans/…",
+              "end": 34,
+              "expanded_url": "https://github.com/project-trans/MtF-wiki/pull/1887",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2130356559188541440/QcTZdXMc?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2130356559188541440/QcTZdXMc?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 11,
+              "status": 200,
+              "title": "新增泰国水门综合诊所 SRS 词条（术前/术中/术后/总结） by zowanwan · Pull Request #1887 · project-trans/MtF-wiki",
+              "unwound_url": "https://github.com/project-trans/MtF-wiki/pull/1887",
+              "url": "https://t.co/2hdvHV14DD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130356556848107677",
+        "in_reply_to_user_id": "1887391023976038400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 198,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130308420142293080",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiey57828 https://t.co/2hdvHV14DD\n看看这个pr里的水门，连中介用猫猫语都掩盖不了缺点还是算了吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2130399360320233937",
+        "name": "沐桃",
+        "pinned_tweet_id": "2126699571833389535",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1796368004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128747268199399424/2mbgCvzX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2278,
+          "following_count": 674,
+          "like_count": 23192,
+          "listed_count": 5,
+          "media_count": 496,
+          "tweet_count": 8379
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-21T16:14:18.000Z",
+        "description": "❤️🪵👉🏻@SDRAM_DIMTH",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 5,
+                "username": "SDRAM_DIMTH"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lapiw.icu",
+                "end": 23,
+                "expanded_url": "http://lapiw.icu",
+                "start": 0,
+                "url": "https://t.co/sovFzVUuc1"
+              }
+            ]
+          }
+        },
+        "id": "1782080401575702528",
+        "is_identity_verified": false,
+        "location": "London, England",
+        "most_recent_tweet_id": "2130371306495648000",
+        "name": "Shilapi Nya~",
+        "pinned_tweet_id": "1936166464219939007",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1782080401575702528/1714119821",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1867011803735273472/PSw9n9L8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4990,
+          "following_count": 944,
+          "like_count": 50388,
+          "listed_count": 16,
+          "media_count": 272,
+          "tweet_count": 1468
+        },
+        "url": "https://t.co/sovFzVUuc1",
+        "username": "__shilapi__",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

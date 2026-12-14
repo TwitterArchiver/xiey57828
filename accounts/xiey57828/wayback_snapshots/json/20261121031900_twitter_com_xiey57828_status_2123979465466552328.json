@@ -1,0 +1,223 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123979432742584321",
+        "3_2123979449452638208"
+      ]
+    },
+    "author_id": "1887391023976038400",
+    "conversation_id": "2123979465466552328",
+    "created_at": "2026-11-21T03:19:00.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T04:19:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123979465466552328"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/jborTFY9ED",
+          "end": 44,
+          "expanded_url": "https://x.com/xiey57828/status/2123979465466552328/photo/1",
+          "media_key": "3_2123979432742584321",
+          "start": 21,
+          "url": "https://t.co/jborTFY9ED"
+        },
+        {
+          "display_url": "pic.x.com/jborTFY9ED",
+          "end": 44,
+          "expanded_url": "https://x.com/xiey57828/status/2123979465466552328/photo/2",
+          "media_key": "3_2123979449452638208",
+          "start": 21,
+          "url": "https://t.co/jborTFY9ED"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123979465466552328",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123979432742584321"
+      },
+      {
+        "media_key": "3_2123979449452638208"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "新音道，发音习惯有问题😭控制不了发音频率 https://t.co/jborTFY9ED"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3556,
+        "media_key": "3_2123979432742584321",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXnkCm7bgAEuenD.jpg",
+        "width": 3072
+      },
+      {
+        "height": 2884,
+        "media_key": "3_2123979449452638208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXnkDlLasAA1ibZ.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123979432742584321",
+            "3_2123979449452638208"
+          ]
+        },
+        "author_id": "1887391023976038400",
+        "conversation_id": "2123979465466552328",
+        "created_at": "2026-11-21T03:19:00.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T04:19:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123979465466552328"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jborTFY9ED",
+              "end": 44,
+              "expanded_url": "https://x.com/xiey57828/status/2123979465466552328/photo/1",
+              "media_key": "3_2123979432742584321",
+              "start": 21,
+              "url": "https://t.co/jborTFY9ED"
+            },
+            {
+              "display_url": "pic.x.com/jborTFY9ED",
+              "end": 44,
+              "expanded_url": "https://x.com/xiey57828/status/2123979465466552328/photo/2",
+              "media_key": "3_2123979449452638208",
+              "start": 21,
+              "url": "https://t.co/jborTFY9ED"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123979465466552328",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123979432742584321"
+          },
+          {
+            "media_key": "3_2123979449452638208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "新音道，发音习惯有问题😭控制不了发音频率 https://t.co/jborTFY9ED"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Oberwart, Burgenland, Austria",
+              "geo": {
+                "coordinates": [
+                  16.20595,
+                  47.28971
+                ],
+                "type": "Point"
+              },
+              "locality": "Oberwart",
+              "region": "Burgenland",
+              "sub_region": "Politischer Bezirk Oberwart"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2123979465466552328",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2248,
+          "following_count": 665,
+          "like_count": 22205,
+          "listed_count": 6,
+          "media_count": 471,
+          "tweet_count": 7951
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

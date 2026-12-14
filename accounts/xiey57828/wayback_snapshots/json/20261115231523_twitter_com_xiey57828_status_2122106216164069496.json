@@ -1,0 +1,441 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2121999244370530475",
+    "created_at": "2026-11-15T23:15:23.000Z",
+    "display_text_range": [
+      38,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T00:15:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122106216164069496"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2086258214631591936",
+          "start": 0,
+          "username": "netxfer"
+        },
+        {
+          "end": 16,
+          "id": "1690570637499154432",
+          "start": 9,
+          "username": "zhweaa"
+        },
+        {
+          "end": 27,
+          "id": "1893109107034574848",
+          "start": 17,
+          "username": "E1ysium__"
+        },
+        {
+          "end": 37,
+          "id": "1549875407922401281",
+          "start": 28,
+          "username": "Xiao_357"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122106216164069496",
+    "in_reply_to_user_id": "2086258214631591936",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121999244370530475",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "@netxfer @zhweaa @E1ysium__ @Xiao_357 全是科技大佬！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2121999244370530475",
+        "created_at": "2026-11-15T23:15:23.000Z",
+        "display_text_range": [
+          38,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T00:15:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122106216164069496"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2086258214631591936",
+              "start": 0,
+              "username": "netxfer"
+            },
+            {
+              "end": 16,
+              "id": "1690570637499154432",
+              "start": 9,
+              "username": "zhweaa"
+            },
+            {
+              "end": 27,
+              "id": "1893109107034574848",
+              "start": 17,
+              "username": "E1ysium__"
+            },
+            {
+              "end": 37,
+              "id": "1549875407922401281",
+              "start": 28,
+              "username": "Xiao_357"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122106216164069496",
+        "in_reply_to_user_id": "2086258214631591936",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121999244370530475",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "@netxfer @zhweaa @E1ysium__ @Xiao_357 全是科技大佬！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2086258214631591936",
+        "conversation_id": "2121999244370530475",
+        "created_at": "2026-11-15T16:10:19.000Z",
+        "display_text_range": [
+          0,
+          174
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T17:10:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121999244370530475"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 42,
+              "id": "1690570637499154432",
+              "start": 35,
+              "username": "zhweaa"
+            },
+            {
+              "end": 63,
+              "id": "1893109107034574848",
+              "start": 53,
+              "username": "E1ysium__"
+            },
+            {
+              "end": 102,
+              "id": "1549875407922401281",
+              "start": 93,
+              "username": "Xiao_357"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121999244370530475",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 42,
+                "id": "1690570637499154432",
+                "start": 35,
+                "username": "zhweaa"
+              },
+              {
+                "end": 63,
+                "id": "1893109107034574848",
+                "start": 53,
+                "username": "E1ysium__"
+              },
+              {
+                "end": 102,
+                "id": "1549875407922401281",
+                "start": 93,
+                "username": "Xiao_357"
+              },
+              {
+                "end": 187,
+                "id": "1685499489493323776",
+                "start": 176,
+                "username": "GuiMengNya"
+              },
+              {
+                "end": 204,
+                "id": "2075187156268773376",
+                "start": 194,
+                "username": "seaskyfor"
+              }
+            ]
+          },
+          "text": "周六通宵未眠，只为赶上 COSCon'26 的尾巴，蹭 Eliya (@zhweaa) 和 Kewen (@E1ysium__) 的热闹，并未对活动抱多大期望。\n\n意外之喜是和小青鳉 (@Xiao_357) 妹妹在杭州东站荣幸面基，而后与 Eliya、Kewen 吃早餐后一起抵达现场。\n\n现场俨然是跨圈、技术圈的面基大会和追星大会，还意外遇到归梦 (@GuiMengNya)、ill (@seaskyfor)、清凤等陌生又熟悉的推友。\n\n目光所及之处，似乎整个程序员界的跨女都云集杭州了呢，但大家眼里只有技术，完全无人在意他人的外表形象、穿着打扮等。这种轻松包容的氛围让我倍感舒心，我这个过气程序员从对COSCon闻所未闻到变成COSCon的铁粉。\n\n此次杭州之行真是收获颇丰！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 471,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "following",
+        "text": "周六通宵未眠，只为赶上 COSCon'26 的尾巴，蹭 Eliya (@zhweaa) 和 Kewen (@E1ysium__) 的热闹，并未对活动抱多大期望。\n\n意外之喜是和小青鳉 (@Xiao_357) 妹妹在杭州东站荣幸面基，而后与 Eliya、Kewen 吃早餐后一起抵达现场。\n\n现场俨然是跨圈、技术圈的面基大会和追星大会，还意外遇到归梦"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2122106216164069496",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2228,
+          "following_count": 662,
+          "like_count": 21890,
+          "listed_count": 6,
+          "media_count": 460,
+          "tweet_count": 7826
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T01:09:40.000Z",
+        "description": "C++程序员/1986.11生于西安鄠邑/2013.10起暂居上海张江/172cm/70kg/性别认同女/无性恋/2026.8.26起含糖/精神状态正常/MtF也可能是MtX",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/netxfer",
+                "end": 23,
+                "expanded_url": "https://github.com/netxfer",
+                "start": 0,
+                "url": "https://t.co/IoGIfLwr4k"
+              }
+            ]
+          }
+        },
+        "id": "2086258214631591936",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2122003532521894044",
+        "name": "天涯過客",
+        "pinned_tweet_id": "2115866264732336162",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106467896113446912/NIE1K9k4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 269,
+          "following_count": 286,
+          "like_count": 10962,
+          "listed_count": 1,
+          "media_count": 89,
+          "tweet_count": 1392
+        },
+        "url": "https://t.co/IoGIfLwr4k",
+        "username": "netxfer",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-13T03:47:17.000Z",
+        "description": "Zhi Wei 🤗｜ As Moments｜💻 Desktop Developer 🏗️ ｜ 🗺️ 力成大旅行家 ✈️｜欢迎来找我 👏",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/lnetface",
+                "end": 23,
+                "expanded_url": "http://github.com/lnetface",
+                "start": 0,
+                "url": "https://t.co/5Yonq3irZi"
+              }
+            ]
+          }
+        },
+        "id": "1690570637499154432",
+        "is_identity_verified": false,
+        "location": "🌐 → Yangtze Delta Region 🌏",
+        "most_recent_tweet_id": "2122002312113848631",
+        "name": "Zhi Wei 🥥🧊",
+        "pinned_tweet_id": "2045171291104403596",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1690570637499154432/1790169870",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118263559952224256/HmWr5h1-_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8838,
+          "following_count": 455,
+          "like_count": 33857,
+          "listed_count": 23,
+          "media_count": 3106,
+          "tweet_count": 23278
+        },
+        "url": "https://t.co/5Yonq3irZi",
+        "username": "zhweaa",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-22T01:22:49.000Z",
+        "description": "高中生/萌新kiger/mc/sensei\n简/繁/En \n不抽烟/不喝酒/不od/不自残\n有什么烦心事欢迎找我倾诉\n欢迎互fo聊天",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "kewen.moe",
+                "end": 23,
+                "expanded_url": "http://kewen.moe",
+                "start": 0,
+                "url": "https://t.co/kkQMQI6voL"
+              }
+            ]
+          }
+        },
+        "id": "1893109107034574848",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122030339317248147",
+        "name": "🧊🥥Wei Zhi",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1893109107034574848/1788456272",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118607095578963968/ClSuVYRf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 276,
+          "following_count": 310,
+          "like_count": 1518,
+          "listed_count": 0,
+          "media_count": 275,
+          "tweet_count": 1873
+        },
+        "url": "https://t.co/kkQMQI6voL",
+        "username": "E1ysium__",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-20T21:56:11.000Z",
+        "description": "ISFP｜ ｜🪴🌸 | CN",
+        "id": "1549875407922401281",
+        "is_identity_verified": false,
+        "location": "Happyland",
+        "most_recent_tweet_id": "2121856040094531750",
+        "name": "小青鳉🍥",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120547952523444224/akE8Xijq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2068,
+          "following_count": 540,
+          "like_count": 22315,
+          "listed_count": 6,
+          "media_count": 447,
+          "tweet_count": 3395
+        },
+        "url": "",
+        "username": "Xiao_357",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

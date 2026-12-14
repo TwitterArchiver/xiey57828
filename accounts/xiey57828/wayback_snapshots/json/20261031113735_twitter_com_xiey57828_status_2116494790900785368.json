@@ -1,0 +1,360 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2116481914152649058",
+    "created_at": "2026-10-31T11:37:35.000Z",
+    "display_text_range": [
+      11,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T12:37:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116494790900785368"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1798691696001355776",
+          "start": 0,
+          "username": "ZaoTon618"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116494790900785368",
+    "in_reply_to_user_id": "1798691696001355776",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116481914152649058",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ZaoTon618 羡慕"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2332,
+        "media_key": "3_2116481905772408833",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9BFGcbMAE4u6-.jpg",
+        "width": 1256
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2116481914152649058",
+        "created_at": "2026-10-31T11:37:35.000Z",
+        "display_text_range": [
+          11,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T12:37:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116494790900785368"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1798691696001355776",
+              "start": 0,
+              "username": "ZaoTon618"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116494790900785368",
+        "in_reply_to_user_id": "1798691696001355776",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116481914152649058",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ZaoTon618 羡慕"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116481905772408833"
+          ]
+        },
+        "author_id": "1798691696001355776",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for all fields of study, e.g., futurology, microbiology ",
+              "id": "164",
+              "name": "Fields of study"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2116481914152649058",
+        "created_at": "2026-10-31T10:46:25.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T11:46:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116481914152649058"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "在性别烦躁治疗上，近期我们实现了一次国内外技术上的重大突破！一个想变性的男孩，打消了念头，现在跟女孩恋爱，感情稳定。但先说清楚，这类个案，我们不再接了。, 视频播放量 1281、弹幕量 2、点赞数 37、投硬币枚数 2、收藏人数 16、转发人数 31, 视频作者 精准心理学何日辉, 作者简介 ·实话实说的精神心理科主任 ·专注于抑郁症、双相障碍、焦虑症、强迫症等精准化、高效化康复 ，相关视频：姆巴佩辱华严重到了什么程度？我们国人要从中汲取什么教训？，【科普】抑郁症患者最常说的10句口头禅，这也是TA求救的信号！，父母以为的拉拉，对不起，我们只是想成为更真实的自己，TS男生到40岁还能做面部女性化吗？，他出生是男孩，却被专家要求当女孩养大？：David Reimer 真实案例，武志红和李雪互撕，我作为精神科医生，为什么再次痛批精神分析？，武志红说前任李雪是边缘型人格障碍，是真的吗？精神科医生怎么看？，人到中年，我选择了变性，人类为什么不能随意变性？",
+              "display_url": "b23.tv/WHWsRk7",
+              "end": 125,
+              "expanded_url": "https://b23.tv/WHWsRk7",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2116481948239687680/CF-QM6Nv?format=jpg&name=orig",
+                  "width": 1127
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2116481948239687680/CF-QM6Nv?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 102,
+              "status": 200,
+              "title": "重磅突破！我们帮性别烦躁男孩正常恋爱，但不再接同类个案_哔哩哔哩_bilibili",
+              "unwound_url": "https://www.bilibili.com/video/BV1qDxe64E2N/?buvid=XUBC75EBD46D45837C0BC83FFB875AAC333B7&from_spmid=default-value&is_story_h5=false&mid=x6KERRjkzCYRUcekwoLrpQ%3D%3D&p=1&plat_id=116&share_from=ugc&share_medium=android&share_plat=android&share_session_id=6ad17687-9bbb-4f16-b344-e29a294537ca&share_source=COPY&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1793443531&unique_k=WHWsRk7&up_id=473967766",
+              "url": "https://t.co/iLNoPED49u"
+            },
+            {
+              "display_url": "pic.x.com/BGIZNON7Zy",
+              "end": 149,
+              "expanded_url": "https://x.com/ZaoTon618/status/2116481914152649058/photo/1",
+              "media_key": "3_2116481905772408833",
+              "start": 126,
+              "url": "https://t.co/BGIZNON7Zy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116481914152649058",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116481905772408833"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 153,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "精神心理学已取得重磅突破！跨性别是一种疾病，是可以被治疗的！被治愈的小男孩已经和顺女谈上了甜甜的恋爱，从此脱跨入顺，享受健康生活😡✊\n【重磅突破！我们帮性别烦躁男孩正常恋爱，但不再接同类个案-哔哩哔哩】 https://t.co/iLNoPED49u https://t.co/BGIZNON7Zy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "🍑MtF，母狗，抖m\n😺156cm 51kg\n❤️无不良嗜好\n🎂18岁 大一\n😱性格古怪\n🏥无精神病不吃除hrt外的药\n😇持证残疾人\n\n我会像个正常女孩生活…是吧？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2116494790900785368",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2125,
+          "following_count": 646,
+          "like_count": 20764,
+          "listed_count": 3,
+          "media_count": 441,
+          "tweet_count": 7474
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-06T12:21:58.000Z",
+        "description": "HRT2023.11.21🍥｜小证含糖🍬｜家长不管党🍃｜性格良好✨｜河南农村小跨🌾｜生产日期09 06 01🥳｜账号用于分享日常，给自己留下珍贵的回忆📝｜建议私信回fo｜查询跨性别相关资料请前往https://t.co/ybeWXNWPKu",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "2345.lgbt",
+                "end": 120,
+                "expanded_url": "http://2345.lgbt",
+                "start": 97,
+                "url": "https://t.co/ybeWXNWPKu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/Re_ZaoTon",
+                "end": 23,
+                "expanded_url": "https://x.com/Re_ZaoTon",
+                "start": 0,
+                "url": "https://t.co/oxrZvRwCc1"
+              }
+            ]
+          }
+        },
+        "id": "1798691696001355776",
+        "is_identity_verified": false,
+        "location": "梦",
+        "most_recent_tweet_id": "2116483475092173056",
+        "name": "枣桐酱🍥",
+        "pinned_tweet_id": "2113971685670183234",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1798691696001355776/1770716250",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028067645820731392/q0yN4w7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1719,
+          "following_count": 855,
+          "like_count": 32260,
+          "listed_count": 1,
+          "media_count": 168,
+          "tweet_count": 1758
+        },
+        "url": "https://t.co/oxrZvRwCc1",
+        "username": "ZaoTon618",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

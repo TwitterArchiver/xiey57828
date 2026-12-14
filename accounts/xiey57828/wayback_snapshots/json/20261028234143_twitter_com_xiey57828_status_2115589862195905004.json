@@ -1,0 +1,387 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2115493292897194241",
+    "created_at": "2026-10-28T23:41:43.000Z",
+    "display_text_range": [
+      33,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T00:41:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115589862195905004"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1890498415974305792",
+          "start": 0,
+          "username": "weiweisama1220"
+        },
+        {
+          "end": 24,
+          "id": "2086258214631591936",
+          "start": 16,
+          "username": "netxfer"
+        },
+        {
+          "end": 32,
+          "id": "1902568136450424832",
+          "start": 25,
+          "username": "aoim33"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115589862195905004",
+    "in_reply_to_user_id": "1890498415974305792",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115567988745396645",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@weiweisama1220 @netxfer @aoim33 不好吃"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2115493292897194241",
+        "created_at": "2026-10-28T23:41:43.000Z",
+        "display_text_range": [
+          33,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T00:41:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115589862195905004"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1890498415974305792",
+              "start": 0,
+              "username": "weiweisama1220"
+            },
+            {
+              "end": 24,
+              "id": "2086258214631591936",
+              "start": 16,
+              "username": "netxfer"
+            },
+            {
+              "end": 32,
+              "id": "1902568136450424832",
+              "start": 25,
+              "username": "aoim33"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115589862195905004",
+        "in_reply_to_user_id": "1890498415974305792",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115567988745396645",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@weiweisama1220 @netxfer @aoim33 不好吃"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1890498415974305792",
+        "conversation_id": "2115493292897194241",
+        "created_at": "2026-10-28T22:14:48.000Z",
+        "display_text_range": [
+          17,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T23:14:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115567988745396645"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2086258214631591936",
+              "start": 0,
+              "username": "netxfer"
+            },
+            {
+              "end": 16,
+              "id": "1902568136450424832",
+              "start": 9,
+              "username": "aoim33"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115567988745396645",
+        "in_reply_to_user_id": "2086258214631591936",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115498888345915591",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@netxfer @aoim33 我也要去（）🤤"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "🍑MtF，母狗，抖m\n😺156cm 51kg\n❤️无不良嗜好\n🎂18岁 大一\n😱性格古怪\n🏥无精神病不吃除hrt外的药\n😇持证残疾人\n\n我会像个正常女孩生活…是吧？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2115589862195905004",
+        "name": "沐桃",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2124,
+          "following_count": 648,
+          "like_count": 20633,
+          "listed_count": 3,
+          "media_count": 440,
+          "tweet_count": 7448
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-14T20:28:49.000Z",
+        "description": "神秘长发男丨生产日期Dec20.2009丨贴贴抱抱重度依赖丨坐标福建泉州丨大可爱缘缘@Lainyer051230丨最好的姐姐@Cc739108",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 42,
+                "username": "Lainyer051230"
+              },
+              {
+                "end": 71,
+                "start": 62,
+                "username": "Cc739108"
+              }
+            ]
+          }
+        },
+        "id": "1890498415974305792",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115567988745396645",
+        "name": "唯唯sama",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1890498415974305792/1749443921",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051362982169600000/TNgHa50L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 576,
+          "following_count": 673,
+          "like_count": 16053,
+          "listed_count": 3,
+          "media_count": 120,
+          "tweet_count": 1337
+        },
+        "url": "",
+        "username": "weiweisama1220",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T01:09:40.000Z",
+        "description": "C++程序员，1986.11生于西安鄠邑，2013.10起暂居上海张江，172cm、70kg，性别认同女，性取向无，HRT始于2026.8.26。MtX or MtF？当下尚不明确。网名为周杰伦歌名，很符合我的人生心境。二代账号，已同步旧账号关注列表至此账号。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/netxfer",
+                "end": 23,
+                "expanded_url": "https://github.com/netxfer",
+                "start": 0,
+                "url": "https://t.co/IoGIfLvTeM"
+              }
+            ]
+          }
+        },
+        "id": "2086258214631591936",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2115553749536264692",
+        "name": "天涯過客",
+        "pinned_tweet_id": "2115331776352747610",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106467896113446912/NIE1K9k4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 202,
+          "following_count": 242,
+          "like_count": 7437,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 1066
+        },
+        "url": "https://t.co/IoGIfLvTeM",
+        "username": "netxfer",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-20T03:49:39.000Z",
+        "description": "🧊 / 打音游但不混圈 / @supernovaArcaea / 和我聊天: aoimsmi@outlook.com / 高中学段教师 / 雀魂 maimai arcaea 新手 / 🇬🇧 🇯🇵 / tg 频道 ⬇️ / 另一个我 @aoim31",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 14,
+                "username": "supernovaArcaea"
+              },
+              {
+                "end": 123,
+                "start": 116,
+                "username": "aoim31"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/aoinohanaya",
+                "end": 23,
+                "expanded_url": "https://telegram.me/aoinohanaya",
+                "start": 0,
+                "url": "https://t.co/cIk53ics5B"
+              }
+            ]
+          }
+        },
+        "id": "1902568136450424832",
+        "is_identity_verified": true,
+        "location": "杭州 / 温州 / 上海",
+        "most_recent_tweet_id": "2115500596681990599",
+        "name": "Aoi M",
+        "pinned_tweet_id": "2067301620720030139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1902568136450424832/1792763350",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113628750877528064/V_ewJ9nY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7479,
+          "following_count": 3501,
+          "like_count": 72537,
+          "listed_count": 24,
+          "media_count": 4754,
+          "tweet_count": 17810
+        },
+        "url": "https://t.co/cIk53ics5B",
+        "username": "aoim33",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

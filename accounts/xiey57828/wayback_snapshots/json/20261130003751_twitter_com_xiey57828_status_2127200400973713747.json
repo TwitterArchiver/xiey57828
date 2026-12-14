@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2126848542476026329",
+    "created_at": "2026-11-30T00:37:51.000Z",
+    "display_text_range": [
+      17,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T01:37:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127200400973713747"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1821050060903505920",
+          "start": 0,
+          "username": "ChenYijun040408"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127200400973713747",
+    "in_reply_to_user_id": "1821050060903505920",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126848542476026329",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ChenYijun040408 🤮🤮🤮"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2126848542476026329",
+        "created_at": "2026-11-30T00:37:51.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T01:37:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127200400973713747"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1821050060903505920",
+              "start": 0,
+              "username": "ChenYijun040408"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127200400973713747",
+        "in_reply_to_user_id": "1821050060903505920",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126848542476026329",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ChenYijun040408 🤮🤮🤮"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1821050060903505920",
+        "conversation_id": "2126848542476026329",
+        "created_at": "2026-11-29T01:19:42.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T02:19:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126848542476026329"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126848542476026329",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 21507,
+          "like_count": 435,
+          "quote_count": 3,
+          "reply_count": 35,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "我感觉岛娘就像那个魔怔二次元一样说话跟语擦似的，自称圣女，然后又什么神格吧，又告解又宽恕的，说真的尬得要死……我不敢相信这是一个三十多岁的人能发出来的东西。她是真的觉得自己是圣女还是只是在搞抽象啊。如果她是十几岁我觉得无所谓，但一个三十几岁的公众人物…\n\n关键是还有那么多人陪她演。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人\n\n做我认为对的事，挨我该挨的骂",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2127200400973713747",
+        "name": "沐桃",
+        "pinned_tweet_id": "2126699571833389535",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2272,
+          "following_count": 673,
+          "like_count": 22712,
+          "listed_count": 6,
+          "media_count": 484,
+          "tweet_count": 8187
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-07T05:05:53.000Z",
+        "description": "可以叫我陈一珺\n丨oder丨自残丨介意我抽烟的不要fo我丨友跨lgbt+丨09高三生丨ip首都丨目前尚未确诊任何心理疾病因为不被允许丨人生的意义就是酒精、尼古丁和dxm丨\n匿名私信快来玩⬇️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/cyjjj1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/cyjjj1",
+                "start": 0,
+                "url": "https://t.co/Kp5lBSi4Ng"
+              }
+            ]
+          }
+        },
+        "id": "1821050060903505920",
+        "is_identity_verified": false,
+        "location": "波多黎各",
+        "most_recent_tweet_id": "2127187613974941752",
+        "name": "cyjjj",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1821050060903505920/1795963444",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122296185654251520/WKt_DeiG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 266,
+          "following_count": 129,
+          "like_count": 5588,
+          "listed_count": 2,
+          "media_count": 71,
+          "tweet_count": 826
+        },
+        "url": "https://t.co/Kp5lBSi4Ng",
+        "username": "ChenYijun040408",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

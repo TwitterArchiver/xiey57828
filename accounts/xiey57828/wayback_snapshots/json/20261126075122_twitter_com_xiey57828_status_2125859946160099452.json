@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2125819882784879014",
+    "created_at": "2026-11-26T07:51:22.000Z",
+    "display_text_range": [
+      30,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T08:51:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125859946160099452"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1805242498434105344",
+          "start": 0,
+          "username": "Hayworth226"
+        },
+        {
+          "end": 29,
+          "id": "1271295081144696833",
+          "start": 13,
+          "username": "Hyperglycemia26"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125859946160099452",
+    "in_reply_to_user_id": "1805242498434105344",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125835704383267198",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Hayworth226 @Hyperglycemia26 非二元"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2125819882784879014",
+        "created_at": "2026-11-26T07:51:22.000Z",
+        "display_text_range": [
+          30,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T08:51:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125859946160099452"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1805242498434105344",
+              "start": 0,
+              "username": "Hayworth226"
+            },
+            {
+              "end": 29,
+              "id": "1271295081144696833",
+              "start": 13,
+              "username": "Hyperglycemia26"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125859946160099452",
+        "in_reply_to_user_id": "1805242498434105344",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125835704383267198",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Hayworth226 @Hyperglycemia26 非二元"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1805242498434105344",
+        "conversation_id": "2125819882784879014",
+        "created_at": "2026-11-26T06:15:02.000Z",
+        "display_text_range": [
+          17,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T07:15:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125835704383267198"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1271295081144696833",
+              "start": 0,
+              "username": "Hyperglycemia26"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125835704383267198",
+        "in_reply_to_user_id": "1271295081144696833",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 49,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125819882784879014",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Hyperglycemia26 是啊，有些人比如说像我对两性的第二性征都很反感的，你让我怎么办……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人\n\n做我认为对的事，挨我该挨的骂",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2125859946160099452",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2257,
+          "following_count": 669,
+          "like_count": 22484,
+          "listed_count": 6,
+          "media_count": 480,
+          "tweet_count": 8058
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-24T14:12:55.000Z",
+        "description": "mtx|还在读书中|生物计算机双修|温柔人格和暴躁人格随时切换中|逃吧，直到命运再也无法追上你\n\n所有内容止于推，禁止搬运",
+        "id": "1805242498434105344",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125835704383267198",
+        "name": "Tian Fan",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1921971470617440256/hvSI_k9L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 218,
+          "following_count": 143,
+          "like_count": 275,
+          "listed_count": 0,
+          "media_count": 48,
+          "tweet_count": 350
+        },
+        "url": "",
+        "username": "Hayworth226",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-06-12T04:15:49.000Z",
+        "description": "批判性使用雌激素的97年友跨顺男 hrt2023.11.28 117.5kg→65kg→83kg→80kg→74.2kg减肥中。 不踩雷的都会回fo哟 ❤@Hosiren1999 2024.7.8 日本語オッケー👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 89,
+                "start": 77,
+                "username": "Hosiren1999"
+              }
+            ]
+          }
+        },
+        "id": "1271295081144696833",
+        "is_identity_verified": false,
+        "location": "宛平南路600号",
+        "most_recent_tweet_id": "2125819882784879014",
+        "name": "Shizumi",
+        "pinned_tweet_id": "2041446729372074207",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1271295081144696833/1728653685",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092587682644033537/g-4ksSPG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2403,
+          "following_count": 1584,
+          "like_count": 5134,
+          "listed_count": 7,
+          "media_count": 1115,
+          "tweet_count": 4621
+        },
+        "url": "",
+        "username": "Hyperglycemia26",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

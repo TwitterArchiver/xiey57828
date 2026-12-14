@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2128699286619841008",
+    "created_at": "2026-12-04T03:53:53.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T04:53:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128699286619841008"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2034293217399812096",
+          "start": 3,
+          "username": "shan_bi2158"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128699286619841008",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128658021765316663",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shan_bi2158: （1/n）昨天的事情了，我的室友总是一种很让我难绷的起因在我的帖子中出现，一开始是他们打游戏到了凌晨三点来着，然后我就像导员反应来着，具体我为啥要在8点睡觉的时候告诉导员，大概原因就是我懒得去做这个东西，而且很容易破坏感情，所以我就申请去调换宿…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2128658002429513728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYqDLNMakAACWBO.jpg",
+        "width": 864
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2128658011342434305",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYqDLuZa8AEf24F.jpg",
+        "width": 864
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2128699286619841008",
+        "created_at": "2026-12-04T03:53:53.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T04:53:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128699286619841008"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2034293217399812096",
+              "start": 3,
+              "username": "shan_bi2158"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128699286619841008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128658021765316663",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shan_bi2158: （1/n）昨天的事情了，我的室友总是一种很让我难绷的起因在我的帖子中出现，一开始是他们打游戏到了凌晨三点来着，然后我就像导员反应来着，具体我为啥要在8点睡觉的时候告诉导员，大概原因就是我懒得去做这个东西，而且很容易破坏感情，所以我就申请去调换宿…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128658002429513728",
+            "3_2128658011342434305"
+          ]
+        },
+        "author_id": "2034293217399812096",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128658021765316663",
+        "created_at": "2026-12-04T01:09:55.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T02:09:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128658021765316663"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Jd3JJmoGwn",
+              "end": 156,
+              "expanded_url": "https://x.com/shan_bi2158/status/2128658021765316663/photo/1",
+              "media_key": "3_2128658002429513728",
+              "start": 133,
+              "url": "https://t.co/Jd3JJmoGwn"
+            },
+            {
+              "display_url": "pic.x.com/Jd3JJmoGwn",
+              "end": 156,
+              "expanded_url": "https://x.com/shan_bi2158/status/2128658021765316663/photo/2",
+              "media_key": "3_2128658011342434305",
+              "start": 133,
+              "url": "https://t.co/Jd3JJmoGwn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128658021765316663",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128658002429513728"
+          },
+          {
+            "media_key": "3_2128658011342434305"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 113,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "（1/n）昨天的事情了，我的室友总是一种很让我难绷的起因在我的帖子中出现，一开始是他们打游戏到了凌晨三点来着，然后我就像导员反应来着，具体我为啥要在8点睡觉的时候告诉导员，大概原因就是我懒得去做这个东西，而且很容易破坏感情，所以我就申请去调换宿舍（看看有无空宿舍） https://t.co/Jd3JJmoGwn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Oberwart, Burgenland, Austria",
+              "geo": {
+                "coordinates": [
+                  16.20595,
+                  47.28971
+                ],
+                "type": "Point"
+              },
+              "locality": "Oberwart",
+              "region": "Burgenland",
+              "sub_region": "Politischer Bezirk Oberwart"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2128699286619841008",
+        "name": "沐桃",
+        "pinned_tweet_id": "2126699571833389535",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2266,
+          "following_count": 670,
+          "like_count": 22927,
+          "listed_count": 5,
+          "media_count": 487,
+          "tweet_count": 8287
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-18T15:38:06.000Z",
+        "description": "MTX/在无证含糖🍥/目前在郑州上学寒暑假不在郑州/欢迎来找我玩来着/hrt26.04.06在8月份断过糖差不多一个月到两周左右，所以目前看起来比较男/还有看见了就要互fo/父母大概率不同意",
+        "id": "2034293217399812096",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128673981280784518",
+        "name": "一五🍥",
+        "pinned_tweet_id": "2128404292256362878",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125450502007820288/-v-tJ0I__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 189,
+          "following_count": 94,
+          "like_count": 15099,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 328
+        },
+        "url": "",
+        "username": "shan_bi2158",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2119355207637483895",
+    "created_at": "2026-11-15T23:26:59.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T00:26:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122109136796336593"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1594297311836143616",
+          "start": 0,
+          "username": "xiwu0721"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122109136796336593",
+    "in_reply_to_user_id": "1594297311836143616",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119355207637483895",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiwu0721 羡慕"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12370,
+        "height": 1280,
+        "media_key": "13_2119355177287483392",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119355177287483392/img/4YTY0e7jkr50Aoxf.jpg",
+        "public_metrics": {
+          "view_count": 3813
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119355177287483392/vid/avc1/320x710/dl5RHLCJk9t0sapP.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119355177287483392/vid/avc1/480x1066/eevf_PWfxE2a5PJv.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119355177287483392/vid/avc1/576x1280/xx8eYO_ipWqQ94nO.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119355177287483392/pl/DJf6_Ok1Bj-IPcPL.m3u8?v=cfc"
+          }
+        ],
+        "width": 576
+      },
+      {
+        "height": 2800,
+        "media_key": "3_2119355201484439552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWl2U7FbQAAue-L.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2119355207637483895",
+        "created_at": "2026-11-15T23:26:59.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T00:26:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122109136796336593"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1594297311836143616",
+              "start": 0,
+              "username": "xiwu0721"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122109136796336593",
+        "in_reply_to_user_id": "1594297311836143616",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119355207637483895",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiwu0721 羡慕"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119355177287483392",
+            "3_2119355201484439552"
+          ]
+        },
+        "author_id": "1594297311836143616",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2119355207637483895",
+        "created_at": "2026-11-08T09:03:51.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T10:03:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119355207637483895"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/I5JgCi2VPM",
+              "end": 37,
+              "expanded_url": "https://x.com/xiwu0721/status/2119355207637483895/video/1",
+              "media_key": "13_2119355177287483392",
+              "start": 14,
+              "url": "https://t.co/I5JgCi2VPM"
+            },
+            {
+              "display_url": "pic.x.com/I5JgCi2VPM",
+              "end": 37,
+              "expanded_url": "https://x.com/xiwu0721/status/2119355207637483895/photo/2",
+              "media_key": "3_2119355201484439552",
+              "start": 14,
+              "url": "https://t.co/I5JgCi2VPM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119355207637483895",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2119355177287483392"
+          },
+          {
+            "media_key": "3_2119355201484439552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 24,
+          "impression_count": 6222,
+          "like_count": 95,
+          "quote_count": 0,
+          "reply_count": 13,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这个好难喵，非年龄党好难😭 https://t.co/I5JgCi2VPM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2122109136796336593",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2228,
+          "following_count": 662,
+          "like_count": 21897,
+          "listed_count": 6,
+          "media_count": 460,
+          "tweet_count": 7831
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-20T11:51:36.000Z",
+        "description": "小证含糖MtF🏳️‍⚧️/169cm54kg RLE上学中/天赋党(?)家长不管党 (?)非年龄党😭 /HRT Since 2026.3.12🍥/SRS 2027.7🥰/SJTU在读🏫/偶尔od zc 精神状态不好/泛性恋 喜欢同类贴贴喵🥺/想要很多朋友 想和大家一起玩/永远活在16岁✨",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "cloud.xiwu.space",
+                "end": 23,
+                "expanded_url": "https://cloud.xiwu.space/",
+                "start": 0,
+                "url": "https://t.co/czXMYDsvLB"
+              }
+            ]
+          }
+        },
+        "id": "1594297311836143616",
+        "is_identity_verified": false,
+        "location": "风信子号",
+        "most_recent_tweet_id": "2121927165264663028",
+        "name": "夕雾🏳️‍⚧🍥",
+        "pinned_tweet_id": "2116971139637604766",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1594297311836143616/1792641709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040815765197316096/KCGQMePy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2449,
+          "following_count": 906,
+          "like_count": 1268,
+          "listed_count": 2,
+          "media_count": 132,
+          "tweet_count": 681
+        },
+        "url": "https://t.co/czXMYDsvLB",
+        "username": "xiwu0721",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2119723393058488328",
+    "created_at": "2026-11-09T23:16:38.000Z",
+    "display_text_range": [
+      12,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T00:16:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119932205673959643"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1891118574556921856",
+          "start": 0,
+          "username": "mucute_qwq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119932205673959643",
+    "in_reply_to_user_id": "1891118574556921856",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119723393058488328",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mucute_qwq 一模一样的控制中心😱"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 9821,
+        "height": 1046,
+        "media_key": "13_2119723373207179264",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119723373207179264/img/xUQJ6Uu2SpHX3Jtm.jpg",
+        "public_metrics": {
+          "view_count": 866
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119723373207179264/vid/avc1/320x696/qDnWFJxQqFd_C06L.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119723373207179264/vid/avc1/480x1046/7IgmOfGdg9W10bho.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119723373207179264/pl/E3ZdwGuLaePtjXiG.m3u8"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2119723393058488328",
+        "created_at": "2026-11-09T23:16:38.000Z",
+        "display_text_range": [
+          12,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T00:16:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119932205673959643"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1891118574556921856",
+              "start": 0,
+              "username": "mucute_qwq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119932205673959643",
+        "in_reply_to_user_id": "1891118574556921856",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119723393058488328",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mucute_qwq 一模一样的控制中心😱"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119723373207179264"
+          ]
+        },
+        "author_id": "1891118574556921856",
+        "conversation_id": "2119723393058488328",
+        "created_at": "2026-11-09T09:26:54.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T10:26:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119723393058488328"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oP1uQGhSC0",
+              "end": 45,
+              "expanded_url": "https://x.com/mucute_qwq/status/2119723393058488328/video/1",
+              "media_key": "13_2119723373207179264",
+              "start": 22,
+              "url": "https://t.co/oP1uQGhSC0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119723393058488328",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2119723373207179264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1382,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不知道是不是女声，但我后半段我真稳不住了（ https://t.co/oP1uQGhSC0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2119932205673959643",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2198,
+          "following_count": 658,
+          "like_count": 21430,
+          "listed_count": 6,
+          "media_count": 452,
+          "tweet_count": 7678
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-16T13:33:20.000Z",
+        "description": "MTF | Re HRT Since 2026/11/4 | 🍬小证含糖 | 姐姐 @yfy465 | 未 SRS | 南林（NJFU）大一 Computer Science | 休学 RLE 中....",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 42,
+                "username": "yfy465"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mucute-qwq.github.io",
+                "end": 23,
+                "expanded_url": "https://mucute-qwq.github.io/",
+                "start": 0,
+                "url": "https://t.co/QMPIhtaFu3"
+              }
+            ]
+          }
+        },
+        "id": "1891118574556921856",
+        "is_identity_verified": false,
+        "location": "江苏 南京",
+        "most_recent_tweet_id": "2119784527644250121",
+        "name": "苏雨汐🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1891118574556921856/1783391506",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073385377570918400/EpbOSPho_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 829,
+          "following_count": 339,
+          "like_count": 323,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 314
+        },
+        "url": "https://t.co/QMPIhtaFu3",
+        "username": "mucute_qwq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2112874668218777750",
+    "created_at": "2026-10-21T20:36:17.000Z",
+    "display_text_range": [
+      11,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T21:36:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113006480001790046"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1481914707539677185",
+          "start": 0,
+          "username": "KanoYumoe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113006480001790046",
+    "in_reply_to_user_id": "1481914707539677185",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112874668218777750",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KanoYumoe 我操了，"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3843,
+        "media_key": "3_2112874659347931136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVJwTuVboAAffeT.jpg",
+        "width": 1056
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2112874668218777750",
+        "created_at": "2026-10-21T20:36:17.000Z",
+        "display_text_range": [
+          11,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T21:36:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113006480001790046"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1481914707539677185",
+              "start": 0,
+              "username": "KanoYumoe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113006480001790046",
+        "in_reply_to_user_id": "1481914707539677185",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112874668218777750",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KanoYumoe 我操了，"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112874659347931136"
+          ]
+        },
+        "author_id": "1481914707539677185",
+        "conversation_id": "2112874668218777750",
+        "created_at": "2026-10-21T11:52:30.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T12:52:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112874668218777750"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/MU1Ctg3z39",
+              "end": 165,
+              "expanded_url": "https://x.com/KanoYumoe/status/2112874668218777750/photo/1",
+              "media_key": "3_2112874659347931136",
+              "start": 142,
+              "url": "https://t.co/MU1Ctg3z39"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112874668218777750",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112874659347931136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "mobile.yangkeduo.com/goods1.html?ps…",
+                "end": 1064,
+                "expanded_url": "https://mobile.yangkeduo.com/goods1.html?ps=aWXffhI45z",
+                "start": 1041,
+                "url": "https://t.co/3K7TfKn15N"
+              },
+              {
+                "display_url": "mtf.wiki/zh-cn",
+                "end": 1145,
+                "expanded_url": "https://mtf.wiki/zh-cn",
+                "start": 1122,
+                "url": "https://t.co/X2oH8IuMFP"
+              },
+              {
+                "display_url": "mtf.wiki/zh-cn",
+                "end": 1807,
+                "expanded_url": "https://mtf.wiki/zh-cn",
+                "start": 1784,
+                "url": "https://t.co/X2oH8IuMFP"
+              }
+            ]
+          },
+          "text": "买药小指南第二篇（对诊所预约留药的补充，拼多多，美团）\n接续上文呢。\n因为篇幅问题上篇在结尾介绍诊所预约留药的时候讲的很粗略，这里给大家补充一下哦。\n大家虽然可以看到在诊所预约留药类的店铺里的购药流程有一个“电话回访”的步骤，但实际上在实际购买过程里绝大部分店铺都不会走这一步的哦。\n大家可以看一下附录图1，这就是正常的在诊所预留买药的全过程哦：购买下单→在订单里截图券码→在客服里咨询订单，发送劵码，发送需要邮寄的地址（姓名+收件号码+收件地址），然后按着客服给的流程，一般是选择用药人呀确定是否有过线下用药（实际上就是弹出来一个弹窗，选一个用药人就可以啦，同样不用上传处方），然后回答一些问题，帮店铺发一下免责声明之类的，然后就可以啦。部分大型医院店铺的诊所预约留药的客服可能还需要询问一些问题，或者询问用药人的身份证号之类的，一般都会和方舟一样标好答案，按着步骤答就可以啦。\n之后等待发货就可以了，如果客服没有同步给发货信息的话，可以在第二天问客服要哦。\n不只是京东上的预约留药，淘宝呀，拼多多呀这些购物平台的预约留药都是这样操作，如果遇到非死心眼要电话回访的商家那就辛苦一下大家换一家就好啦。\n\n三.拼多多\n拼多多和京东一样，只是拼多多没有自营的购药平台，所有的都是诊所预约留药，大家都可以按上面我写的步骤来。\n那拼多多的特色是什么呢？\n\n[ESTRAMON] 德产雌二醇贴片。\n【属于商品非药品，不需要处方】\n\n拼多多上的德贴并不是直接放在商品名上的哦，通常是\n“德国原装 呵护女性 生命能量贴 更年期绝经期 卵巢保养 潮热盗汗”\n这种类型的商品名，大家区分的时候可以找到商品评价→点开全部→找到好评信息，好评信息里通常会有其他的买家上传的到手商品图，通常就可以直接看到写着ESTRAMON的盒子啦（话说德贴的盒子设计的真的非常好看）。\n德贴几乎都属于全球购类商品，所以购买时需要身份信息哦，购买之后发货有清关的流程，需要等很久（大概7-10天）才能到手哦。\n\n德贴的价格和规格相关，不同的释放规格价格在205元/24贴—245元/24贴，有些少货异常的规格可能会虚高到600元左右，不要买哦。通常建议购买100ug/day释放的规格，我购买的价格是245元/24贴。\n\n注：直接搜索德国能量贴的话可能会给推400块钱/9贴的奇妙商家，所以这里给大家推荐我自己购买的商家哦。\n[Tesabel海外专营店]：德国原装 呵护女性 生命能量贴 更年期绝经期 卵巢保养 潮热盗汗\nhttps://t.co/3K7TfKn15N\n（链接以后可能会被更换掉，大家记一下店铺名就可以啦）\n\n贴片的具体用法和对比其他方式补充雌二醇的优缺点同样详见：\nhttps://t.co/X2oH8IuMFP\n（话说大家第一次用药前一定要看一下wiki的用药部分呀，很有帮助的）\n\n四、美团\n美团和京东类似，都有自营的购药平台，在搜索框搜索“戊酸雌二醇”就可以进入到美团的雌二醇专区。\n美团自营只有补佳乐哦，在美团上购买补佳乐比京东更方便一些，选择用药人之后直接按着对方的话走流程就可以（美团上用药人甚至可以选择男性用药身份，但是疾病类型只有阴道萎缩和月经不调，而且甚至是可以选的，但是我没选过哦…总觉得怪怪的）。\n但是美团上的补佳乐也更贵，为39.9/盒，哪怕偶尔有平台优惠也是卖29.9/盒。而且并不是外卖而是快递（事实上美团上所有的雌二醇类产品都是快递），所以非常不建议购买。\n\n那么美团上的特色产品是什么呢？\n\n[Hisamitsu]日本久光雌贴 0.72mg*70枚/盒\n【属于商品非药品，不需要处方】\n\n实际上在美团上的商品名叫\n[Hisamitsu]雌二醇肚脐贴0.72mg*70枚/盒，直接搜索这个商品名或者搜索“久光雌贴”就可以搜索出来哦。\n比起拼多多的遮遮掩掩美团上的就光明正大的多，就是Hisamitsu的商品图的样子呢，购买方面同样是直接下单购买就可以，因为同样属于全球购商品所以理论上应该也需要个人身份信息（但是我没见到有这个步骤，可能美团自己给我填了），同样有清关步骤，需要等7-10天哦。\n\n久光雌贴的价格在 288元/盒/70枚—331/盒/70枚不等，但实际上是同样的商品，大家搜索的时候选择最低价格的商家购买就好啦。\n至于不同贴片之间的差别嘛，同样：https://t.co/X2oH8IuMFP\n（所以大家一定要常看看wiki呀）\n\n好啦，以上两篇就是我所知的在各个主流平台上的购药方式啦，至于没有讲到的淘宝呀，闲鱼呀之类的因为都没有什么可以赘述和特色的地方，就都不推荐啦。\n希望这两篇购药指南能为大家带来一些小小的帮助哦。\n这里是风铃，如果大家有需要的话以后我也会多写一些这样的帖子哦w，希望大家都能在属于我们的这条充满花与血的道路上多走一程，希望大家都能开开心心，平平安安的。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 236,
+          "impression_count": 10490,
+          "like_count": 229,
+          "quote_count": 3,
+          "reply_count": 8,
+          "retweet_count": 24
+        },
+        "reply_settings": "everyone",
+        "text": "买药小指南第二篇（对诊所预约留药的补充，拼多多，美团）\n接续上文呢。\n因为篇幅问题上篇在结尾介绍诊所预约留药的时候讲的很粗略，这里给大家补充一下哦。\n大家虽然可以看到在诊所预约留药类的店铺里的购药流程有一个“电话回访”的步骤，但实际上在实际购买过程里绝大部分店铺都不会走这一步的哦。 https://t.co/MU1Ctg3z39"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "description": "🍑MtF，母狗，抖m\n😺156cm 51kg\n❤️无不良嗜好\n🎂18岁 大一\n😱性格古怪\n🏥无精神病不吃除hrt外的药\n😇持证残疾人\n\n我会像个正常女孩生活…是吧？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/520xiey57828/s…",
+                "end": 23,
+                "expanded_url": "https://x.com/520xiey57828/status/2098032382125449357",
+                "start": 0,
+                "url": "https://t.co/Nt7VzMPJKW"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 另一个沐桃↓",
+        "most_recent_tweet_id": "2113006480001790046",
+        "name": "沐桃",
+        "pinned_tweet_id": "2109467471904420194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2042,
+          "following_count": 644,
+          "like_count": 20243,
+          "listed_count": 3,
+          "media_count": 432,
+          "tweet_count": 7344
+        },
+        "url": "https://t.co/Nt7VzMPJKW",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-14T09:03:05.000Z",
+        "description": "MTF，药跨。经常深夜出没，头像是自设。因为有稳定工作，所以想为大家提供力所能及的帮助，也想成为大家生活中意外的小确幸。\n会及时的互关哦，每一条友善的私信都会认真回复哦。\n早上好，中午好，晚上好。在这个世界上总有人喜欢你，只是你还未曾遇见，和我一起再等等好吗？\n\n联系方式（企鹅）：752771872（风铃🎐）",
+        "id": "1481914707539677185",
+        "is_identity_verified": false,
+        "location": "兰山区",
+        "most_recent_tweet_id": "2112929266371600795",
+        "name": "今天也要吃饱🍥🎐",
+        "pinned_tweet_id": "2107040654010228769",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1481914707539677185/1786579000",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092787604756582400/40GT1Iq6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1035,
+          "following_count": 601,
+          "like_count": 6571,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 1168
+        },
+        "url": "",
+        "username": "KanoYumoe",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

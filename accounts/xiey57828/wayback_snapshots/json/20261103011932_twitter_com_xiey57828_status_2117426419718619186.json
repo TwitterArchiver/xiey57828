@@ -1,0 +1,360 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2117426419718619186",
+    "created_at": "2026-11-03T01:19:32.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T02:19:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117426419718619186"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2104613534231621632",
+          "start": 3,
+          "username": "negi_mk39xx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117426419718619186",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116218277764771922",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @negi_mk39xx: 初来乍到（？），发个置顶吧，顺便寻找一下失散的推友\nP3是笨葱的二次元自设，肩膀上的奶牛猫叫negi，我每天都会抱着她\nP4是葱的投喂码，如果你觉得关注我是个有趣的事情，可以支持一下我，葱现在是忙于学业而且因为残障完全找不到工作的状态（ htt…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2640,
+        "media_key": "3_2116217305390796800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV5QbVNaUAAQpu_.jpg",
+        "width": 1200
+      },
+      {
+        "height": 2640,
+        "media_key": "3_2116218045324767232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV5RGZrasAAAgLi.jpg",
+        "width": 1200
+      },
+      {
+        "height": 2848,
+        "media_key": "3_2116218156746493952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV5RM4wbUAAWyEE.jpg",
+        "width": 1600
+      },
+      {
+        "height": 1879,
+        "media_key": "3_2116218249830670337",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV5RSThbIAEQLQy.jpg",
+        "width": 1380
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2117426419718619186",
+        "created_at": "2026-11-03T01:19:32.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T02:19:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117426419718619186"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2104613534231621632",
+              "start": 3,
+              "username": "negi_mk39xx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117426419718619186",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116218277764771922",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @negi_mk39xx: 初来乍到（？），发个置顶吧，顺便寻找一下失散的推友\nP3是笨葱的二次元自设，肩膀上的奶牛猫叫negi，我每天都会抱着她\nP4是葱的投喂码，如果你觉得关注我是个有趣的事情，可以支持一下我，葱现在是忙于学业而且因为残障完全找不到工作的状态（ htt…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116217305390796800",
+            "3_2116218045324767232",
+            "3_2116218156746493952",
+            "3_2116218249830670337"
+          ]
+        },
+        "author_id": "2104613534231621632",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2116218277764771922",
+        "created_at": "2026-10-30T17:18:49.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T18:18:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116218277764771922"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cfkFy3fNcq",
+              "end": 142,
+              "expanded_url": "https://x.com/negi_mk39xx/status/2116218277764771922/photo/1",
+              "media_key": "3_2116217305390796800",
+              "start": 119,
+              "url": "https://t.co/cfkFy3fNcq"
+            },
+            {
+              "display_url": "pic.x.com/cfkFy3fNcq",
+              "end": 142,
+              "expanded_url": "https://x.com/negi_mk39xx/status/2116218277764771922/photo/1",
+              "media_key": "3_2116218045324767232",
+              "start": 119,
+              "url": "https://t.co/cfkFy3fNcq"
+            },
+            {
+              "display_url": "pic.x.com/cfkFy3fNcq",
+              "end": 142,
+              "expanded_url": "https://x.com/negi_mk39xx/status/2116218277764771922/photo/1",
+              "media_key": "3_2116218156746493952",
+              "start": 119,
+              "url": "https://t.co/cfkFy3fNcq"
+            },
+            {
+              "display_url": "pic.x.com/cfkFy3fNcq",
+              "end": 142,
+              "expanded_url": "https://x.com/negi_mk39xx/status/2116218277764771922/photo/1",
+              "media_key": "3_2116218249830670337",
+              "start": 119,
+              "url": "https://t.co/cfkFy3fNcq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116218277764771922",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116217305390796800"
+          },
+          {
+            "media_key": "3_2116218045324767232"
+          },
+          {
+            "media_key": "3_2116218156746493952"
+          },
+          {
+            "media_key": "3_2116218249830670337"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 74,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "初来乍到（？），发个置顶吧，顺便寻找一下失散的推友\nP3是笨葱的二次元自设，肩膀上的奶牛猫叫negi，我每天都会抱着她\nP4是葱的投喂码，如果你觉得关注我是个有趣的事情，可以支持一下我，葱现在是忙于学业而且因为残障完全找不到工作的状态（ https://t.co/cfkFy3fNcq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "🍑MtF，母狗，抖m\n😺156cm 51kg\n❤️无不良嗜好\n🎂18岁 大一\n😱性格古怪\n🏥无精神病不吃除hrt外的药\n😇持证残疾人\n\n我会像个正常女孩生活…是吧？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2117426419718619186",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2130,
+          "following_count": 649,
+          "like_count": 20884,
+          "listed_count": 3,
+          "media_count": 442,
+          "tweet_count": 7508
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-28T16:50:16.000Z",
+        "description": "一只笨葱🌱，会倒栽和猫猫叫🐱，会涩涩和发电⚡咕噜咕噜咕噜咕\nHRT 24.1.31 | SRS 26.2.14 | 抑郁焦虑双相 | 视力残障 | 在校女大 | 独立开发者 | 抚蒂魔 | 拉拉 最好的姐姐 @RrkWM10400",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 115,
+                "start": 104,
+                "username": "RrkWM10400"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "snowmiku-home.top/ask",
+                "end": 23,
+                "expanded_url": "https://snowmiku-home.top/ask",
+                "start": 0,
+                "url": "https://t.co/sdlYqlFhdJ"
+              }
+            ]
+          }
+        },
+        "id": "2104613534231621632",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2117327037535031769",
+        "name": "酱葱🍥",
+        "pinned_tweet_id": "2116218277764771922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2104613534231621632/1791751036",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109382848407097344/IpB3HrcS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18,
+          "following_count": 32,
+          "like_count": 52,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 11
+        },
+        "url": "https://t.co/sdlYqlFhdJ",
+        "username": "negi_mk39xx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

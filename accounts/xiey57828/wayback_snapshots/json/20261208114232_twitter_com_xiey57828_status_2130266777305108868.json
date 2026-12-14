@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2129898929626153455",
+    "created_at": "2026-12-08T11:42:32.000Z",
+    "display_text_range": [
+      22,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T12:42:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130266777305108868"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1641812125789069313",
+          "start": 0,
+          "username": "_chitong_"
+        },
+        {
+          "end": 21,
+          "id": "2122187092000477184",
+          "start": 11,
+          "username": "shennmfj2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130266777305108868",
+    "in_reply_to_user_id": "1641812125789069313",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130259096838513117",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_chitong_ @shennmfj2 只能获得有限的治疗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2129898929626153455",
+        "created_at": "2026-12-08T11:42:32.000Z",
+        "display_text_range": [
+          22,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T12:42:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130266777305108868"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1641812125789069313",
+              "start": 0,
+              "username": "_chitong_"
+            },
+            {
+              "end": 21,
+              "id": "2122187092000477184",
+              "start": 11,
+              "username": "shennmfj2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130266777305108868",
+        "in_reply_to_user_id": "1641812125789069313",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130259096838513117",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_chitong_ @shennmfj2 只能获得有限的治疗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1641812125789069313",
+        "conversation_id": "2129898929626153455",
+        "created_at": "2026-12-08T11:12:01.000Z",
+        "display_text_range": [
+          22,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T12:12:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130259096838513117"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1887391023976038400",
+              "start": 0,
+              "username": "xiey57828"
+            },
+            {
+              "end": 21,
+              "id": "2122187092000477184",
+              "start": 11,
+              "username": "shennmfj2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130259096838513117",
+        "in_reply_to_user_id": "1887391023976038400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130102774411182559",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiey57828 @shennmfj2 还不好，非要给人说自己是精神病嘛"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Oberwart, Burgenland, Austria",
+              "geo": {
+                "coordinates": [
+                  16.20595,
+                  47.28971
+                ],
+                "type": "Point"
+              },
+              "locality": "Oberwart",
+              "region": "Burgenland",
+              "sub_region": "Politischer Bezirk Oberwart"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2130266777305108868",
+        "name": "沐桃",
+        "pinned_tweet_id": "2126699571833389535",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1796368004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128747268199399424/2mbgCvzX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2274,
+          "following_count": 673,
+          "like_count": 23182,
+          "listed_count": 5,
+          "media_count": 495,
+          "tweet_count": 8373
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-31T14:38:18.000Z",
+        "description": "推推日记本😇\n善用block与mute😋\n喜欢做白日梦😣",
+        "id": "1641812125789069313",
+        "is_identity_verified": false,
+        "location": "距你-15cm😈",
+        "most_recent_tweet_id": "2130259096838513117",
+        "name": "🍦tong🍦",
+        "pinned_tweet_id": "2116882560899019046",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1680886682575568896/Zkl9mDOQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1340,
+          "following_count": 773,
+          "like_count": 22541,
+          "listed_count": 3,
+          "media_count": 1082,
+          "tweet_count": 11558
+        },
+        "url": "",
+        "username": "_chitong_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-16T04:37:09.000Z",
+        "description": "04 友跨群体｜想正确认识 MTF 群体\n持续学习 MTF 相关知识，并把学到的东西分享出来\n希望少一些误解，多一些理解｜欢迎交流指正q3786981203",
+        "id": "2122187092000477184",
+        "is_identity_verified": false,
+        "location": "河南郑州",
+        "most_recent_tweet_id": "2130218103275659632",
+        "name": "曲水",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2122187092000477184/1795424569",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129609716099854336/noEe_GF2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 5,
+          "like_count": 11,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 27
+        },
+        "url": "",
+        "username": "shennmfj2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

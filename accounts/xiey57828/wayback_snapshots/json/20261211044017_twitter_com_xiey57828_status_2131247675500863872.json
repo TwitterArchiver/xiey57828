@@ -1,0 +1,348 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2130634037626859875",
+    "created_at": "2026-12-11T04:40:17.000Z",
+    "display_text_range": [
+      11,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T05:40:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131247675500863872"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2088873256132751360",
+          "start": 0,
+          "username": "mtfxynmtf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131247675500863872",
+    "in_reply_to_user_id": "2088873256132751360",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130634037626859875",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mtfxynmtf 你的不药娘网怎么没了，有新的网站吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2130634028537815040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGIXEFbIAA_GZx.jpg",
+        "width": 471
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2130634028546191360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZGIXEHa8AAbdQR.jpg",
+        "width": 471
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2130634037626859875",
+        "created_at": "2026-12-11T04:40:17.000Z",
+        "display_text_range": [
+          11,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T05:40:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131247675500863872"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2088873256132751360",
+              "start": 0,
+              "username": "mtfxynmtf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131247675500863872",
+        "in_reply_to_user_id": "2088873256132751360",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130634037626859875",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mtfxynmtf 你的不药娘网怎么没了，有新的网站吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130634028537815040",
+            "3_2130634028546191360"
+          ]
+        },
+        "author_id": "2088873256132751360",
+        "conversation_id": "2130634037626859875",
+        "created_at": "2026-12-09T12:01:54.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T13:01:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130634037626859875"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "4,800+ 注册用户 · 100GB 月付 ¥1.99 起 · 流媒体解锁 · 全平台客户端 · 支付宝 / 微信 / USDT",
+              "display_url": "药娘云.com",
+              "end": 110,
+              "expanded_url": "https://xn--9kqv4zdq7a.com",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2128860868767285249/ACCzGveL?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2128860868767285249/ACCzGveL?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 87,
+              "status": 200,
+              "title": "药娘云™官网｜高性价比机场，100GB 月付 ¥1.99 起",
+              "unwound_url": "https://xn--9kqv4zdq7a.com",
+              "url": "https://t.co/gl6ahAXiT4"
+            },
+            {
+              "description": "药娘云机场的官方群聊，官方通知频道： https://t.me/YaoNiangYun",
+              "display_url": "t.me/MTFVPN",
+              "end": 137,
+              "expanded_url": "https://t.me/MTFVPN",
+              "images": [
+                {
+                  "height": 320,
+                  "url": "https://pbs.twimg.com/news_img/2130856971935105024/RUZUmGcl?format=jpg&name=orig",
+                  "width": 320
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2130856971935105024/RUZUmGcl?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 114,
+              "status": 200,
+              "title": "药娘云群聊",
+              "unwound_url": "https://t.me/MTFVPN",
+              "url": "https://t.co/zJxf76oikJ"
+            },
+            {
+              "display_url": "pic.x.com/N2IKalfxYm",
+              "end": 161,
+              "expanded_url": "https://x.com/mtfxynmtf/status/2130634037626859875/photo/1",
+              "media_key": "3_2130634028537815040",
+              "start": 138,
+              "url": "https://t.co/N2IKalfxYm"
+            },
+            {
+              "display_url": "pic.x.com/N2IKalfxYm",
+              "end": 161,
+              "expanded_url": "https://x.com/mtfxynmtf/status/2130634037626859875/photo/2",
+              "media_key": "3_2130634028546191360",
+              "start": 138,
+              "url": "https://t.co/N2IKalfxYm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130634037626859875",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130634028537815040"
+          },
+          {
+            "media_key": "3_2130634028546191360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": true,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 727,
+          "impression_count": 85761,
+          "like_count": 519,
+          "quote_count": 1,
+          "reply_count": 113,
+          "retweet_count": 23
+        },
+        "reply_settings": "everyone",
+        "text": "那个\n你们要用机场吗？\n可不可以用我的？😭\n1.99元/100g 5.99元/1000g\n几乎全是家宽节点 全网最便宜的家宽机场了\n目前五千用户 群里快两千人 不堵嘴\n官网：https://t.co/gl6ahAXiT4\n群聊：https://t.co/zJxf76oikJ https://t.co/N2IKalfxYm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2131247675500863872",
+        "name": "沐桃",
+        "pinned_tweet_id": "2126699571833389535",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1796368004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128747268199399424/2mbgCvzX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2283,
+          "following_count": 676,
+          "like_count": 23247,
+          "listed_count": 5,
+          "media_count": 498,
+          "tweet_count": 8409
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-16T06:21:25.000Z",
+        "description": "MtF 🏳️‍⚧️| 无证 🍥:2025/6/30|ENTP| 174厘米 | 62公斤| LGBT 🏳️‍🌈 | 不自残 | 不抽烟 | 不喝酒 | 大老婆@shaoxiancao1314 ｜二老婆@RuoYeHuaIing",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 95,
+                "start": 79,
+                "username": "shaoxiancao1314"
+              },
+              {
+                "end": 113,
+                "start": 100,
+                "username": "RuoYeHuaIing"
+              }
+            ]
+          }
+        },
+        "id": "2088873256132751360",
+        "is_identity_verified": false,
+        "location": "抱着你！",
+        "most_recent_tweet_id": "2131247651295527381",
+        "name": "唐毓文",
+        "pinned_tweet_id": "2130634037626859875",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088873256132751360/1786861540",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117361010772484096/uXRSw2VX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1869,
+          "following_count": 37,
+          "like_count": 97,
+          "listed_count": 3,
+          "media_count": 84,
+          "tweet_count": 903
+        },
+        "url": "",
+        "username": "mtfxynmtf",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

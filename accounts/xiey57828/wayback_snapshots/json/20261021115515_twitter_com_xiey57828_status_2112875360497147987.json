@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2112520002234720493",
+    "created_at": "2026-10-21T11:55:15.000Z",
+    "display_text_range": [
+      23,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T12:55:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112875360497147987"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2042967361083355136",
+          "start": 0,
+          "username": "eujia_6565"
+        },
+        {
+          "end": 22,
+          "id": "2013291448838610944",
+          "start": 12,
+          "username": "yyqx52000"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112875360497147987",
+    "in_reply_to_user_id": "2042967361083355136",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112874941570072966",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@eujia_6565 @yyqx52000 我11cm太大了呜呜"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2112874941570072966].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2112874941570072966",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2112874941570072966"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2112520002234720493",
+        "created_at": "2026-10-21T11:55:15.000Z",
+        "display_text_range": [
+          23,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T12:55:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112875360497147987"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2042967361083355136",
+              "start": 0,
+              "username": "eujia_6565"
+            },
+            {
+              "end": 22,
+              "id": "2013291448838610944",
+              "start": 12,
+              "username": "yyqx52000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112875360497147987",
+        "in_reply_to_user_id": "2042967361083355136",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112874941570072966",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@eujia_6565 @yyqx52000 我11cm太大了呜呜"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "description": "🍑MtF，母狗，抖m\n😺156cm 51kg\n❤️无不良嗜好\n🎂18岁 大一\n😱性格古怪\n🏥无精神病不吃除hrt外的药\n😇持证残疾人\n\n我会像个正常女孩生活…是吧？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/520xiey57828/s…",
+                "end": 23,
+                "expanded_url": "https://x.com/520xiey57828/status/2098032382125449357",
+                "start": 0,
+                "url": "https://t.co/Nt7VzMPJKW"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 另一个沐桃↓",
+        "most_recent_tweet_id": "2112875360497147987",
+        "name": "沐桃",
+        "pinned_tweet_id": "2109467471904420194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2038,
+          "following_count": 643,
+          "like_count": 20237,
+          "listed_count": 3,
+          "media_count": 432,
+          "tweet_count": 7342
+        },
+        "url": "https://t.co/Nt7VzMPJKW",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-11T14:05:59.000Z",
+        "description": ".\n\n157,50kg",
+        "id": "2042967361083355136",
+        "is_identity_verified": false,
+        "location": "exist here",
+        "most_recent_tweet_id": "2112056506095161407",
+        "name": "eujia-6 des",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043237603563180032/JSQtgeCG_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 25,
+          "following_count": 118,
+          "like_count": 6887,
+          "listed_count": 0,
+          "media_count": 131,
+          "tweet_count": 2060
+        },
+        "url": "",
+        "username": "eujia_6565",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-19T16:44:29.000Z",
+        "description": "runasama忠实粉丝，做梦都想和大小姐百合的人，身处山东偏远山区潍坊市🥺",
+        "id": "2013291448838610944",
+        "is_identity_verified": false,
+        "location": "🚪78     与¥无关，取吉利数字，陌生人不要，熟人不用",
+        "most_recent_tweet_id": "2112836066038480969",
+        "name": "一只普普通通的♠️伪娘千香🇨🇳❤️🇯🇵",
+        "pinned_tweet_id": "2105471915649569199",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2013291448838610944/1771145675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106057243791851520/85GInRT-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2890,
+          "following_count": 111,
+          "like_count": 667,
+          "listed_count": 6,
+          "media_count": 119,
+          "tweet_count": 1730
+        },
+        "url": "",
+        "username": "yyqx52000",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

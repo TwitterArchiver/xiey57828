@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1887391023976038400",
+    "conversation_id": "2129898929626153455",
+    "created_at": "2026-12-08T00:50:51.000Z",
+    "display_text_range": [
+      11,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T01:50:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130102774411182559"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2122187092000477184",
+          "start": 0,
+          "username": "shennmfj2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130102774411182559",
+    "in_reply_to_user_id": "2122187092000477184",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129898929626153455",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@shennmfj2 去病化并不好"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1887391023976038400",
+        "conversation_id": "2129898929626153455",
+        "created_at": "2026-12-08T00:50:51.000Z",
+        "display_text_range": [
+          11,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T01:50:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130102774411182559"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2122187092000477184",
+              "start": 0,
+              "username": "shennmfj2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130102774411182559",
+        "in_reply_to_user_id": "2122187092000477184",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129898929626153455",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shennmfj2 去病化并不好"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2122187092000477184",
+        "conversation_id": "2129898929626153455",
+        "created_at": "2026-12-07T11:20:51.000Z",
+        "display_text_range": [
+          0,
+          156
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T12:20:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129898929626153455"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 156,
+              "start": 152,
+              "tag": "mtf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129898929626153455",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 7539,
+          "like_count": 81,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "2001年:中国精神科诊断标准中，列有“易性症”这一诊断\n2009年:中国首次为“变性手术”设定明确的医疗机构和人员门槛，并规定了手术对象需要满足的条件。\n2019年:中国将跨性别从“精神障碍”章节移出，意味着mtf此时不再被视为精神类疾病，（重点!!!）\n2022年:跨性别手术年龄从20岁降至18岁。#mtf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Shanghai, Shanghai Shi, China",
+              "geo": {
+                "coordinates": [
+                  121.45806,
+                  31.22222
+                ],
+                "type": "Point"
+              },
+              "locality": "Shanghai",
+              "region": "Shanghai Shi"
+            }
+          ]
+        },
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2130102774411182559",
+        "name": "沐桃",
+        "pinned_tweet_id": "2126699571833389535",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1796368004",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128747268199399424/2mbgCvzX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2276,
+          "following_count": 674,
+          "like_count": 23159,
+          "listed_count": 5,
+          "media_count": 495,
+          "tweet_count": 8366
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-16T04:37:09.000Z",
+        "description": "04 友跨群体｜想正确认识 MTF 群体\n持续学习 MTF 相关知识，并把学到的东西分享出来\n希望少一些误解，多一些理解｜欢迎交流指正q3786981203",
+        "id": "2122187092000477184",
+        "is_identity_verified": false,
+        "location": "河南郑州",
+        "most_recent_tweet_id": "2129966201896161444",
+        "name": "曲水",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2122187092000477184/1795424569",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129609716099854336/noEe_GF2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 5,
+          "like_count": 11,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 26
+        },
+        "url": "",
+        "username": "shennmfj2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
